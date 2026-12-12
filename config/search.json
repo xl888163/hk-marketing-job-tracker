@@ -21,7 +21,13 @@
       "marketing lead",
       "join us marketing",
       "we are hiring marketing manager",
-      "recruitment marketing manager"
+      "recruitment marketing manager",
+      "marketing manager new Hong Kong office",
+      "regional marketing manager Asia Pacific",
+      "data center marketing manager",
+      "infrastructure marketing manager",
+      "engineering consultancy marketing manager",
+      "business development marketing manager"
     ]
   },
   "officialSites": {
@@ -338,7 +344,9 @@
       "Monday Talent",
       "Apex Group Recruitment",
       "Classy Wheeler",
-      "Mindset Asia"
+      "Mindset Asia",
+      "DJRecruit",
+      "WilliamSELECT"
     ],
     "recruiterIndustryPattern": "staffing and recruiting|human resources services|executive search"
   },
@@ -369,7 +377,9 @@
       "we are hiring marketing Hong Kong",
       "join our team marketing manager Hong Kong",
       "#hiring digital marketing manager Hong Kong",
-      "looking for marketing manager Hong Kong B2B"
+      "looking for marketing manager Hong Kong B2B",
+      "opening Hong Kong office hiring marketing",
+      "new Hong Kong office hiring"
     ],
     "datePosted": "past-month",
     "scrollsPerQuery": 5,

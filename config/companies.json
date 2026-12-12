@@ -5,7 +5,8 @@
   "tier 3 = large western MNC, not B2B-specific",
   "glassdoor = APPROXIMATE overall Glassdoor rating (global, last known). Verify via the Glassdoor link in the dashboard and edit here.",
   "ats = official career-site adapter. verified=true means the endpoint was confirmed working; others are tried politely and reported in the Sources panel.",
-  "Add companies freely. aliases are matched case-insensitively against the employer name on job posts."
+  "Add companies freely. aliases are matched case-insensitively against the employer name on job posts.",
+  "New entries (Dec 2026) have glassdoor=null until checked; \"hkNew\" marks companies opening or upgrading a Hong Kong office."
  ],
  "companies": [
   {
@@ -1006,7 +1007,8 @@
     "host": "equinix.wd1.myworkdayjobs.com",
     "tenant": "equinix",
     "site": "External"
-   }
+   },
+   "hkNew": "Asia-Pacific regional HQ in Hong Kong (InvestHK)"
   },
   {
    "name": "Digital Realty",
@@ -1707,7 +1709,8 @@
    "name": "Sun Life",
    "aliases": [
     "Sun Life Hong Kong",
-    "Sun Life Financial"
+    "Sun Life Financial",
+    "Sunlife"
    ],
    "tier": 3,
    "industry": "Insurance & wealth",
@@ -2093,6 +2096,2701 @@
    "industry": "Consumer technology",
    "hq": "UK / Singapore",
    "glassdoor": 3.6
+  },
+  {
+   "name": "Global Switch",
+   "aliases": [
+    "Global Switch Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "DayOne",
+   "aliases": [
+    "DayOne Data Centers",
+    "Day One Data Centers"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "NTT DATA",
+   "aliases": [
+    "NTT Data",
+    "NTT Ltd",
+    "NTT Limited"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "NTT Global Data Centers",
+   "aliases": [
+    "NTT GDC"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "AirTrunk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "STT GDC",
+   "aliases": [
+    "ST Telemedia Global Data Centres",
+    "STT Global Data Centres"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Princeton Digital Group",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Vantage Data Centers",
+   "aliases": [
+    "Vantage Data Centres"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "BDx Data Centers",
+   "aliases": [
+    "BDx"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Goodman",
+   "aliases": [
+    "Goodman Group"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Colt",
+   "aliases": [
+    "Colt Technology Services",
+    "Colt DCS"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Megaport",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Console Connect",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Telstra International",
+   "aliases": [
+    "Telstra"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "BT Global",
+   "aliases": [
+    "BT Group"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Orange Business",
+   "aliases": [
+    "Orange Business Services"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Verizon Business",
+   "aliases": [
+    "Verizon"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Lumen Technologies",
+   "aliases": [
+    "Lumen"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Singtel",
+   "aliases": [
+    "Singtel Group"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "NTT Com",
+   "aliases": [
+    "NTT Communications"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Zayo",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Keppel Data Centres",
+   "aliases": [
+    "Keppel"
+   ],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Vertiv",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Eaton",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Ireland",
+   "glassdoor": null
+  },
+  {
+   "name": "Legrand",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Cummins",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Rolls-Royce",
+   "aliases": [
+    "Rolls-Royce Power Systems"
+   ],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Hitachi Energy",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "GE Vernova",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Daikin",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Emerson",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Rockwell Automation",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Yokogawa",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Endress+Hauser",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Danfoss",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Denmark",
+   "glassdoor": null
+  },
+  {
+   "name": "Grundfos",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Denmark",
+   "glassdoor": null
+  },
+  {
+   "name": "Xylem",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Veolia",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "SUEZ",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Atlas Copco",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Alfa Laval",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Wärtsilä",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Finland",
+   "glassdoor": null
+  },
+  {
+   "name": "Caterpillar",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Corning",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "CommScope",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Nokia",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Finland",
+   "glassdoor": null
+  },
+  {
+   "name": "Ericsson",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Ciena",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Arista Networks",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Bosch",
+   "aliases": [
+    "Robert Bosch"
+   ],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "TK Elevator",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Fujitec",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Hilti",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Liechtenstein",
+   "glassdoor": null
+  },
+  {
+   "name": "Saint-Gobain",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Sika",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Kingspan",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Ireland",
+   "glassdoor": null
+  },
+  {
+   "name": "Trimble",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Keysight",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Fortive",
+   "aliases": [
+    "Fluke"
+   ],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Mettler-Toledo",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Hitachi",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Toshiba",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "NEC",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Fujitsu",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Power, cooling & critical-infrastructure equipment",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Buro Happold",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Ramboll",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Denmark",
+   "glassdoor": null
+  },
+  {
+   "name": "Stantec",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Canada",
+   "glassdoor": null
+  },
+  {
+   "name": "Black & Veatch",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Bechtel",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Aurecon",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "GHD",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Meinhardt",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Gensler",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "HOK",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Foster + Partners",
+   "aliases": [
+    "Foster and Partners"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Zaha Hadid Architects",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Woods Bagot",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Benoy",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Chapman Taylor",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Broadway Malyan",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Perkins&Will",
+   "aliases": [
+    "Perkins and Will"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "KPF",
+   "aliases": [
+    "Kohn Pedersen Fox"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "SOM",
+   "aliases": [
+    "Skidmore, Owings & Merrill"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Populous",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Mace",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "ISG",
+   "aliases": [
+    "ISG Asia"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Linesight",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Ireland",
+   "glassdoor": null
+  },
+  {
+   "name": "Currie & Brown",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Gleeds",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Hatch",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Canada",
+   "glassdoor": null
+  },
+  {
+   "name": "Thornton Tomasetti",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Sweco",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Leighton Asia",
+   "aliases": [
+    "CIMIC"
+   ],
+   "tier": 1,
+   "industry": "Engineering, architecture & built-environment design",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "UL Solutions",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "DNV",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Norway",
+   "glassdoor": null
+  },
+  {
+   "name": "Lloyd's Register",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Eurofins",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Luxembourg",
+   "glassdoor": null
+  },
+  {
+   "name": "Applus+",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Spain",
+   "glassdoor": null
+  },
+  {
+   "name": "Element Materials Technology",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "BSI",
+   "aliases": [
+    "BSI Group",
+    "British Standards Institution"
+   ],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Kearney",
+   "aliases": [
+    "A.T. Kearney"
+   ],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Roland Berger",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Capgemini",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Cognizant",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Protiviti",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Grant Thornton",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "BDO",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "Belgium",
+   "glassdoor": null
+  },
+  {
+   "name": "RSM",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Forvis Mazars",
+   "aliases": [
+    "Mazars"
+   ],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Crowe",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Alvarez & Marsal",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "FTI Consulting",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Kroll",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "AlixPartners",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Control Risks",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Ankura",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "IDC",
+   "aliases": [
+    "International Data Corporation"
+   ],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Forrester",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Frost & Sullivan",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Euromonitor",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Wood Mackenzie",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Verisk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "ERM",
+   "aliases": [
+    "Environmental Resources Management"
+   ],
+   "tier": 1,
+   "industry": "Management, risk & advisory consulting",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Herbert Smith Freehills",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Mayer Brown",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Hogan Lovells",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "DLA Piper",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Norton Rose Fulbright",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Ashurst",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Slaughter and May",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Kirkland & Ellis",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Latham & Watkins",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Skadden",
+   "aliases": [
+    "Skadden, Arps"
+   ],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Simpson Thacher",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Davis Polk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "White & Case",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Sidley Austin",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Reed Smith",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Palo Alto Networks",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Fortinet",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "CrowdStrike",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Zscaler",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Check Point",
+   "aliases": [
+    "Check Point Software"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Israel",
+   "glassdoor": null
+  },
+  {
+   "name": "Akamai",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Snowflake",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "AMD",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Intel",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Qualcomm",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Arm",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Broadcom",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Supermicro",
+   "aliases": [
+    "Super Micro Computer"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Zendesk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Zoom",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Dassault Systèmes",
+   "aliases": [
+    "Dassault Systemes"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "PTC",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Synopsys",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Cadence",
+   "aliases": [
+    "Cadence Design Systems"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Esri",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Genesys",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "NICE",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Israel",
+   "glassdoor": null
+  },
+  {
+   "name": "OpenText",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Canada",
+   "glassdoor": null
+  },
+  {
+   "name": "Informatica",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Qlik",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "UiPath",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Murex",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Finastra",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Temenos",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "FactSet",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Morningstar",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "ION Group",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Ireland",
+   "glassdoor": null
+  },
+  {
+   "name": "Xero",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "New Zealand",
+   "glassdoor": null
+  },
+  {
+   "name": "Canva",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Sprinklr",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Braze",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Confluent",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Dynatrace",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Splunk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Veeva Systems",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Amadeus",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Spain",
+   "glassdoor": null
+  },
+  {
+   "name": "SITA",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Sabre",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Adyen",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Netherlands",
+   "glassdoor": null
+  },
+  {
+   "name": "Wise",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Worldline",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Fiserv",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "FIS",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Broadridge",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "SS&C",
+   "aliases": [
+    "SS&C Technologies"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Calastone",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Nium",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "ADP",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Deel",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Employment Hero",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "IWG",
+   "aliases": [
+    "Regus"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Ricoh",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Konica Minolta",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "FUJIFILM Business Innovation",
+   "aliases": [
+    "Fujifilm Business Innovation",
+    "Fuji Xerox"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Pitney Bowes",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Brink's",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Compass Group",
+   "aliases": [
+    "Compass Group Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software, cloud & cybersecurity",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Gebrüder Weiss",
+   "aliases": [
+    "Gebruder Weiss"
+   ],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Austria",
+   "glassdoor": null,
+   "hkNew": "Upgraded HK office to East Asia & Oceania regional HQ (2026, InvestHK)"
+  },
+  {
+   "name": "DB Schenker",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "CEVA Logistics",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "GEODIS",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Nippon Express",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Yusen Logistics",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Kintetsu World Express",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Toll Group",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Hellmann Worldwide Logistics",
+   "aliases": [
+    "Hellmann"
+   ],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Rhenus",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "CMA CGM",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Hapag-Lloyd",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "MSC",
+   "aliases": [
+    "Mediterranean Shipping Company"
+   ],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Ocean Network Express",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Boeing",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Airbus",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Collins Aerospace",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Santa Fe Relocation",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics, shipping & aviation services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "BD",
+   "aliases": [
+    "Becton Dickinson",
+    "Becton, Dickinson"
+   ],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Baxter",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Boston Scientific",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Zimmer Biomet",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Olympus",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Illumina",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Danaher",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "IQVIA",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Edwards Lifesciences",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology & life-science tools",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Aedas",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "P&T Group",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Wong & Ouyang",
+   "aliases": [
+    "WOHK"
+   ],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Leigh & Orange",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Ronald Lu & Partners",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "M Moser Associates",
+   "aliases": [
+    "M Moser"
+   ],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Crown Worldwide",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Deacons",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "The Hive",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Architecture & design (HK-headquartered)",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "MKS PAMP",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null,
+   "hkNew": "Opened new HK regional HQ (Oct 2025) – one of 3 global trading hubs"
+  },
+  {
+   "name": "State Street",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "BNY",
+   "aliases": [
+    "BNY Mellon"
+   ],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Northern Trust",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Jefferies",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Nomura",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Mizuho",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "MUFG",
+   "aliases": [
+    "Mitsubishi UFJ"
+   ],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "SMBC",
+   "aliases": [
+    "Sumitomo Mitsui Banking"
+   ],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Société Générale",
+   "aliases": [
+    "Societe Generale"
+   ],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Crédit Agricole CIB",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Natixis",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "ING",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Netherlands",
+   "glassdoor": null
+  },
+  {
+   "name": "Julius Baer",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Pictet",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Lombard Odier",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "EFG International",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Invesco",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Franklin Templeton",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "PIMCO",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Vanguard",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Amundi",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "abrdn",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Aviva",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Generali",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Italy",
+   "glassdoor": null
+  },
+  {
+   "name": "Swiss Re",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Munich Re",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Shell",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "BP",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "ExxonMobil",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "TotalEnergies",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Engie",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Toyota",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Volvo Cars",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Porsche",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Audi",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Lexus",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Sony",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Samsung",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "South Korea",
+   "glassdoor": null
+  },
+  {
+   "name": "LG",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "South Korea",
+   "glassdoor": null
+  },
+  {
+   "name": "Canon",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Panasonic",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Nike",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Adidas",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "LVMH",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Richemont",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Switzerland",
+   "glassdoor": null
+  },
+  {
+   "name": "Kering",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Hermès",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Chanel",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Tapestry",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "IKEA",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "Uniqlo",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Emirates",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UAE",
+   "glassdoor": null
+  },
+  {
+   "name": "Qantas",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Australia",
+   "glassdoor": null
+  },
+  {
+   "name": "Lufthansa",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Accor",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "France",
+   "glassdoor": null
+  },
+  {
+   "name": "Four Seasons",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Canada",
+   "glassdoor": null
+  },
+  {
+   "name": "Disney",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Warner Bros. Discovery",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Netflix",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Spotify",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Sweden",
+   "glassdoor": null
+  },
+  {
+   "name": "LinkedIn",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Grab",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Singapore",
+   "glassdoor": null
+  },
+  {
+   "name": "Revolut",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Moderna",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Amgen",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Eli Lilly",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Takeda",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Japan",
+   "glassdoor": null
+  },
+  {
+   "name": "Boehringer Ingelheim",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Merck KGaA",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "Germany",
+   "glassdoor": null
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "AbbVie",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Gilead",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Large MNC (in-house marketing)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Informa Markets",
+   "aliases": [
+    "Informa",
+    "Informa Markets in Asia"
+   ],
+   "tier": 1,
+   "industry": "B2B events & exhibitions",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Ingram Micro",
+   "aliases": [],
+   "tier": 1,
+   "industry": "IT distribution & cloud services (B2B)",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "RPC",
+   "aliases": [
+    "Reynolds Porter Chamberlain"
+   ],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "MTR Corporation",
+   "aliases": [
+    "MTR Corporation Limited",
+    "MTR"
+   ],
+   "tier": 2,
+   "industry": "Rail & infrastructure",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Plaza Premium Group",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Airport hospitality services",
+   "hq": "Hong Kong",
+   "glassdoor": null
+  },
+  {
+   "name": "Columbia Threadneedle Investments",
+   "aliases": [
+    "Columbia Threadneedle"
+   ],
+   "tier": 3,
+   "industry": "Asset management",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "St. James's Place",
+   "aliases": [
+    "St. James's Place – Asia & Middle East",
+    "St James's Place"
+   ],
+   "tier": 3,
+   "industry": "Wealth management",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Merlin Entertainments",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Leisure & attractions",
+   "hq": "UK",
+   "glassdoor": null
+  },
+  {
+   "name": "Versuni",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Home appliances",
+   "hq": "Netherlands",
+   "glassdoor": null
+  },
+  {
+   "name": "SharkNinja",
+   "aliases": [
+    "SharkNinja APAC"
+   ],
+   "tier": 3,
+   "industry": "Home appliances",
+   "hq": "US",
+   "glassdoor": null
+  },
+  {
+   "name": "Mandarin Oriental",
+   "aliases": [
+    "Mandarin Oriental Hotel Group"
+   ],
+   "tier": 3,
+   "industry": "Hospitality",
+   "hq": "Hong Kong",
+   "glassdoor": null
   }
  ]
 }

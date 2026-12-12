@@ -8,8 +8,8 @@
     set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
   };
 
-  const CATS = ['Tier 1 · Western B2B MNC', 'Tier 2 · HK B2B', 'Tier 3 · Western MNC', 'Unclassified', 'Recruiter listing'];
-  const CAT_CLASS = { 'Tier 1 · Western B2B MNC': 'b1', 'Tier 2 · HK B2B': 'b2', 'Tier 3 · Western MNC': 'b3', Unclassified: 'b4', 'Recruiter listing': 'b5' };
+  const CATS = ['Tier 1 · B2B & critical-infra MNC', 'Tier 2 · HK B2B', 'Tier 3 · Large MNC', 'Unclassified', 'Recruiter listing'];
+  const CAT_CLASS = { 'Tier 1 · B2B & critical-infra MNC': 'b1', 'Tier 2 · HK B2B': 'b2', 'Tier 3 · Large MNC': 'b3', Unclassified: 'b4', 'Recruiter listing': 'b5' };
   const LEVELS = ['Assistant Manager', 'Manager', 'Senior Manager', 'Director+', 'Specialist / Executive', 'Other'];
   const DEFAULTS = {
     q: '', cats: CATS.slice(0, 3), levels: ['Assistant Manager', 'Manager', 'Senior Manager'], posted: 0,
@@ -17,6 +17,9 @@
     minMatch: 0, cvOnly: false,
   };
   let F = { ...DEFAULTS, ...store.get('hkjt.filters', {}) };
+  // migrate category labels renamed in Dec 2026
+  const RENAMED = { 'Tier 1 · Western B2B MNC': CATS[0], 'Tier 3 · Western MNC': CATS[2] };
+  F.cats = [...new Set((F.cats || []).map((c) => RENAMED[c] || c))];
   let DATA = { jobs: [], sources: [], techSkills: {} };
   let PROFILE = store.get('hkjt.profile', {});
   let skillRes = [];
@@ -166,7 +169,7 @@
     const skills = (j.skills || []).filter((s) => !s.startsWith('Languages') && s !== 'Degree required');
     return `<tr data-id="${esc(j.id)}">
       <td class="date">${fmtDate(j.postedDate)}</td>
-      <td><div class="role">${esc(j.title)}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="meta">${esc(j.level)}${j.yearsExp ? ' · ' + esc(j.yearsExp) : ''}${j.cvQuery ? ` · <span class="cvtag" title="Found by searching “${esc(j.cvQuery)}”">CV scan</span>` : ''}${j.poster ? ` · <span class="cvtag" title="Hiring post by ${esc(j.poster.name)}">Hiring post</span>` : ''}</div></td>
+      <td><div class="role">${esc(j.title)}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="meta">${esc(j.level)}${j.yearsExp ? ' · ' + esc(j.yearsExp) : ''}${j.cvQuery ? ` · <span class="cvtag" title="Found by searching “${esc(j.cvQuery)}”">CV scan</span>` : ''}${j.poster ? ` · <span class="cvtag" title="Hiring post by ${esc(j.poster.name)}">Hiring post</span>` : ''}${j.newHkOffice ? ` · <span class="cvtag newhk" title="${esc(j.newHkOffice)}">New HK office</span>` : ''}</div></td>
       <td><div class="company">${esc(j.company)}</div><span class="badge ${CAT_CLASS[j.category] || 'b4'}">${esc(j.category)}</span></td>
       <td class="num">${r != null ? `<span class="rating ${r <= 3 ? 'low' : ''}">${r.toFixed(1)}<small>approx.</small></span>` : '<span class="hint">—</span>'}</td>
       <td class="ind">${esc(j.industry || '—')}${j.hq ? `<div class="meta">HQ ${esc(j.hq)}</div>` : ''}</td>

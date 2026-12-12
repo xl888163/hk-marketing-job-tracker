@@ -198,3 +198,4 @@ dialog:has(.wide) { width: min(900px, calc(100vw - 32px)); }
 body.static .split .btn:first-child { border-radius: 8px; }
 .poster { background: var(--accent-soft); border-radius: 8px; padding: 10px 12px; font-size: 13.5px; }
 .poster span { color: var(--muted); }
+.cvtag.newhk { background: #fef3c7; color: #92400e; }

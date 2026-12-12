@@ -55,7 +55,7 @@ export function matchCompany(cfg, companyName = '') {
 
 /**
  * Returns { tier, category, excluded, reason, company }.
- * category: "Tier 1 · Western B2B MNC" | "Tier 2 · HK B2B" | "Tier 3 · Western MNC" | "Recruiter listing" | "Unclassified"
+ * category: "Tier 1 · B2B & critical-infra MNC" | "Tier 2 · HK B2B" | "Tier 3 · Large MNC" | "Recruiter listing" | "Unclassified"
  */
 export function classifyCompany(cfg, companyName = '', linkedinIndustry = '') {
   const n = norm(companyName);
@@ -67,7 +67,7 @@ export function classifyCompany(cfg, companyName = '', linkedinIndustry = '') {
 
   const company = matchCompany(cfg, companyName);
   if (company) {
-    const label = { 1: 'Tier 1 · Western B2B MNC', 2: 'Tier 2 · HK B2B', 3: 'Tier 3 · Western MNC' }[company.tier];
+    const label = { 1: 'Tier 1 · B2B & critical-infra MNC', 2: 'Tier 2 · HK B2B', 3: 'Tier 3 · Large MNC' }[company.tier];
     return { excluded: false, tier: company.tier, category: label, company };
   }
   if ((h = hit(cfg.ex.recruiters)) || cfg.ex.recruiterInd.test(linkedinIndustry))

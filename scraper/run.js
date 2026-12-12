@@ -27,6 +27,9 @@ const say = (msg) => { log(msg); status.log.push(`${new Date().toISOString().sli
 
 const titleKey = (t) => slug(t).replace(/-(hong-kong|hk|apac|asia|asia-pacific|contract|\d+-months?)/g, '');
 
+// Ads that say the company is opening, launching or building up its Hong Kong office
+const NEW_HK_RE = /(new|newly (?:established|opened)|launch(?:ing)? (?:of )?(?:our|a)|set(?:ting)? up (?:our|a)|establish(?:ing)? (?:our|a)|expand(?:ing)? (?:into|our presence in)|first (?:hire|marketing hire) (?:in|for))\s+(?:regional (?:headquarters|hq|office) in |office in |presence in |team in )?(?:hong kong|hk)\b|(?:hong kong|hk) (?:office|team|entity) (?:launch|opening|set-?up)|greenfield (?:role|opportunity) in hong kong|regional headquarters? in hong kong/i;
+
 function enrich(cfg, job) {
   const cls = classifyCompany(cfg, job.company, job.linkedinIndustry || '');
   const c = cls.company;
@@ -47,6 +50,7 @@ function enrich(cfg, job) {
     level: levelOf(cfg, job.title),
     skills: req.skills,
     yearsExp: req.years,
+    newHkOffice: c?.hkNew || (NEW_HK_RE.test(text) ? 'Job ad mentions a new / expanding Hong Kong office' : ''),
   };
 }
 
