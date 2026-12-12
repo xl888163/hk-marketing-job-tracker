@@ -1251,6 +1251,16 @@
    "glassdoor": 3.6
   },
   {
+   "name": "DKSH",
+   "aliases": [
+    "DKSH Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Market expansion services (B2B)",
+   "hq": "Switzerland",
+   "glassdoor": 3.7
+  },
+  {
    "name": "PCCW",
    "aliases": [
     "HKT",

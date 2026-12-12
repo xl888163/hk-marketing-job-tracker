@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:16:40.889Z",
+  "updatedAt": "2026-12-12T16:37:36.931Z",
   "techSkills": {
     "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
     "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
@@ -197,58 +197,27 @@
       "found": 75,
       "excluded": 15,
       "url": "https://www.linkedin.com/jobs/"
+    },
+    {
+      "name": "LinkedIn hiring posts",
+      "type": "linkedin-post",
+      "status": "ok",
+      "found": 11,
+      "url": "https://www.linkedin.com/search/results/content/"
     }
   ],
   "stats": {
-    "total": 80,
+    "total": 82,
     "excluded": 4,
     "byCategory": {
+      "Unclassified": 53,
       "Recruiter listing": 4,
-      "Tier 1 · Western B2B MNC": 9,
-      "Unclassified": 52,
+      "Tier 1 · Western B2B MNC": 10,
       "Tier 3 · Western MNC": 14,
       "Tier 2 · HK B2B": 1
     }
   },
   "jobs": [
-    {
-      "sources": [
-        "indeed",
-        "linkedin"
-      ],
-      "id": "indeed:checkout-pmm-apac-2026-08",
-      "title": "Product Marketing Manager, APAC",
-      "company": "Checkout.com",
-      "location": "Wan Chai District, Hong Kong SAR",
-      "postedDate": "2026-12-12",
-      "employmentType": "Full-time",
-      "url": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
-      "applyUrl": "https://to.indeed.com/aa7j2rnlrxg8",
-      "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
-      "firstSeen": "2026-12-12T14:57:34.921Z",
-      "companyKey": "checkout-com",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
-      "companyRaw": "Checkout.com",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 1,
-      "category": "Tier 1 · Western B2B MNC",
-      "industry": "B2B payments platform",
-      "hq": "UK",
-      "glassdoor": 3.5,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "Analytics",
-        "AI tools",
-        "Languages: English"
-      ],
-      "yearsExp": "6–10 yrs",
-      "linkedinId": "4448074890",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
-      "companyLinkedIn": "https://uk.linkedin.com/company/checkout",
-      "keyword": "product marketing manager"
-    },
     {
       "id": "li:4498743127",
       "linkedinId": "4498743127",
@@ -800,10 +769,10 @@
       "linkedinId": "4499833076",
       "title": "Marketing Manager, Customer Propositions",
       "company": "HSBC",
-      "location": "Central & Western District, Hong Kong SAR",
+      "location": "Central, Hong Kong",
       "postedDate": "2026-12-08",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-customer-propositions-at-hsbc-4499833076",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-customer-propositions-at-hsbc-4499833076",
+      "url": "https://to.indeed.com/aa8gwbnmxntg",
       "companyLinkedIn": "https://uk.linkedin.com/company/hsbc",
       "sources": [
         "linkedin",
@@ -812,7 +781,7 @@
       "keyword": "we are hiring marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -843,10 +812,10 @@
       "linkedinId": "4499828280",
       "title": "Marketing Manager, Premier Elite",
       "company": "HSBC",
-      "location": "Central & Western District, Hong Kong SAR",
+      "location": "Central, Hong Kong",
       "postedDate": "2026-12-08",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
+      "url": "https://to.indeed.com/aafd6pglmcbr",
       "companyLinkedIn": "https://uk.linkedin.com/company/hsbc",
       "sources": [
         "linkedin",
@@ -855,7 +824,7 @@
       "keyword": "digital marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -2030,6 +1999,42 @@
       "detailTried": true
     },
     {
+      "id": "lip:hu7vwon",
+      "title": "Revenue Marketing Manager",
+      "company": "MongoDB",
+      "location": "Hong Kong",
+      "postedDate": "2026-11-28",
+      "url": "https://www.linkedin.com/in/chiabenjamin/recent-activity/all/",
+      "applyUrl": "https://www.linkedin.com/in/chiabenjamin/recent-activity/all/",
+      "linkedinUrl": "https://www.linkedin.com/in/chiabenjamin/recent-activity/all/",
+      "description": "🇭🇰 Revenue Marketing Manager\n(Hong Kong-based, covering Hong Kong, Macau and Taiwan)\nApply here: https://lnkd.in/e9Rda9Qp\n\n— from a job-alert post listing several roles —",
+      "poster": {
+        "name": "Benjamin C.",
+        "headline": "APJ Strategic Marketing & Programs Lead @ MongoDB | Events & Field Marketing, Brand Experience, Developer Ecosystems & Community Growth | GTM Strategy | Ex-Google & AMEX GBT",
+        "url": "https://www.linkedin.com/in/chiabenjamin/",
+        "activity": "https://www.linkedin.com/in/chiabenjamin/recent-activity/all/"
+      },
+      "postedWhen": "",
+      "sources": [
+        "linkedin-post"
+      ],
+      "keyword": "join our team marketing manager Hong Kong",
+      "firstSeen": "2026-12-12T16:32:59.764Z",
+      "lastSeen": "2026-12-12T16:32:59.764Z",
+      "companyRaw": "MongoDB",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · Western B2B MNC",
+      "industry": "Database software",
+      "hq": "USA",
+      "glassdoor": 4.1,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [],
+      "yearsExp": null
+    },
+    {
       "sources": [
         "indeed",
         "linkedin"
@@ -2037,15 +2042,15 @@
       "id": "indeed:clearwater-gtm-marketing-manager-2026-11",
       "title": "GTM Marketing Manager/Associate Director",
       "company": "Clearwater Analytics",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-11-28",
+      "location": "Hong Kong Island, Hong Kong",
+      "postedDate": "2026-11-26",
       "employmentType": "Full-time",
-      "url": "https://hk.linkedin.com/jobs/view/gtm-marketing-manager-associate-director-at-clearwater-analytics-4477077716",
+      "url": "https://to.indeed.com/aam9qclymrdz",
       "applyUrl": "https://to.indeed.com/aam9qclymrdz",
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -2612,6 +2617,42 @@
       "detailTried": true
     },
     {
+      "id": "lip:hnr84fwh",
+      "title": "Product Marketing Associate / Specialist",
+      "company": "Green Radar",
+      "location": "Hong Kong",
+      "postedDate": "2026-11-21",
+      "url": "https://www.linkedin.com/company/green-radar/recent-activity/all/",
+      "applyUrl": "https://www.linkedin.com/company/green-radar/recent-activity/all/",
+      "linkedinUrl": "https://www.linkedin.com/company/green-radar/recent-activity/all/",
+      "description": "Join Our Growing Team at Green Radar\n\nReady to make an impact in a rapidly evolving industry? Green Radar is expanding, and we are looking for ambitious, forward-thinking talent to join our team and drive next-generation cybersecurity solutions across Asia.\n \nCurrent Opportunities:\n1. Solution Sales Manager \n2. Presales (Hong Kong) \n3. Presales (Regional) \n4. Product Marketing Associate / Specialist \n \nWe welcome experienced talent eager to advance their careers within an innovative, fast-paced technology organization.\n \nTake the next step in your career 🤝 : Interested candidates are invited to submit their CVs directly to 📧 career@greenradar.com.\n\n#GreenRadar #WeAreHiring #CareerOpportunities #Cybersecurity #TechCareers #SalesJobs #Presales #ProductMarketing #HongKongJobs",
+      "poster": {
+        "name": "Green Radar",
+        "headline": "",
+        "url": "https://www.linkedin.com/company/green-radar/",
+        "activity": "https://www.linkedin.com/company/green-radar/recent-activity/all/"
+      },
+      "postedWhen": "",
+      "sources": [
+        "linkedin-post"
+      ],
+      "keyword": "join our team marketing manager Hong Kong",
+      "firstSeen": "2026-12-12T16:32:59.764Z",
+      "lastSeen": "2026-12-12T16:32:59.764Z",
+      "companyRaw": "Green Radar",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 4,
+      "category": "Unclassified",
+      "industry": "",
+      "hq": "",
+      "glassdoor": null,
+      "careersUrl": "",
+      "level": "Specialist / Executive",
+      "skills": [],
+      "yearsExp": null
+    },
+    {
       "id": "li:4489088537",
       "linkedinId": "4489088537",
       "title": "(Senior) Marketing Manager - Fashion Retail | Regional | Team Lead",
@@ -3023,7 +3064,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -3061,7 +3102,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -3090,7 +3131,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-12T16:16:40.889Z",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
@@ -3110,6 +3151,44 @@
         "Degree required"
       ],
       "yearsExp": "10+ yrs"
+    },
+    {
+      "sources": [
+        "indeed",
+        "linkedin"
+      ],
+      "id": "indeed:checkout-pmm-apac-2026-08",
+      "title": "Product Marketing Manager, APAC",
+      "company": "Checkout.com",
+      "location": "Wan Chai, Hong Kong",
+      "postedDate": "2026-08-05",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aa7j2rnlrxg8",
+      "applyUrl": "https://to.indeed.com/aa7j2rnlrxg8",
+      "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
+      "firstSeen": "2026-12-12T14:57:34.921Z",
+      "companyKey": "checkout-com",
+      "lastSeen": "2026-12-12T16:37:36.931Z",
+      "companyRaw": "Checkout.com",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · Western B2B MNC",
+      "industry": "B2B payments platform",
+      "hq": "UK",
+      "glassdoor": 3.5,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "Analytics",
+        "AI tools",
+        "Languages: English"
+      ],
+      "yearsExp": "6–10 yrs",
+      "linkedinId": "4448074890",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
+      "companyLinkedIn": "https://uk.linkedin.com/company/checkout",
+      "keyword": "product marketing manager"
     }
   ]
 }

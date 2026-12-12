@@ -375,6 +375,7 @@
     "scrollsPerQuery": 5,
     "delayMs": 6000,
     "hiringPattern": "hiring|join (?:us|our team)|we(?:'re| are) looking|looking for|recruiting|open (?:role|position)|vacanc|opportunit|job opening|is growing|apply|DM me|send (?:me )?your CV|招聘|誠聘",
-    "hongKongPattern": "hong ?kong|\\bHK\\b|香港"
+    "hongKongPattern": "hong ?kong|\\bHK\\b|香港",
+    "excludePattern": "open to work|#opentowork|looking for (?:a |my )?new (?:role|opportunit|job)|seeking (?:a )?new (?:role|opportunit)|i am available|actively looking"
   }
 }

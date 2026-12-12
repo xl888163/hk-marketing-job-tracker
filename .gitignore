@@ -10,3 +10,5 @@ data/scrape-status.json
 data/last-scan.log
 _site/
 _preview/
+data/posts-debug.html
+data/posts-scan.log
