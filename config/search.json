@@ -361,5 +361,20 @@
     "Languages: Mandarin": "mandarin|putonghua",
     "Languages: English": "english",
     "Degree required": "bachelor|degree in|university degree|master'?s"
+  },
+  "linkedinPosts": {
+    "_notes": "Searches LinkedIn posts with YOUR logged-in session (local only, on demand). Keep volume low to protect your account.",
+    "queries": [
+      "hiring marketing manager Hong Kong",
+      "we are hiring marketing Hong Kong",
+      "join our team marketing manager Hong Kong",
+      "#hiring digital marketing manager Hong Kong",
+      "looking for marketing manager Hong Kong B2B"
+    ],
+    "datePosted": "past-month",
+    "scrollsPerQuery": 5,
+    "delayMs": 6000,
+    "hiringPattern": "hiring|join (?:us|our team)|we(?:'re| are) looking|looking for|recruiting|open (?:role|position)|vacanc|opportunit|job opening|is growing|apply|DM me|send (?:me )?your CV|招聘|誠聘",
+    "hongKongPattern": "hong ?kong|\\bHK\\b|香港"
   }
 }

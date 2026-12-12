@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Orchestrates a scan: official career sites -> LinkedIn search -> JD enrichment -> classify -> merge -> data/jobs.json
 // Usage: node scraper/run.js [--quick] [--cv] [--no-linkedin] [--no-official] [--details-only] [--max-details=N]
+//   --posts  LinkedIn hiring posts via your signed-in browser session (local, on demand only)
 //   --cv  search LinkedIn with keywords derived from your saved CV (data/profile.json) or config/cv-keywords.json
 import path from 'node:path';
 import { DATA_DIR, readJSON, writeJSON, sleep, logger, slug } from './util.js';
@@ -8,6 +9,7 @@ import { loadConfig, isRelevantRole, levelOf, classifyCompany, extractRequiremen
 import { searchLinkedIn, fetchLinkedInDetail } from './sources/linkedin.js';
 import { scrapeOfficial } from './sources/official.js';
 import { cvKeywords } from './cvKeywords.js';
+import { searchLinkedInPosts } from './sources/linkedin-posts.js';
 import { CONFIG_DIR } from './util.js';
 
 const JOBS_FILE = path.join(DATA_DIR, 'jobs.json');
@@ -81,7 +83,17 @@ async function main() {
   for (const j of manual) upsert({ sources: ['manual'], ...j });
   if (manual.length) say(`Merged ${manual.length} manually added jobs`);
 
-  if (!flag('--details-only')) {
+  // LinkedIn hiring posts – needs your signed-in session, so it runs alone and only when asked.
+  if (flag('--posts')) {
+    status.phase = 'LinkedIn hiring posts';
+    say('LinkedIn hiring posts (a browser window opens – sign in there if asked)…');
+    const r = await searchLinkedInPosts({ cfg, classify: (n) => classifyCompany(cfg, n), isRelevant: relevant, log: say, maxQueries: QUICK ? 2 : undefined });
+    for (const j of r.jobs) upsert(j);
+    sources.push({ name: 'LinkedIn hiring posts', type: 'linkedin-post', status: r.status, found: r.jobs.length, url: 'https://www.linkedin.com/search/results/content/' });
+    say(`LinkedIn posts: ${r.status}, ${r.jobs.length} hiring posts`);
+  }
+
+  if (!flag('--details-only') && !flag('--posts')) {
     // 1) Official career sites
     if (!flag('--no-official')) {
       status.phase = 'official career sites';
@@ -133,7 +145,7 @@ async function main() {
   status.phase = 'fetching job descriptions';
   const needs = [...byId.values()].filter((j) => j.linkedinId && !j.description && !j.excluded && !j.detailTried)
     .sort((a, b) => (CV ? (b.cvQuery ? 1 : 0) - (a.cvQuery ? 1 : 0) : 0) || (a.tier ?? 9) - (b.tier ?? 9) || String(b.postedDate).localeCompare(String(a.postedDate)))
-    .slice(0, MAX_DETAILS);
+    .slice(0, flag('--posts') ? 0 : MAX_DETAILS);
   say(`Fetching ${needs.length} job descriptions from LinkedIn…`);
   let fails = 0, got = 0;
   for (const j of needs) {
@@ -158,7 +170,8 @@ async function main() {
     updatedAt: now,
     techSkills: S.techSkills,
     cvKeywords: readJSON(path.join(CONFIG_DIR, 'cv-keywords.json'), null),
-    sources: sources.length ? sources : prev.sources || [],
+    // keep the latest status of every source, updating the ones that ran this time
+    sources: [...(prev.sources || []).filter((p) => !sources.some((s) => s.name === p.name)), ...sources],
     stats: {
       total: visible.length,
       excluded: jobs.length - visible.length,

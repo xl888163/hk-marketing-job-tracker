@@ -166,7 +166,7 @@
     const skills = (j.skills || []).filter((s) => !s.startsWith('Languages') && s !== 'Degree required');
     return `<tr data-id="${esc(j.id)}">
       <td class="date">${fmtDate(j.postedDate)}</td>
-      <td><div class="role">${esc(j.title)}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="meta">${esc(j.level)}${j.yearsExp ? ' · ' + esc(j.yearsExp) : ''}${j.cvQuery ? ` · <span class="cvtag" title="Found by searching “${esc(j.cvQuery)}”">CV scan</span>` : ''}</div></td>
+      <td><div class="role">${esc(j.title)}${isNew ? '<span class="new">NEW</span>' : ''}</div><div class="meta">${esc(j.level)}${j.yearsExp ? ' · ' + esc(j.yearsExp) : ''}${j.cvQuery ? ` · <span class="cvtag" title="Found by searching “${esc(j.cvQuery)}”">CV scan</span>` : ''}${j.poster ? ` · <span class="cvtag" title="Hiring post by ${esc(j.poster.name)}">Hiring post</span>` : ''}</div></td>
       <td><div class="company">${esc(j.company)}</div><span class="badge ${CAT_CLASS[j.category] || 'b4'}">${esc(j.category)}</span></td>
       <td class="num">${r != null ? `<span class="rating ${r <= 3 ? 'low' : ''}">${r.toFixed(1)}<small>approx.</small></span>` : '<span class="hint">—</span>'}</td>
       <td class="ind">${esc(j.industry || '—')}${j.hq ? `<div class="meta">HQ ${esc(j.hq)}</div>` : ''}</td>
@@ -196,6 +196,7 @@
         <div class="meta" style="margin-top:4px">${esc(j.company)}${j.companyRaw && j.companyRaw !== j.company ? ` (${esc(j.companyRaw)})` : ''} · ${esc(j.location || 'Hong Kong')} · <span class="badge ${CAT_CLASS[j.category] || 'b4'}">${esc(j.category)}</span></div>
       </div>
       <div class="d-body">
+        ${j.poster ? `<div class="poster"><span>Hiring post by</span> <a href="${esc(j.poster.url)}" target="_blank" rel="noopener"><b>${esc(j.poster.name)}</b></a>${j.poster.headline ? ` · ${esc(j.poster.headline)}` : ''}<div class="hint">Tip: comment or message the poster directly – mention the role and attach your CV.</div></div>` : ''}
         ${notSeen ? '<div class="warn-box">Not seen in the latest scan – the posting may have closed.</div>' : ''}
         <div class="kv">
           <div><span>Posted</span><b>${j.postedDate ? new Date(j.postedDate).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '—'}</b></div>
@@ -317,6 +318,7 @@ ${name}${PROFILE.phone ? '\n' + PROFILE.phone : ''}${PROFILE.email ? '\n' + PROF
   async function startScan(mode) {
     $('#scanMenu').hidden = true;
     if (STATIC) return;
+    if (mode === 'posts') toast('A browser window will open – sign in to LinkedIn there if asked. Your password is never seen by the tracker.');
     if (mode === 'cv' && !(DATA.cvKeywords?.queries?.length)) { toast('Upload and save your CV first (My CV)'); return openCv(); }
     const r = await fetch('/api/scan', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ mode }) });
     if (r.status === 409) toast('A scan is already running');

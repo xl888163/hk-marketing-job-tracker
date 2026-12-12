@@ -25,7 +25,7 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; cha
 let scanProc = null;
 function startScan(mode = 'quick') {
   if (scanProc) return false;
-  const args = ['scraper/run.js', ...(mode === 'quick' ? ['--quick'] : []), ...(mode === 'linkedin' ? ['--no-official'] : []), ...(mode === 'cv' ? ['--cv', '--no-official'] : [])];
+  const args = ['scraper/run.js', ...(mode === 'quick' ? ['--quick'] : []), ...(mode === 'linkedin' ? ['--no-official'] : []), ...(mode === 'cv' ? ['--cv', '--no-official'] : []), ...(mode === 'posts' ? ['--posts'] : [])];
   scanProc = spawn(process.execPath, args, { cwd: ROOT, stdio: 'inherit' });
   scanProc.on('exit', () => { scanProc = null; });
   return true;

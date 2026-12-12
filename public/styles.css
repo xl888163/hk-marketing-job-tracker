@@ -196,3 +196,5 @@ dialog:has(.wide) { width: min(900px, calc(100vw - 32px)); }
 }
 .cvtag { color: var(--accent); font-weight: 600; }
 body.static .split .btn:first-child { border-radius: 8px; }
+.poster { background: var(--accent-soft); border-radius: 8px; padding: 10px 12px; font-size: 13.5px; }
+.poster span { color: var(--muted); }
