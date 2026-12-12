@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "job-tracker",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "server.js"
+      ],
+      "env": {
+        "SCAN_EVERY_HOURS": "0"
+      },
+      "port": 4321
+    },
+    {
+      "name": "static-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/serve-static.js",
+        "_preview",
+        "4400"
+      ],
+      "port": 4400
+    }
+  ]
+}

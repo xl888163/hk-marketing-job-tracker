@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+# personal data – never committed
+data/profile.json
+data/user.json
+data/cv/
+data/browser-profile*/
+# local run state
+data/scrape-status.json
+data/last-scan.log
+_site/
+_preview/

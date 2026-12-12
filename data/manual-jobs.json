@@ -1,0 +1,89 @@
+{
+  "_notes": "Jobs added by hand or from other boards (e.g. Indeed). Each scan merges these in. Required: id, title, company, postedDate, url. Collected 2026-12-12 via Indeed.",
+  "jobs": [
+    {
+      "id": "indeed:aecom-marketing-manager-2026-11",
+      "title": "Marketing Manager (Marketing & Communications Manager)",
+      "company": "AECOM",
+      "location": "Cheung Sha Wan, Kowloon, Hong Kong",
+      "postedDate": "2026-11-11",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aat6zk8yffb4",
+      "applyUrl": "https://to.indeed.com/aat6zk8yffb4",
+      "sources": ["indeed"],
+      "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience."
+    },
+    {
+      "id": "indeed:clearwater-gtm-marketing-manager-2026-11",
+      "title": "GTM Marketing Manager/Associate Director",
+      "company": "Clearwater Analytics",
+      "location": "Hong Kong Island, Hong Kong",
+      "postedDate": "2026-11-26",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aam9qclymrdz",
+      "applyUrl": "https://to.indeed.com/aam9qclymrdz",
+      "sources": ["indeed"],
+      "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field."
+    },
+    {
+      "id": "indeed:checkout-pmm-apac-2026-08",
+      "title": "Product Marketing Manager, APAC",
+      "company": "Checkout.com",
+      "location": "Wan Chai, Hong Kong",
+      "postedDate": "2026-08-05",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aa7j2rnlrxg8",
+      "applyUrl": "https://to.indeed.com/aa7j2rnlrxg8",
+      "sources": ["indeed"],
+      "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office."
+    },
+    {
+      "id": "indeed:stryker-senior-marketing-manager-2026-10",
+      "title": "Senior Marketing Manager, Hong Kong",
+      "company": "Stryker",
+      "location": "Taikoo Shing, Hong Kong",
+      "postedDate": "2026-10-27",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aajttql2fmcq",
+      "applyUrl": "https://to.indeed.com/aajttql2fmcq",
+      "sources": ["indeed"],
+      "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy."
+    },
+    {
+      "id": "indeed:hsbc-mm-customer-propositions-2026-12",
+      "title": "Marketing Manager, Customer Propositions",
+      "company": "HSBC",
+      "location": "Central, Hong Kong",
+      "postedDate": "2026-12-08",
+      "employmentType": "Full-time (Hybrid) · Apply by 31 Dec 2026 · HSBC Job ID 64451",
+      "url": "https://to.indeed.com/aa8gwbnmxntg",
+      "applyUrl": "https://to.indeed.com/aa8gwbnmxntg",
+      "sources": ["indeed"],
+      "description": "In this role you will:\n• Develop and deliver proposition marketing strategy to deepen relationships and drive growth across the Mass Affluent segment.\n• Lead end-to-end portfolio growth campaigns across channels (targeted communications, owned/digital, social media).\n• Partner with internal stakeholders on briefs and consistent delivery across journeys.\n• Use customer insights and performance analytics to optimise segmentation, targeting, messaging, creative, channel mix and measurement.\n• Monitor market and competitor activity.\n• Own the marketing budget with forecasting, spend control and ROI tracking.\n• Maintain governance, brand and compliance standards.\n\nTo be successful you will need:\n• University graduate in business or marketing preferred.\n• 6+ years in marketing and brand management; banking products knowledge preferred.\n• Proficient in direct marketing and advertising process.\n• Proven measurable growth outcomes (acquisition, engagement, conversion, brand metrics).\n• Fluency in Chinese (Cantonese & Mandarin) and English.\n• Experience in a matrixed organisation."
+    },
+    {
+      "id": "indeed:hsbc-mm-premier-elite-2026-12",
+      "title": "Marketing Manager, Premier Elite",
+      "company": "HSBC",
+      "location": "Central, Hong Kong",
+      "postedDate": "2026-12-08",
+      "employmentType": "Full-time · Apply by 31 Dec 2026 · HSBC Job ID 65365",
+      "url": "https://to.indeed.com/aafd6pglmcbr",
+      "applyUrl": "https://to.indeed.com/aafd6pglmcbr",
+      "sources": ["indeed"],
+      "description": "In this role you will:\n• Support planning and execution of acquisition campaigns targeting HNW segments (upgraders, new-to-bank, member-get-member).\n• Coordinate with Distribution and Propositions on customer journeys, key messages and offer communication.\n• Manage campaign assets and timelines across channels.\n• Develop 'beyond banking' content and client engagement; deliver lifestyle events and partnerships.\n• Coordinate creative, media, production and events agencies.\n• Ensure Legal/Compliance review and brand/risk adherence.\n\nTo be successful you will need:\n• University degree in Marketing, Communications, Journalism or related discipline.\n• Minimum 5 years' relevant marketing experience with end-to-end campaign delivery.\n• Hands-on ATL & BTL campaigns incl. paid and owned media; digital marketing tools including PPC, programmatic, social media and email marketing.\n• Strong business analysis skills and commercial acumen.\n• Proficiency in English and Chinese."
+    },
+    {
+      "id": "indeed:bupa-growth-content-marketing-2026-08",
+      "title": "Manager/Senior Manager, Growth and Content Marketing",
+      "company": "Bupa",
+      "location": "Kwun Tong, Kowloon, Hong Kong",
+      "postedDate": "2026-08-12",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aamnbp88ypf9",
+      "applyUrl": "https://to.indeed.com/aamnbp88ypf9",
+      "sources": ["indeed"],
+      "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week."
+    }
+  ]
+}

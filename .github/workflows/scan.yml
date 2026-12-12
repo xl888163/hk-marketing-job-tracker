@@ -1,0 +1,76 @@
+name: Scan jobs & publish dashboard
+
+on:
+  schedule:
+    - cron: '0 0,8 * * *'   # 08:00 and 16:00 Hong Kong time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Scan type'
+        type: choice
+        options: [quick, full, cv]
+        default: quick
+  push:
+    branches: [main]
+    paths: ['public/**', 'config/**', 'data/jobs.json', 'data/manual-jobs.json', 'scraper/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    # Pushes only redeploy; scheduled and manual runs scan first.
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scan
+        run: |
+          MODE="${{ github.event.inputs.mode || 'quick' }}"
+          case "$MODE" in
+            full) node scraper/run.js ;;
+            cv)   node scraper/run.js --cv --no-official ;;
+            *)    node scraper/run.js --quick ;;
+          esac
+          # Scheduled quick scans also search with your CV keywords, if you've saved them.
+          if [ "$MODE" = "quick" ] && [ -f config/cv-keywords.json ]; then node scraper/run.js --cv --no-official --quick; fi
+      - name: Save results to the repo
+        run: |
+          git config user.name "job-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json
+          git add data/*-cursor.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Scan results $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase -X theirs origin main
+          git push
+
+  deploy:
+    needs: scan
+    if: always() && (needs.scan.result == 'success' || needs.scan.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build static site
+        run: sh scripts/build-site.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HK Marketing Jobs</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230f766e'/><path d='M9 22V10h3v4.5h8V10h3v12h-3v-4.6h-8V22z' fill='white'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">HK</div>
+      <div>
+        <h1>Marketing Job Tracker</h1>
+        <p class="sub" id="updated">Loading…</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn ghost" id="btnSources" title="Which career sites were scanned">Sources</button>
+      <button class="btn ghost" id="btnCv">My CV</button>
+      <div class="split">
+        <button class="btn primary" id="btnScan">Quick scan</button>
+        <button class="btn primary caret" id="btnScanMenu" aria-label="More scan options">▾</button>
+        <div class="menu" id="scanMenu" hidden>
+          <button data-mode="cv">Scan for my CV <small>keywords from your CV</small></button>
+          <button data-mode="quick">Quick scan <small>~5–10 min</small></button>
+          <button data-mode="full">Full scan <small>all keywords + career sites</small></button>
+          <button data-mode="linkedin">LinkedIn only</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="scanbar" id="scanbar" hidden>
+    <span class="spinner"></span><span id="scanPhase">Scanning…</span>
+    <button class="link" id="btnScanLog">Show log</button>
+  </div>
+
+  <section class="stats" id="stats"></section>
+
+  <div class="layout">
+    <aside class="filters" id="filters">
+      <div class="search">
+        <input id="q" type="search" placeholder="Search role, company, skill, JD text…" autocomplete="off" />
+      </div>
+
+      <details open><summary>Company type</summary><div id="fCategory" class="checks"></div></details>
+      <details open><summary>Seniority</summary><div id="fLevel" class="checks"></div></details>
+      <details open><summary>Posted</summary>
+        <div class="seg" id="fPosted">
+          <button data-v="7">7d</button><button data-v="14">14d</button><button data-v="30">30d</button><button data-v="0" class="on">Any</button>
+        </div>
+      </details>
+      <details open><summary>CV match</summary>
+        <div class="row">
+          <select id="fMatch">
+            <option value="0">Any</option><option value="40">40%+</option><option value="55">55%+</option><option value="70">70%+</option>
+          </select>
+          <label class="inline"><input type="checkbox" id="fCvOnly" /> found by CV scan</label>
+        </div>
+      </details>
+      <details open><summary>Glassdoor rating</summary>
+        <div class="row">
+          <select id="fRating">
+            <option value="0">Any</option><option value="3" selected>Above 3.0</option><option value="3.5">3.5+</option><option value="4">4.0+</option>
+          </select>
+          <label class="inline"><input type="checkbox" id="fRatingUnknown" checked /> keep unrated</label>
+        </div>
+      </details>
+      <details><summary>Industry</summary><div id="fIndustry" class="checks scroll"></div></details>
+      <details><summary>Skills required</summary><div id="fSkills" class="checks scroll"></div></details>
+      <details open><summary>My status</summary>
+        <div class="seg" id="fStatus">
+          <button data-v="active" class="on">Active</button><button data-v="new">New</button><button data-v="saved">Saved</button><button data-v="applied">Applied</button><button data-v="hidden">Hidden</button>
+        </div>
+      </details>
+      <details><summary>Source</summary><div id="fSource" class="checks"></div></details>
+      <button class="link reset" id="btnReset">Reset filters</button>
+    </aside>
+
+    <main class="results">
+      <div class="toolbar">
+        <div id="count" class="count"></div>
+        <div class="tools">
+          <label>Sort
+            <select id="sort">
+              <option value="date">Newest</option>
+              <option value="match">Best CV match</option>
+              <option value="tier">Company priority</option>
+              <option value="rating">Glassdoor rating</option>
+              <option value="company">Company A–Z</option>
+            </select>
+          </label>
+          <button class="btn ghost sm" id="btnExport">Export CSV</button>
+          <button class="btn ghost sm only-mobile" id="btnFilters">Filters</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="jobs">
+          <thead>
+            <tr><th>Posted</th><th>Role</th><th>Company</th><th class="num">Glassdoor</th><th>Industry</th><th>Tech requirements</th><th class="num">Match</th><th></th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="empty" id="empty" hidden></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Job detail drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" hidden aria-label="Job details"></aside>
+
+  <!-- CV / profile modal -->
+  <dialog id="cvDialog">
+    <form method="dialog" class="modal">
+      <header><h2>My CV &amp; apply profile</h2><button class="x" value="close" aria-label="Close">×</button></header>
+      <div class="modal-body">
+        <label class="drop" id="drop">
+          <input type="file" id="cvFile" accept=".pdf,.docx,.txt,.md" hidden />
+          <strong>Upload CV</strong><span>PDF, DOCX or TXT – parsed in your browser; a copy is saved locally for auto-fill.</span>
+          <em id="cvName"></em>
+        </label>
+        <div class="grid2">
+          <label>Full name<input id="pName" /></label>
+          <label>Email<input id="pEmail" type="email" /></label>
+          <label>Phone<input id="pPhone" /></label>
+          <label>LinkedIn URL<input id="pLinkedin" /></label>
+          <label>Expected salary (HKD)<input id="pSalary" /></label>
+          <label>Notice period<input id="pNotice" placeholder="e.g. 1 month" /></label>
+        </div>
+        <label>CV text (used for match scoring – edit if parsing missed anything)<textarea id="cvText" rows="8"></textarea></label>
+        <p class="hint" id="cvSkills"></p>
+        <label>Search keywords for “Scan for my CV” (one per line – generated from your CV, edit freely)<textarea id="cvQueries" rows="6" placeholder="Save your CV to generate keywords"></textarea></label>
+        <p class="hint" id="cvQueriesHint"></p>
+      </div>
+      <footer><button class="btn ghost" value="close">Cancel</button><button class="btn ghost" id="btnSaveCv" value="save">Save profile</button><button class="btn primary" id="btnSaveScanCv" value="savescan">Save &amp; scan for my CV</button></footer>
+    </form>
+  </dialog>
+
+  <dialog id="srcDialog">
+    <form method="dialog" class="modal wide">
+      <header><h2>Scanned sources</h2><button class="x" value="close" aria-label="Close">×</button></header>
+      <div class="modal-body"><div id="srcBody"></div>
+        <div class="sec"><h3>My tracking data</h3>
+          <p class="hint">Saved / applied status, notes and CV profile live in this browser. Export them to move to another computer.</p>
+          <div class="links" style="margin-top:8px"><button class="btn sm" id="btnExportMine" type="button">Export my tracking</button><label class="btn sm">Import…<input type="file" id="importMine" accept=".json" hidden /></label></div>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="logDialog">
+    <form method="dialog" class="modal wide">
+      <header><h2>Scan log</h2><button class="x" value="close" aria-label="Close">×</button></header>
+      <pre class="log" id="logBody"></pre>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

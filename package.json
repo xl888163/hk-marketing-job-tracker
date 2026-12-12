@@ -1,0 +1,22 @@
+{
+  "name": "hk-marketing-job-tracker",
+  "version": "1.0.0",
+  "description": "Tracks HK marketing manager roles at western MNC B2B companies (LinkedIn + official career sites) with a filterable dashboard, CV match scoring and apply-assist.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "scrape": "node scraper/run.js",
+    "scrape:quick": "node scraper/run.js --quick",
+    "autofill": "node apply/autofill.js",
+    "scrape:cv": "node scraper/run.js --cv --no-official",
+    "build:site": "sh scripts/build-site.sh",
+    "publish": "sh scripts/publish.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.66.0"
+  }
+}

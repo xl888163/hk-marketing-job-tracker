@@ -1,0 +1,2088 @@
+{
+ "_notes": [
+  "tier 1 = B2B service / software / solution provider, HQ in a developed western country",
+  "tier 2 = large Hong Kong-headquartered B2B solution company (no mainland-China HQ)",
+  "tier 3 = large western MNC, not B2B-specific",
+  "glassdoor = APPROXIMATE overall Glassdoor rating (global, last known). Verify via the Glassdoor link in the dashboard and edit here.",
+  "ats = official career-site adapter. verified=true means the endpoint was confirmed working; others are tried politely and reported in the Sources panel.",
+  "Add companies freely. aliases are matched case-insensitively against the employer name on job posts."
+ ],
+ "companies": [
+  {
+   "name": "Rentokil Initial",
+   "aliases": [
+    "Rentokil",
+    "Initial Hygiene",
+    "Rentokil Initial Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Facility & hygiene services",
+   "hq": "UK",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "Securitas",
+   "aliases": [
+    "Securitas Hong Kong",
+    "Securitas Security Services"
+   ],
+   "tier": 1,
+   "industry": "Security services & technology",
+   "hq": "Sweden",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "Axis Communications",
+   "aliases": [
+    "Axis Communications AB"
+   ],
+   "tier": 1,
+   "industry": "Security technology",
+   "hq": "Sweden",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Gallagher",
+   "aliases": [
+    "Arthur J. Gallagher",
+    "Gallagher Security",
+    "Gallagher Re"
+   ],
+   "tier": 1,
+   "industry": "Insurance brokerage & risk services",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "AECOM",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Jacobs",
+   "aliases": [
+    "Jacobs Engineering"
+   ],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Arup",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "WSP",
+   "aliases": [
+    "WSP in Asia",
+    "WSP Global"
+   ],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "Canada",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Mott MacDonald",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "UK",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Arcadis",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "Netherlands",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Atkins",
+   "aliases": [
+    "AtkinsRéalis",
+    "AtkinsRealis"
+   ],
+   "tier": 1,
+   "industry": "Engineering & infrastructure consulting",
+   "hq": "Canada",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Turner & Townsend",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Project & cost management consulting",
+   "hq": "UK",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Rider Levett Bucknall",
+   "aliases": [
+    "RLB"
+   ],
+   "tier": 1,
+   "industry": "Project & cost management consulting",
+   "hq": "UK",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "JLL",
+   "aliases": [
+    "Jones Lang LaSalle"
+   ],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "CBRE",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Cushman & Wakefield",
+   "aliases": [
+    "Cushman and Wakefield"
+   ],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Savills",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "UK",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Colliers",
+   "aliases": [
+    "Colliers International"
+   ],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "Canada",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Knight Frank",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Commercial real estate services",
+   "hq": "UK",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "ISS",
+   "aliases": [
+    "ISS Facility Services",
+    "ISS A/S",
+    "ISS World"
+   ],
+   "tier": 1,
+   "industry": "Facility management services",
+   "hq": "Denmark",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "Sodexo",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Facility management services",
+   "hq": "France",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Allied Universal",
+   "aliases": [
+    "G4S"
+   ],
+   "tier": 1,
+   "industry": "Security services",
+   "hq": "USA",
+   "glassdoor": 3.1
+  },
+  {
+   "name": "Johnson Controls",
+   "aliases": [
+    "JCI"
+   ],
+   "tier": 1,
+   "industry": "Building technology & solutions",
+   "hq": "Ireland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Honeywell",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Building technology & industrial solutions",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Siemens",
+   "aliases": [
+    "Siemens Limited"
+   ],
+   "tier": 1,
+   "industry": "Industrial & building technology",
+   "hq": "Germany",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Siemens Healthineers",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology (B2B)",
+   "hq": "Germany",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Schneider Electric",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Energy management & automation",
+   "hq": "France",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "ABB",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Electrification & automation",
+   "hq": "Switzerland",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Otis",
+   "aliases": [
+    "Otis Elevator"
+   ],
+   "tier": 1,
+   "industry": "Elevators & building solutions",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Schindler",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Elevators & building solutions",
+   "hq": "Switzerland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "KONE",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Elevators & building solutions",
+   "hq": "Finland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Carrier",
+   "aliases": [
+    "Carrier Global"
+   ],
+   "tier": 1,
+   "industry": "HVAC & building solutions",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Trane Technologies",
+   "aliases": [
+    "Trane"
+   ],
+   "tier": 1,
+   "industry": "HVAC & building solutions",
+   "hq": "Ireland",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "ASSA ABLOY",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Access & security solutions",
+   "hq": "Sweden",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "dormakaba",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Access & security solutions",
+   "hq": "Switzerland",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Motorola Solutions",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Security & communications technology",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Genetec",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Security software",
+   "hq": "Canada",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Milestone Systems",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Security software",
+   "hq": "Denmark",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Ecolab",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Water, hygiene & infection-prevention solutions",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Diversey",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Hygiene & cleaning solutions (B2B)",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Iron Mountain",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Information management services",
+   "hq": "USA",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "Tetra Pak",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Packaging & processing solutions (B2B)",
+   "hq": "Sweden",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Avery Dennison",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Materials & labelling solutions (B2B)",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Linde",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Industrial gases & engineering",
+   "hq": "Ireland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "BASF",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Chemicals (B2B)",
+   "hq": "Germany",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Zebra Technologies",
+   "aliases": [
+    "Zebra"
+   ],
+   "tier": 1,
+   "industry": "Enterprise technology hardware",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "SGS",
+   "aliases": [
+    "SGS Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Switzerland",
+   "glassdoor": 3.6,
+   "ats": {
+    "type": "smartrecruiters",
+    "id": "SGS",
+    "verified": true
+   }
+  },
+  {
+   "name": "Bureau Veritas",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "France",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Intertek",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "UK",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "TÜV SÜD",
+   "aliases": [
+    "TUV SUD",
+    "TÜV SÜD Hong Kong"
+   ],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Germany",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "TÜV Rheinland",
+   "aliases": [
+    "TUV Rheinland"
+   ],
+   "tier": 1,
+   "industry": "Testing, inspection & certification",
+   "hq": "Germany",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "DHL",
+   "aliases": [
+    "DHL Express",
+    "DHL Supply Chain",
+    "DHL Global Forwarding"
+   ],
+   "tier": 1,
+   "industry": "Logistics & supply chain",
+   "hq": "Germany",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Kuehne+Nagel",
+   "aliases": [
+    "Kuehne + Nagel",
+    "Kuehne Nagel"
+   ],
+   "tier": 1,
+   "industry": "Logistics & supply chain",
+   "hq": "Switzerland",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "DSV",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics & supply chain",
+   "hq": "Denmark",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Maersk",
+   "aliases": [
+    "A.P. Moller - Maersk",
+    "A.P. Moller-Maersk"
+   ],
+   "tier": 1,
+   "industry": "Logistics & shipping",
+   "hq": "Denmark",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "FedEx",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics & express",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "UPS",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics & express",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Expeditors",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Logistics & supply chain",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Aon",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Insurance brokerage & risk services",
+   "hq": "Ireland",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Marsh McLennan",
+   "aliases": [
+    "Marsh",
+    "Mercer",
+    "Oliver Wyman",
+    "Guy Carpenter",
+    "Marsh McLennan Agency"
+   ],
+   "tier": 1,
+   "industry": "Insurance brokerage & professional services",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "WTW",
+   "aliases": [
+    "Willis Towers Watson"
+   ],
+   "tier": 1,
+   "industry": "Insurance brokerage & advisory",
+   "hq": "UK",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Microsoft",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software & cloud",
+   "hq": "USA",
+   "glassdoor": 4.3
+  },
+  {
+   "name": "Salesforce",
+   "aliases": [
+    "Slack",
+    "Tableau",
+    "MuleSoft"
+   ],
+   "tier": 1,
+   "industry": "Enterprise software (CRM)",
+   "hq": "USA",
+   "glassdoor": 4.1,
+   "ats": {
+    "type": "workday",
+    "host": "salesforce.wd12.myworkdayjobs.com",
+    "tenant": "salesforce",
+    "site": "External_Career_Site",
+    "verified": true
+   }
+  },
+  {
+   "name": "SAP",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software",
+   "hq": "Germany",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "Oracle",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software & cloud",
+   "hq": "USA",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "ServiceNow",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software",
+   "hq": "USA",
+   "glassdoor": 4.4
+  },
+  {
+   "name": "Workday",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software (HR/finance)",
+   "hq": "USA",
+   "glassdoor": 4.2,
+   "ats": {
+    "type": "workday",
+    "host": "workday.wd5.myworkdayjobs.com",
+    "tenant": "workday",
+    "site": "Workday"
+   }
+  },
+  {
+   "name": "Adobe",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Software (creative & marketing cloud)",
+   "hq": "USA",
+   "glassdoor": 4.3,
+   "ats": {
+    "type": "workday",
+    "host": "adobe.wd5.myworkdayjobs.com",
+    "tenant": "adobe",
+    "site": "external_experienced",
+    "verified": true
+   }
+  },
+  {
+   "name": "Cisco",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Networking & security technology",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "IBM",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise technology & consulting",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Kyndryl",
+   "aliases": [],
+   "tier": 1,
+   "industry": "IT infrastructure services",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Dell Technologies",
+   "aliases": [
+    "Dell"
+   ],
+   "tier": 1,
+   "industry": "Enterprise technology",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "HP",
+   "aliases": [
+    "HP Inc"
+   ],
+   "tier": 1,
+   "industry": "Technology hardware",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Hewlett Packard Enterprise",
+   "aliases": [
+    "HPE"
+   ],
+   "tier": 1,
+   "industry": "Enterprise technology",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "NVIDIA",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Semiconductors & AI computing",
+   "hq": "USA",
+   "glassdoor": 4.6,
+   "ats": {
+    "type": "workday",
+    "host": "nvidia.wd5.myworkdayjobs.com",
+    "tenant": "nvidia",
+    "site": "NVIDIAExternalCareerSite",
+    "verified": true
+   }
+  },
+  {
+   "name": "Atlassian",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Enterprise software",
+   "hq": "Australia",
+   "glassdoor": 4.3
+  },
+  {
+   "name": "Autodesk",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Design & engineering software",
+   "hq": "USA",
+   "glassdoor": 4.1,
+   "ats": {
+    "type": "workday",
+    "host": "autodesk.wd1.myworkdayjobs.com",
+    "tenant": "autodesk",
+    "site": "Ext"
+   }
+  },
+  {
+   "name": "MongoDB",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Database software",
+   "hq": "USA",
+   "glassdoor": 4.1,
+   "ats": {
+    "type": "greenhouse",
+    "board": "mongodb",
+    "verified": true
+   }
+  },
+  {
+   "name": "Stripe",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Payments infrastructure",
+   "hq": "USA",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "greenhouse",
+    "board": "stripe",
+    "verified": true
+   }
+  },
+  {
+   "name": "Cloudflare",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Network security & cloud",
+   "hq": "USA",
+   "glassdoor": 4.0,
+   "ats": {
+    "type": "greenhouse",
+    "board": "cloudflare",
+    "verified": true
+   }
+  },
+  {
+   "name": "Datadog",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Observability software",
+   "hq": "USA",
+   "glassdoor": 4.2,
+   "ats": {
+    "type": "greenhouse",
+    "board": "datadog",
+    "verified": true
+   }
+  },
+  {
+   "name": "Okta",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Identity security software",
+   "hq": "USA",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "greenhouse",
+    "board": "okta",
+    "verified": true
+   }
+  },
+  {
+   "name": "Twilio",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Communications software",
+   "hq": "USA",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "greenhouse",
+    "board": "twilio",
+    "verified": true
+   }
+  },
+  {
+   "name": "Elastic",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Search & observability software",
+   "hq": "USA",
+   "glassdoor": 4.2,
+   "ats": {
+    "type": "greenhouse",
+    "board": "elastic",
+    "verified": true
+   }
+  },
+  {
+   "name": "Databricks",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data & AI software",
+   "hq": "USA",
+   "glassdoor": 4.2,
+   "ats": {
+    "type": "greenhouse",
+    "board": "databricks",
+    "verified": true
+   }
+  },
+  {
+   "name": "HubSpot",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Marketing & CRM software",
+   "hq": "USA",
+   "glassdoor": 4.4
+  },
+  {
+   "name": "Thomson Reuters",
+   "aliases": [
+    "Reuters"
+   ],
+   "tier": 1,
+   "industry": "Information services & software",
+   "hq": "Canada",
+   "glassdoor": 4.0,
+   "ats": {
+    "type": "workday",
+    "host": "thomsonreuters.wd5.myworkdayjobs.com",
+    "tenant": "thomsonreuters",
+    "site": "External_Career_Site"
+   }
+  },
+  {
+   "name": "LSEG",
+   "aliases": [
+    "London Stock Exchange Group",
+    "Refinitiv"
+   ],
+   "tier": 1,
+   "industry": "Financial data & infrastructure",
+   "hq": "UK",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "workday",
+    "host": "lseg.wd3.myworkdayjobs.com",
+    "tenant": "lseg",
+    "site": "Careers"
+   }
+  },
+  {
+   "name": "Bloomberg",
+   "aliases": [
+    "Bloomberg LP"
+   ],
+   "tier": 1,
+   "industry": "Financial data & software",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "S&P Global",
+   "aliases": [
+    "S&P Global Market Intelligence",
+    "S&P Global Ratings"
+   ],
+   "tier": 1,
+   "industry": "Financial data & ratings",
+   "hq": "USA",
+   "glassdoor": 4.0,
+   "ats": {
+    "type": "workday",
+    "host": "spgi.wd5.myworkdayjobs.com",
+    "tenant": "spgi",
+    "site": "SPGI_Careers"
+   }
+  },
+  {
+   "name": "Moody's",
+   "aliases": [
+    "Moodys",
+    "Moody's Analytics"
+   ],
+   "tier": 1,
+   "industry": "Financial data & ratings",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "MSCI",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Financial data & analytics",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Experian",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data & analytics services",
+   "hq": "Ireland",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Dun & Bradstreet",
+   "aliases": [
+    "D&B"
+   ],
+   "tier": 1,
+   "industry": "Business data & analytics",
+   "hq": "USA",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "Wolters Kluwer",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Professional information & software",
+   "hq": "Netherlands",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "workday",
+    "host": "wk.wd3.myworkdayjobs.com",
+    "tenant": "wk",
+    "site": "External"
+   }
+  },
+  {
+   "name": "RELX",
+   "aliases": [
+    "LexisNexis",
+    "Elsevier",
+    "LexisNexis Risk Solutions"
+   ],
+   "tier": 1,
+   "industry": "Professional information & analytics",
+   "hq": "UK",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "workday",
+    "host": "relx.wd3.myworkdayjobs.com",
+    "tenant": "relx",
+    "site": "ElsevierJobs",
+    "verified": true
+   }
+  },
+  {
+   "name": "Gartner",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Research & advisory",
+   "hq": "USA",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Equinix",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "USA",
+   "glassdoor": 4.2,
+   "ats": {
+    "type": "workday",
+    "host": "equinix.wd1.myworkdayjobs.com",
+    "tenant": "equinix",
+    "site": "External"
+   }
+  },
+  {
+   "name": "Digital Realty",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Data centres & digital infrastructure",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Visa",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Payments technology",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "Mastercard",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Payments technology",
+   "hq": "USA",
+   "glassdoor": 4.3,
+   "ats": {
+    "type": "workday",
+    "host": "mastercard.wd1.myworkdayjobs.com",
+    "tenant": "mastercard",
+    "site": "CorporateCareers"
+   }
+  },
+  {
+   "name": "Accenture",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Professional services & technology consulting",
+   "hq": "Ireland",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Deloitte",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Professional services",
+   "hq": "UK",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "PwC",
+   "aliases": [
+    "PricewaterhouseCoopers"
+   ],
+   "tier": 1,
+   "industry": "Professional services",
+   "hq": "UK",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "workday",
+    "host": "pwc.wd3.myworkdayjobs.com",
+    "tenant": "pwc",
+    "site": "Global_Experienced_Careers"
+   }
+  },
+  {
+   "name": "EY",
+   "aliases": [
+    "Ernst & Young"
+   ],
+   "tier": 1,
+   "industry": "Professional services",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "KPMG",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Professional services",
+   "hq": "Netherlands",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "McKinsey & Company",
+   "aliases": [
+    "McKinsey"
+   ],
+   "tier": 1,
+   "industry": "Management consulting",
+   "hq": "USA",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Boston Consulting Group",
+   "aliases": [
+    "BCG"
+   ],
+   "tier": 1,
+   "industry": "Management consulting",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "Bain & Company",
+   "aliases": [
+    "Bain"
+   ],
+   "tier": 1,
+   "industry": "Management consulting",
+   "hq": "USA",
+   "glassdoor": 4.4
+  },
+  {
+   "name": "Baker McKenzie",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Clifford Chance",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Linklaters",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Allen & Overy",
+   "aliases": [
+    "A&O Shearman"
+   ],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Freshfields",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Legal services",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "GE HealthCare",
+   "aliases": [
+    "GE Healthcare"
+   ],
+   "tier": 1,
+   "industry": "Medical technology (B2B)",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "aliases": [
+    "Thermo Fisher"
+   ],
+   "tier": 1,
+   "industry": "Life-science tools & services",
+   "hq": "USA",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Agilent",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Life-science & lab solutions",
+   "hq": "USA",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Hexagon",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Industrial software & sensors",
+   "hq": "Sweden",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Bentley Systems",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Infrastructure software",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Xerox",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Document & workplace solutions",
+   "hq": "USA",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Stryker",
+   "aliases": [],
+   "tier": 1,
+   "industry": "Medical technology (B2B)",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Clearwater Analytics",
+   "aliases": [
+    "CWAN",
+    "Clearwater Analytics (CWAN)"
+   ],
+   "tier": 1,
+   "industry": "Investment accounting SaaS",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Checkout.com",
+   "aliases": [],
+   "tier": 1,
+   "industry": "B2B payments platform",
+   "hq": "UK",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "MSA Safety",
+   "aliases": [
+    "MSA - The Safety Company",
+    "MSA The Safety Company"
+   ],
+   "tier": 1,
+   "industry": "Industrial safety equipment (B2B)",
+   "hq": "USA",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "PCCW",
+   "aliases": [
+    "HKT",
+    "PCCW Global",
+    "PCCW Solutions",
+    "HKT Limited",
+    "PCCW Limited"
+   ],
+   "tier": 2,
+   "industry": "Telecom & enterprise ICT solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.2
+  },
+  {
+   "name": "HKBN",
+   "aliases": [
+    "HKBN Enterprise Solutions",
+    "HKBN Ltd"
+   ],
+   "tier": 2,
+   "industry": "Telecom & enterprise ICT solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "SmarTone",
+   "aliases": [
+    "SmarTone Telecommunications"
+   ],
+   "tier": 2,
+   "industry": "Telecom & enterprise solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.2
+  },
+  {
+   "name": "Hutchison Telecommunications Hong Kong",
+   "aliases": [
+    "3HK",
+    "Hutchison Telecom",
+    "HGC Global Communications",
+    "HGC"
+   ],
+   "tier": 2,
+   "industry": "Telecom & enterprise ICT solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.3
+  },
+  {
+   "name": "SUNeVision",
+   "aliases": [
+    "iAdvantage"
+   ],
+   "tier": 2,
+   "industry": "Data centres",
+   "hq": "Hong Kong",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "Jardine Engineering Corporation",
+   "aliases": [
+    "JEC",
+    "Jardine Engineering"
+   ],
+   "tier": 2,
+   "industry": "Engineering & building services",
+   "hq": "Hong Kong",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "Gammon Construction",
+   "aliases": [
+    "Gammon"
+   ],
+   "tier": 2,
+   "industry": "Construction & engineering",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Jardine Matheson",
+   "aliases": [
+    "Jardines",
+    "Jardine Pacific",
+    "Jardine OneSolution",
+    "Jardine Schindler"
+   ],
+   "tier": 2,
+   "industry": "Conglomerate (B2B divisions)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Swire",
+   "aliases": [
+    "Swire Pacific",
+    "John Swire & Sons",
+    "Swire Properties",
+    "HAECO"
+   ],
+   "tier": 2,
+   "industry": "Conglomerate (property, aviation services)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Hongkong Land",
+   "aliases": [
+    "Hong Kong Land"
+   ],
+   "tier": 2,
+   "industry": "Commercial property (office leasing)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Kerry Logistics",
+   "aliases": [
+    "Kerry Logistics Network"
+   ],
+   "tier": 2,
+   "industry": "Logistics & supply chain",
+   "hq": "Hong Kong",
+   "glassdoor": 3.3
+  },
+  {
+   "name": "Towngas",
+   "aliases": [
+    "The Hong Kong and China Gas Company",
+    "Hong Kong and China Gas"
+   ],
+   "tier": 2,
+   "industry": "Energy & utilities",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "CLP",
+   "aliases": [
+    "CLP Power",
+    "CLP Holdings",
+    "CLPe Solutions"
+   ],
+   "tier": 2,
+   "industry": "Energy & utilities",
+   "hq": "Hong Kong",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "HK Electric",
+   "aliases": [
+    "The Hongkong Electric Company"
+   ],
+   "tier": 2,
+   "industry": "Energy & utilities",
+   "hq": "Hong Kong",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "CK Infrastructure",
+   "aliases": [
+    "CKI"
+   ],
+   "tier": 2,
+   "industry": "Infrastructure",
+   "hq": "Hong Kong",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "Hutchison Ports",
+   "aliases": [
+    "Hongkong International Terminals"
+   ],
+   "tier": 2,
+   "industry": "Ports & logistics",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Pacific Basin Shipping",
+   "aliases": [
+    "Pacific Basin"
+   ],
+   "tier": 2,
+   "industry": "Shipping (B2B)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "ASMPT",
+   "aliases": [
+    "ASM Pacific Technology"
+   ],
+   "tier": 2,
+   "industry": "Semiconductor equipment",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "VTech",
+   "aliases": [
+    "VTech Holdings"
+   ],
+   "tier": 2,
+   "industry": "Electronics manufacturing (incl. contract mfg)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "Johnson Electric",
+   "aliases": [],
+   "tier": 2,
+   "industry": "Motion systems manufacturing (B2B)",
+   "hq": "Hong Kong",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Li & Fung",
+   "aliases": [
+    "LF Logistics"
+   ],
+   "tier": 2,
+   "industry": "Supply-chain solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "HKEX",
+   "aliases": [
+    "Hong Kong Exchanges and Clearing"
+   ],
+   "tier": 2,
+   "industry": "Financial market infrastructure",
+   "hq": "Hong Kong",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Octopus Cards",
+   "aliases": [
+    "Octopus Holdings",
+    "Octopus"
+   ],
+   "tier": 2,
+   "industry": "Payments solutions",
+   "hq": "Hong Kong",
+   "glassdoor": 3.5
+  },
+  {
+   "name": "Synergis",
+   "aliases": [
+    "Synergis Holdings"
+   ],
+   "tier": 2,
+   "industry": "Facility management services",
+   "hq": "Hong Kong",
+   "glassdoor": 3.1
+  },
+  {
+   "name": "ATAL Engineering",
+   "aliases": [
+    "ATAL"
+   ],
+   "tier": 2,
+   "industry": "Engineering & building services",
+   "hq": "Hong Kong",
+   "glassdoor": 3.2
+  },
+  {
+   "name": "Chevalier",
+   "aliases": [
+    "Chevalier International"
+   ],
+   "tier": 2,
+   "industry": "Engineering & building services",
+   "hq": "Hong Kong",
+   "glassdoor": 3.0
+  },
+  {
+   "name": "Shun Tak",
+   "aliases": [
+    "Shun Tak Holdings"
+   ],
+   "tier": 2,
+   "industry": "Conglomerate",
+   "hq": "Hong Kong",
+   "glassdoor": 3.3
+  },
+  {
+   "name": "Airwallex",
+   "aliases": [],
+   "tier": 2,
+   "industry": "B2B payments software",
+   "hq": "Singapore/Australia",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "HSBC",
+   "aliases": [
+    "Hang Seng Bank",
+    "The Hongkong and Shanghai Banking Corporation"
+   ],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Standard Chartered",
+   "aliases": [
+    "Standard Chartered Bank"
+   ],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Citi",
+   "aliases": [
+    "Citibank",
+    "Citigroup"
+   ],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "JPMorgan Chase",
+   "aliases": [
+    "J.P. Morgan",
+    "JPMorgan",
+    "JP Morgan"
+   ],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Goldman Sachs",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Morgan Stanley",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "BNP Paribas",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "France",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "UBS",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking & wealth",
+   "hq": "Switzerland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Deutsche Bank",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "Germany",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Barclays",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Banking",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "AXA",
+   "aliases": [
+    "AXA Hong Kong"
+   ],
+   "tier": 3,
+   "industry": "Insurance",
+   "hq": "France",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Allianz",
+   "aliases": [
+    "Allianz Global Investors",
+    "Allianz Partners"
+   ],
+   "tier": 3,
+   "industry": "Insurance & asset management",
+   "hq": "Germany",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Zurich",
+   "aliases": [
+    "Zurich Insurance"
+   ],
+   "tier": 3,
+   "industry": "Insurance",
+   "hq": "Switzerland",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Chubb",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Insurance",
+   "hq": "Switzerland",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Manulife",
+   "aliases": [
+    "Manulife Investment Management"
+   ],
+   "tier": 3,
+   "industry": "Insurance & wealth",
+   "hq": "Canada",
+   "glassdoor": 3.8,
+   "ats": {
+    "type": "workday",
+    "host": "manulife.wd3.myworkdayjobs.com",
+    "tenant": "manulife",
+    "site": "MFCJH_Jobs",
+    "verified": true
+   }
+  },
+  {
+   "name": "Sun Life",
+   "aliases": [
+    "Sun Life Hong Kong",
+    "Sun Life Financial"
+   ],
+   "tier": 3,
+   "industry": "Insurance & wealth",
+   "hq": "Canada",
+   "glassdoor": 3.9,
+   "ats": {
+    "type": "workday",
+    "host": "sunlife.wd3.myworkdayjobs.com",
+    "tenant": "sunlife",
+    "site": "Experienced-Jobs",
+    "verified": true
+   }
+  },
+  {
+   "name": "Prudential",
+   "aliases": [
+    "Prudential Hong Kong",
+    "Prudential plc"
+   ],
+   "tier": 3,
+   "industry": "Insurance",
+   "hq": "UK",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "MetLife",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Insurance",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Bupa",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Health insurance & care",
+   "hq": "UK",
+   "glassdoor": 3.6
+  },
+  {
+   "name": "Cigna",
+   "aliases": [
+    "Cigna Healthcare"
+   ],
+   "tier": 3,
+   "industry": "Health insurance",
+   "hq": "USA",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Fidelity International",
+   "aliases": [
+    "Fidelity"
+   ],
+   "tier": 3,
+   "industry": "Asset management",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "BlackRock",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Asset management",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Schroders",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Asset management",
+   "hq": "UK",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "American Express",
+   "aliases": [
+    "Amex"
+   ],
+   "tier": 3,
+   "industry": "Payments & financial services",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "PayPal",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Payments",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Google",
+   "aliases": [
+    "Google Cloud",
+    "YouTube"
+   ],
+   "tier": 3,
+   "industry": "Technology",
+   "hq": "USA",
+   "glassdoor": 4.3
+  },
+  {
+   "name": "Apple",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Technology",
+   "hq": "USA",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Amazon",
+   "aliases": [
+    "Amazon Web Services",
+    "AWS"
+   ],
+   "tier": 3,
+   "industry": "Technology & cloud",
+   "hq": "USA",
+   "glassdoor": 3.7
+  },
+  {
+   "name": "Meta",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Technology",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Uber",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Technology",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Airbnb",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Technology / travel",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "Booking.com",
+   "aliases": [
+    "Booking Holdings",
+    "Agoda"
+   ],
+   "tier": 3,
+   "industry": "Travel technology",
+   "hq": "Netherlands",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Expedia Group",
+   "aliases": [
+    "Expedia"
+   ],
+   "tier": 3,
+   "industry": "Travel technology",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Marriott International",
+   "aliases": [
+    "Marriott"
+   ],
+   "tier": 3,
+   "industry": "Hospitality",
+   "hq": "USA",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Hilton",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Hospitality",
+   "hq": "USA",
+   "glassdoor": 4.3
+  },
+  {
+   "name": "Hyatt",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Hospitality",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "IHG Hotels & Resorts",
+   "aliases": [
+    "IHG",
+    "InterContinental Hotels Group"
+   ],
+   "tier": 3,
+   "industry": "Hospitality",
+   "hq": "UK",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Pfizer",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Roche",
+   "aliases": [
+    "Roche Diagnostics"
+   ],
+   "tier": 3,
+   "industry": "Pharmaceuticals & diagnostics",
+   "hq": "Switzerland",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Novartis",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "Switzerland",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "AstraZeneca",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "UK",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "MSD",
+   "aliases": [
+    "Merck Sharp & Dohme"
+   ],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "USA",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Sanofi",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "France",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "GSK",
+   "aliases": [
+    "GlaxoSmithKline"
+   ],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "UK",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Bayer",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals & life science",
+   "hq": "Germany",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Abbott",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Healthcare",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Johnson & Johnson",
+   "aliases": [
+    "J&J",
+    "Johnson & Johnson Innovative Medicine",
+    "Johnson & Johnson MedTech"
+   ],
+   "tier": 3,
+   "industry": "Healthcare",
+   "hq": "USA",
+   "glassdoor": 4.2
+  },
+  {
+   "name": "Medtronic",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Medical technology",
+   "hq": "Ireland",
+   "glassdoor": 4.0
+  },
+  {
+   "name": "Philips",
+   "aliases": [
+    "Royal Philips"
+   ],
+   "tier": 3,
+   "industry": "Health technology",
+   "hq": "Netherlands",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Tesla",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Automotive & energy",
+   "hq": "USA",
+   "glassdoor": 3.4
+  },
+  {
+   "name": "BMW",
+   "aliases": [
+    "BMW Group"
+   ],
+   "tier": 3,
+   "industry": "Automotive",
+   "hq": "Germany",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Mercedes-Benz",
+   "aliases": [
+    "Mercedes Benz"
+   ],
+   "tier": 3,
+   "industry": "Automotive",
+   "hq": "Germany",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Royal Caribbean Group",
+   "aliases": [
+    "Royal Caribbean"
+   ],
+   "tier": 3,
+   "industry": "Travel & cruise",
+   "hq": "USA",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Novo Nordisk",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Pharmaceuticals",
+   "hq": "Denmark",
+   "glassdoor": 4.1
+  },
+  {
+   "name": "Galderma",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Dermatology / pharmaceuticals",
+   "hq": "Switzerland",
+   "glassdoor": 3.8
+  },
+  {
+   "name": "Pierre Fabre",
+   "aliases": [
+    "Laboratoires Pierre Fabre"
+   ],
+   "tier": 3,
+   "industry": "Pharmaceuticals & dermo-cosmetics",
+   "hq": "France",
+   "glassdoor": 3.9
+  },
+  {
+   "name": "Dyson",
+   "aliases": [],
+   "tier": 3,
+   "industry": "Consumer technology",
+   "hq": "UK / Singapore",
+   "glassdoor": 3.6
+  }
+ ]
+}
