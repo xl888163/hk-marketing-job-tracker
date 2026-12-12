@@ -1,12 +1,201 @@
 {
-  "updatedAt": "2026-12-12T14:57:50.999Z",
+  "updatedAt": "2026-12-12T16:08:57.995Z",
+  "techSkills": {
+    "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
+    "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
+    "Analytics": "google analytics|\\bga4\\b|adobe analytics|looker|tableau|power bi|data studio|amplitude|mixpanel|hotjar|google tag manager|\\bgtm\\b(?! strategy)",
+    "SEO / SEM": "\\bseo\\b|\\bsem\\b|search engine|google ads|adwords|paid search|keyword|semrush|ahrefs|\\bgeo\\b",
+    "Paid social": "meta ads|facebook ads|linkedin ads|linkedin campaign manager|paid social|programmatic|\\bdsp\\b|trade desk",
+    "ABM / demand gen": "\\babm\\b|account[- ]based|demand gen|lead gen|pipeline|\\bmql\\b|\\bsql\\b(?=.*lead)|6sense|demandbase|zoominfo",
+    "CMS / web": "\\bcms\\b|wordpress|sitecore|adobe experience manager|\\baem\\b|drupal|contentful|webflow|html|landing page",
+    "Design / content tools": "adobe creative|photoshop|illustrator|indesign|premiere|after effects|figma|canva",
+    "Data / SQL": "\\bsql\\b|python|excel|bigquery|\\bvba\\b",
+    "AI tools": "chatgpt|generative ai|gen ?ai|\\bllm\\b|copilot|midjourney|ai tools",
+    "Events / trade shows": "trade show|exhibition|events? management|conference|webinar",
+    "E-commerce": "e-?commerce|shopify|marketplace|tmall|hktvmall",
+    "Social media": "social media|instagram|xiaohongshu|little red book|wechat|weibo|linkedin page|community management",
+    "PR / comms": "press release|media relations|public relations|corporate communications|internal communications",
+    "Languages: Cantonese": "cantonese",
+    "Languages: Mandarin": "mandarin|putonghua",
+    "Languages: English": "english",
+    "Degree required": "bachelor|degree in|university degree|master'?s"
+  },
+  "cvKeywords": null,
   "sources": [
+    {
+      "name": "SGS",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "found": 0,
+      "url": "https://jobs.smartrecruiters.com/SGS"
+    },
+    {
+      "name": "Salesforce",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "Workday",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
+    },
+    {
+      "name": "Adobe",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+    },
+    {
+      "name": "NVIDIA",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+    },
+    {
+      "name": "Autodesk",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+    },
+    {
+      "name": "MongoDB",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 1,
+      "url": "https://boards.greenhouse.io/mongodb"
+    },
+    {
+      "name": "Stripe",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/stripe"
+    },
+    {
+      "name": "Cloudflare",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/cloudflare"
+    },
+    {
+      "name": "Datadog",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/datadog"
+    },
+    {
+      "name": "Okta",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/okta"
+    },
+    {
+      "name": "Twilio",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/twilio"
+    },
+    {
+      "name": "Elastic",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/elastic"
+    },
+    {
+      "name": "Databricks",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/databricks"
+    },
+    {
+      "name": "Thomson Reuters",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "LSEG",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
+    },
+    {
+      "name": "S&P Global",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
+    },
+    {
+      "name": "Wolters Kluwer",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://wk.wd3.myworkdayjobs.com/External"
+    },
+    {
+      "name": "RELX",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
+    },
+    {
+      "name": "Equinix",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Mastercard",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
+    },
+    {
+      "name": "Manulife",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
+    },
+    {
+      "name": "Sun Life",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
+    },
     {
       "name": "LinkedIn search",
       "type": "linkedin",
       "status": "partial (rate-limited)",
-      "found": 24,
-      "excluded": 5,
+      "found": 0,
+      "excluded": 0,
       "url": "https://www.linkedin.com/jobs/"
     }
   ],
@@ -210,7 +399,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -253,7 +442,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -301,13 +490,26 @@
       "excludeReason": "",
       "tier": 4,
       "category": "Unclassified",
-      "industry": "",
+      "industry": "Banking",
       "hq": "",
       "glassdoor": null,
       "careersUrl": "",
       "level": "Manager",
-      "skills": [],
-      "yearsExp": null
+      "skills": [
+        "Paid social",
+        "AI tools",
+        "Social media",
+        "Languages: Cantonese",
+        "Languages: English",
+        "Degree required"
+      ],
+      "yearsExp": "5+ yrs",
+      "description": "About the Role\nZA Bank is looking for a Marketing Manager, Brand & Media to support the planning and execution of integrated marketing and media initiatives across online and offline channels. The role will work closely with internal stakeholders, agencies, media partners, and vendors to strengthen brand awareness, optimize media investments, and support customer acquisition and engagement objectives.\n\nThe successful candidate should possess strong media planning and campaign management experience, a commercial mindset, and an interest in leveraging AI and emerging marketing technologies to improve marketing effectiveness.\n\nKey Responsibilities\nMedia Planning & Campaign Management\n\n• Support the development and execution of integrated media plans across digital and traditional channels, including paid social, search, programmatic, video, KOL, OOH, transit, print, and TV.\n\n• Manage media campaign execution, optimization, performance tracking, and post-campaign evaluation.\n\n• Monitor budget utilization and recommend adjustments to improve media effectiveness and ROI.\n\n• Work closely with media agencies and vendors to ensure campaigns are delivered efficiently and in line with business objectives.\n\nAI & Marketing Innovation\n\n• Leverage AI tools and automation solutions to improve campaign planning, audience targeting, content development, reporting, and performance analysis.\n\n• Stay informed of emerging AI and marketing technologies and recommend practical applications where appropriate.\n\n• Partner with Data, Product, Growth, and Technology teams to support AI-enabled marketing initiatives.\n\n• Ensure the responsible use of AI in accordance with data privacy, regulatory, and brand governance requirements.\n\nMedia Partnerships & Commercial Management\n\n• Manage day-to-day relationships with media owners, publishers, agencies, and marketing partners.\n\n• Support commercial discussions and negotiations to secure competitive rates, value-added opportunities, and effective media placements.\n\n• Evaluate media proposals and recommendations to ensure alignment with campaign objectives and budgets.\n\nBrand Partnerships & Marketing Initiatives\n\n• Identify and support partnership opportunities with merchants, brands, platforms, and content creators.\n\n• Coordinate co-marketing campaigns, sponsorships, events, and promotional activities.\n\n• Work with internal and external stakeholders to ensure campaigns are executed effectively and on schedule.\n\nBrand & Content Support\n\n• Support the development and execution of integrated brand campaigns across paid, owned, and earned channels.\n\n• Collaborate with creative, social media, and content teams to deliver engaging and consistent brand communications.\n\n• Coordinate with Product, Growth, and Customer Experience teams to ensure marketing initiatives support both brand and business outcomes.\n\nCampaign Measurement & Reporting\n\n• Track campaign performance using relevant media and marketing metrics.\n\n• Prepare regular performance reports and provide insights and recommendations for optimization.\n\n• Support brand tracking, media effectiveness assessments, and marketing analytics initiatives.\n\nWhat We're Looking For\n\n• 5+ years of experience in brand marketing, media planning, integrated marketing, or related fields.\n\n• Experience managing media campaigns across both digital and traditional media channels in Hong Kong.\n\n• Familiarity with AI tools and marketing technologies, with practical experience applying them to campaign planning, content development, optimization, or reporting.\n\n• Strong understanding of media metrics, campaign analytics, attribution, and performance measurement.\n\n• Experience working with agencies, media owners, and external partners.\n\n• Strong communication, stakeholder management, and collaboration skills.\n\n• Commercial mindset with good negotiation and vendor management capabilities.\n\n• Ability to manage multiple initiatives and deadlines in a fast-paced environment.\n\n• Knowledge of the Hong Kong media landscape, consumer trends, and social media ecosystem.\n\n• Bachelor's degree in Marketing, Communications, Business, or a related discipline.\n\nNice to Have\n\n• Experience in banking, fintech, insurance, or other regulated industries.\n\n• Media agency background.\n\n• Experience with programmatic advertising, performance marketing, and brand measurement tools.\n\n• Exposure to advertising compliance and regulatory requirements.\n\n• Established network with Hong Kong media owners, agencies, and marketing partners.\n\n• Fluency in English and Chinese (Cantonese and written Chinese).\n\nMandatory Reference Checking Scheme\nMandatory Reference Checking Scheme (MRC Scheme) may be applicable for certain relevant positions. It is a standardised reference-checking arrangement that is designed to support the integrity of \"authorized institutions\" regulated by the Hong Kong Monetary Authority (HKMA). Pursuant to the MRC scheme, our Bank will conduct a mandatory reference check by requesting information from each relevant former and current employer of applicants. For more details about the MRC Scheme, please visit the website of the Hong Kong Association of Banks: https://www.hkab.org.hk/en/page/5/mandatory-reference-checking-scheme-phase-2\n\nApplicants who are not invited for an interview within the 8 weeks after submission of application may assume their applications unsuccessful. We may review applications received for suitability for other posts within the Company. All personal data provided will be treated in strict confidence and used strictly for recruitment-related purposes only. We shall retain the personal data of unsuccessful applicants for a period of 24 months upon receipt of such application.",
+      "seniority": "Mid-Senior level",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Banking",
+      "applicants": "Over 200 applicants",
+      "detailTried": true
     },
     {
       "id": "li:4496427468",
@@ -600,6 +802,90 @@
       "detailTried": true
     },
     {
+      "id": "li:4497390836",
+      "linkedinId": "4497390836",
+      "title": "Marketing Manager",
+      "company": "Pierre Fabre",
+      "location": "Hong Kong, Hong Kong SAR",
+      "postedDate": "2026-12-05",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-at-laboratoires-pierre-fabre-4497390836",
+      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-at-laboratoires-pierre-fabre-4497390836",
+      "companyLinkedIn": "https://fr.linkedin.com/company/pierre-fabre",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "marketing manager",
+      "firstSeen": "2026-12-12T14:51:07.279Z",
+      "companyKey": "laboratoires-pierre-fabre",
+      "lastSeen": "2026-12-12T14:51:07.279Z",
+      "companyRaw": "Laboratoires Pierre Fabre",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 3,
+      "category": "Tier 3 · Western MNC",
+      "industry": "Pharmaceuticals & dermo-cosmetics",
+      "hq": "France",
+      "glassdoor": 3.9,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "SEO / SEM",
+        "Data / SQL",
+        "Languages: Cantonese",
+        "Languages: English"
+      ],
+      "yearsExp": "8–10 yrs",
+      "description": "About Eau Thermale Avène\nAs a global leader in dermo-cosmetic skincare, Eau Thermale Avène is BORN FROM THE MEDICINE OF THE SKIN. Deeply rooted in French pharmaceutical rigor, our cutting-edge dermatological expertise is dedicated to studying skin pathologies alongside healthcare professionals to treat all skin disorders effectively. By combining advanced medical research with manufacturing protocols comparable to those of the pharmaceutical industry, we design highly effective dermo-cosmetic skincare treatments to strengthen our positive impact on consumers' and patients' quality of life. Join us to drive the growth of a diverse portfolio of hero products dedicated to skin health, safety, and scientific innovation.\n\nJob Description:\nReporting to the Director, you will spearhead localized marketing plans across Hong Kong—spanning 360° product launches, digital activation, trade marketing, and retail visual merchandising—to translate market insights, consumer trends, and clear KPIs into sustainable brand growth while driving market share and sales targets.\nKey Responsibilities\nBrand Ownership & Business Planning\n\n• Ensure all day-to-day marketing materials, retail touchpoints, and consumer communications project a consistent brand image aligned with global brand guidelines.\n\n• Manage product forecasting and partner closely with key accounts on forecast alignment to support stock availability and commercial targets.\n\n• Adapt global consumer and healthcare professional (HCP) journey frameworks to Hong Kong market dynamics, translating local market insights, consumer trends, and competitive dynamics into impactful tactical campaigns.\n\nIntegrated 360° Go-to-Market & Digital Activation\n\n• Initiate, develop, and activate high-impact launches and localized integrated 360° go-to-market plans tailored to Hong Kong consumer needs, coordinating closely with the sales team and leveraging media and KOL partnerships with agility to maximize brand impact, market share, sales targets, and ROI.\n\n• Drive digital excellence by partnering with external agencies on localized initiatives, spanning paid media, SEO, GEO, and social content management.\n\nTrade Marketing & Retail Visual Merchandising\n\n• Own the full-year promotion calendar and lead promotional performance analysis, working with the support of the junior marketer to optimize future promotional plans.\n\n• Initiate and execute wall displays, wall revamps, and store refits to keep point-of-sale materials consistent with our brand image, alongside out-of-wall displays and high-impact campaign secondary displays supporting key brand launches and seasonal campaigns.\n\nPerformance, Budget & Cross-Functional Leadership\n\n• Monitor and analyze campaign KPIs alongside scan sales and market share performance, translating consumer behavior and category dynamics into sustainable brand growth and data-driven optimization recommendations for the Director.\n\n• Maintain monthly A&P tracking for assigned projects, actively managing trade-offs, timelines, dependencies, and resource constraints to enable on-budget campaign delivery and robust ROI.\n\n• Demonstrate strong end-to-end ownership and accountability in the absence of large support teams, partnering closely with Sales, key accounts, Finance, and external media agencies to keep projects moving smoothly.\n\n• Work closely with the junior marketer with a clear division of work, providing mentorship and coaching on campaign execution and tool utilization to achieve shared goals.\n\nWhat success looks like\n\n• Proactive, solution-driven ownership backed by key account and agency partnerships that elevate the pace and effectiveness of execution.\n\n• Passionate about beauty and skincare, building consumer-centric, insight-led marketing plans that translate local market trends into sustainable brand and sales growth.\n\n• High-impact, locally relevant launches and campaigns delivered on time with agility, resilience, and seamless multitasking across priorities.\n\n• Self-driven mindset fueled by intellectual curiosity and continuous learning, turning performance insights into sharper strategies and ongoing growth.\n\nQualifications & Experience\n\n• Experience: 8–10 years of marketing management or related experience within FMCG MNCs is required, with at least 2 years in the beauty industry preferred; background in dermo-cosmetic or pharmaceutical-grade skincare is a strong advantage.\n\n• Product & Campaign Expertise: Proven track record in product development (market and competitor analysis, trend forecasting, concept creation, and storytelling) as well as successful product launches demonstrating efficient media investment and KOL engagement.\n\n• Languages: Fluency in Cantonese and advanced proficiency in written Chinese are required, alongside strong English communication skills.",
+      "seniority": "Mid-Senior level",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Pharmaceutical Manufacturing",
+      "applicants": "80 applicants",
+      "detailTried": true
+    },
+    {
+      "id": "li:4494842172",
+      "linkedinId": "4494842172",
+      "title": "Marketing Strategy Manager - English speaker",
+      "company": "Fever",
+      "location": "Hong Kong, Hong Kong SAR",
+      "postedDate": "2026-12-05",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-strategy-manager-english-speaker-at-fever-4494842172",
+      "url": "https://hk.linkedin.com/jobs/view/marketing-strategy-manager-english-speaker-at-fever-4494842172",
+      "companyLinkedIn": "https://es.linkedin.com/company/fever-up",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "marketing manager",
+      "firstSeen": "2026-12-12T14:51:07.279Z",
+      "companyKey": "fever",
+      "lastSeen": "2026-12-12T14:51:07.279Z",
+      "companyRaw": "Fever",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 4,
+      "category": "Unclassified",
+      "industry": "Software Development",
+      "hq": "",
+      "glassdoor": null,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "CRM",
+        "Data / SQL",
+        "E-commerce",
+        "Social media",
+        "Languages: Mandarin",
+        "Languages: English"
+      ],
+      "yearsExp": "8+ yrs",
+      "description": "Hey there!\n\nWe’re Fever, the world’s leading tech platform for culture and live entertainment.\n\nOur mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment.\n\nEvery month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences.\n\nOur results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right?\n\nTo achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment!\n\nReady to be part of the experience?\n\nNow, let’s discuss this role and what you will do to help achieve Fever’s mission.\n\nMeet The Team\n\nAs the Marketing Strategy team, we drive growth by attracting new users and increasing the reach, visibility, and sales of our experiences and brands. We create data-driven campaigns that connect with the right audiences across channels like Meta, TikTok, Google, TV, and more. From strategy to execution, we’re focused on generating awareness, boosting engagement, and turning interest into action.\n\nJoin us and help shape the campaigns that inspire millions to discover and book unforgettable experiences.\n\nThe Role\n\nAs Marketing Strategy Manager, you will serve as the commercial and strategic engine behind Fever's marketing strategy for the APAC market, including our marketing support for high-impact global IP partnerships such as F1 and Harry Potter. You will hold full budget ownership for chinese consumers marketing activity, blending advanced data analytics with deep fluency in China's distinct digital ecosystem — WeChat and Alipay Mini Programs, Douyin, Xiaohongshu, Tencent Ads, Bilibili, and ByteDance's Ocean Engine — to drive audience growth and engagement in the region. By uniting cross-functional teams (Business Strategy, Growth, Creative, Product) with China-based agencies, KOL/MCN partners, and platform contacts, you will shape and evolve Fever's China marketing playbook.\n\nWhat You´ll Do\n\n• Own the end-to-end marketing strategy for our APAC experiences, driving demand, visibility, and long-term growth across a broad portfolio of high-impact experiences.\n\n• Develop compelling, scalable marketing strategies for exclusive experiences in APAC, including strategic partner events (F1, Harry Potter) and Fever Originals adapted for the local consumer.\n\n• Lead multi-channel digital marketing campaigns across APAC’s core paid and organic ecosystem — WeChat, ByteDance's Ocean Engine (Douyin/Toutiao), Xiaohongshu, and Baidu — ensuring consistent performance and strong ROI.\n\n• Work closely with Business Strategy, Growth Marketing, and Product teams to analyze performance and define marketing strategy for APAC, including surface strategy (WeChat/Alipay Mini Program).\n\n• Design and manage Fever's KOL/KOC and MCN strategy: identify, negotiate with, and manage relationships with Multi-Channel Networks and creators across Xiaohongshu, Douyin, and WeChat to drive cost-efficient acquisition.\n\n• Own paid performance marketing setup and optimization across Tencent Ads and ByteDance Ocean Engine.\n\n• Coordinate cross-functionally with Creative, Design, Media, CRM, Content, and Product teams to ensure unified, high-impact marketing execution, including localization beyond translation (visual density, trust signals, review/rating mechanics).\n\n• Lead meetings with internal teams and strategic partners to ensure alignment, progress, and successful delivery of key projects.\n\n• Oversee and optimize marketing budgets and take full ownership of the region P&L.\n\n• Drive strategic planning and forecasting to support revenue growth and audience penetration.\n\n• Leverage advanced data insights to guide decision-making and refine marketing models.\n\nWho You Are\n\n• 8+ years of experience in digital and growth marketing, with proven hands-on expertise in the Chinese digital ecosystem — Tencent Ads, ByteDance Ocean Engine, Xiaohongshu, Bilibili, Baidu — gained either in-market or managing China campaigns remotely.\n\n• Direct working knowledge of China's platform landscape: WeChat (Mini Programs, Official Accounts, WeChat Pay), Alipay, Douyin, Xiaohongshu, and how discovery-to-purchase journeys differ from Western funnels.\n\n• Experience running or commissioning KOL/KOC campaigns and negotiating with MCNs, including understanding of typical fee structures and tiering (head KOL / mid-tier / KOC).\n\n• Demonstrated ability to design and execute large-scale marketing strategies with measurable business impact.\n\n• Highly analytical mindset, with strong command of performance metrics, forecasting, and P&L-driven decision-making.\n\n• Familiarity with China-specific consumer growth mechanics (pintuan/group buying, social gifting, live-commerce) and judgment on which apply to a premium live-experience product.\n\n• Understanding of the regulatory and operational layer relevant to marketing execution in China.\n\n• Excellent executive communication skills, with the ability to lead meetings with partners and internal teams effectively.\n\n• Native/bilingual level of English; professional working proficiency in Mandarin Chinese strongly preferred (spoken and written), given direct coordination with China-based agencies, KOLs/MCNs, and platform partners.\n\n• Strong academic background in Business, Marketing, or a related field.\n\n• Experience in entertainment, experiential marketing, media, or consumer tech in the Chinese market is strongly preferred\n\n• Comfort operating as a remote-first APAC market lead, working asynchronously with APAC-based vendors/partners.\n\n• Prior experience supporting a foreign brand's marketing strategy targeted to Chinese consumers is a strong plus, including navigating the \"why should I trust a foreign brand\".\n\n• Interest in developing your career at Fever and working from Shanghai.\n\nWhy You´ll Love It Here\n\n• Attractive compensation package with room to grow.\n\n• 40% discount on all Fever events and experiences.\n\n• Language learning support: English and Spanish lessons.\n\n• Hybrid work setup\n\n• Dynamic international team: a young, talented group creating a great work environment.\n\nThank you for considering joining Fever. We cannot wait to learn more about you!\n\nIf you want to learn more about us: Fever's Blog | Tech.Eu |TechCrunch\n\nFever is committed to creating an inclusive and diverse workspace where everyone's background and ideas count. Our main goal is to find the best possible talent regardless of place of birth, racial or ethnic origin, gender, gender identity, religion, opinion, sexual orientation, disability, pregnancy, marital status, age or caring responsibilities. We encourage everyone to apply!\n\nIf you require any kind of accommodation during the selection process please contact our Talent team so we can help you by providing a welcoming and seamless journey.\n\nIf you want to know more about how Fever processes your personal data, click here Fever - Candidate Privacy Notice",
+      "seniority": "Not Applicable",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Software Development",
+      "applicants": "69 applicants",
+      "detailTried": true
+    },
+    {
       "sourceId": "wd:sunlife:JR00130374",
       "title": "Senior Manager, Brand and Marketing",
       "location": "Hunghom, Kowloon, Hong Kong",
@@ -628,68 +914,6 @@
       "level": "Senior Manager",
       "skills": [],
       "yearsExp": "10+ yrs"
-    },
-    {
-      "id": "li:4497390836",
-      "linkedinId": "4497390836",
-      "title": "Marketing Manager",
-      "company": "Pierre Fabre",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-12-04",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-at-laboratoires-pierre-fabre-4497390836",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-at-laboratoires-pierre-fabre-4497390836",
-      "companyLinkedIn": "https://fr.linkedin.com/company/pierre-fabre",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "marketing manager",
-      "firstSeen": "2026-12-12T14:51:07.279Z",
-      "companyKey": "laboratoires-pierre-fabre",
-      "lastSeen": "2026-12-12T14:51:07.279Z",
-      "companyRaw": "Laboratoires Pierre Fabre",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 3,
-      "category": "Tier 3 · Western MNC",
-      "industry": "Pharmaceuticals & dermo-cosmetics",
-      "hq": "France",
-      "glassdoor": 3.9,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [],
-      "yearsExp": null
-    },
-    {
-      "id": "li:4494842172",
-      "linkedinId": "4494842172",
-      "title": "Marketing Strategy Manager - English speaker",
-      "company": "Fever",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-12-01",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-strategy-manager-english-speaker-at-fever-4494842172",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-strategy-manager-english-speaker-at-fever-4494842172",
-      "companyLinkedIn": "https://es.linkedin.com/company/fever-up",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "marketing manager",
-      "firstSeen": "2026-12-12T14:51:07.279Z",
-      "companyKey": "fever",
-      "lastSeen": "2026-12-12T14:51:07.279Z",
-      "companyRaw": "Fever",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 4,
-      "category": "Unclassified",
-      "industry": "",
-      "hq": "",
-      "glassdoor": null,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "Languages: English"
-      ],
-      "yearsExp": null
     },
     {
       "id": "li:4484022526",
@@ -774,6 +998,47 @@
       "detailTried": true
     },
     {
+      "id": "li:4492382975",
+      "linkedinId": "4492382975",
+      "title": "Segment Marketing Manager",
+      "company": "MSA Safety",
+      "location": "Hong Kong, Hong Kong SAR",
+      "postedDate": "2026-11-28",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/segment-marketing-manager-at-msa-the-safety-company-4492382975",
+      "url": "https://hk.linkedin.com/jobs/view/segment-marketing-manager-at-msa-the-safety-company-4492382975",
+      "companyLinkedIn": "https://www.linkedin.com/company/msa-the-safety-company",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "marketing manager",
+      "firstSeen": "2026-12-12T14:51:07.279Z",
+      "companyKey": "msa-the-safety-company",
+      "lastSeen": "2026-12-12T14:51:07.279Z",
+      "companyRaw": "MSA - The Safety Company",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · Western B2B MNC",
+      "industry": "Industrial safety equipment (B2B)",
+      "hq": "USA",
+      "glassdoor": 3.6,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "ABM / demand gen",
+        "Events / trade shows",
+        "Social media",
+        "Degree required"
+      ],
+      "yearsExp": null,
+      "description": "Overview\n\nAre you someone who is passionate, motivated, and driven to make a difference? If so, MSA Safety is the perfect fit for your career.\n\nAt MSA, SAFETY is who we are AND it is what we do. We are a purpose-driven company committed to deploying innovation and technology to deliver on our Mission to help protect people and assets all around the world. We continue to be relentless in our pursuit of solving our customers greatest problems so they can go home safe each and every day.\n\nAre you in? Read on for more details about this particular role.\n\nResponsibilities\n\nRegional Product & Market Ownership: Acts as the regional contact point for key products and applications, new product launches, market expansion strategies, and product & price positioning in alignment with trends and regulations.\n\n• Standard & Regulation Intelligence: Ability to independently read and interpret regional PPE standards and related regulations, ability to convert standards requirements into practical deliverables.\n\n• Cross-Functional Collaboration: Works closely with Sales, Product Marketing, MarCom, and Channel Partners to ensure strategic alignment and consistency.\n\n• Sales & Channel Enablement: Supports MSA sales teams, channel partners, and customer service with product training, sales enablement tools, and content creation (collateral, digital assets, and sales toolkits).\n\n• Customer-Centric Strategy: Develops deep insights into large accounts’ customer personas, journey mapping, buying processes, and pain points to craft impactful and differentiated selling propositions and product messaging, success cases.\n\n• Customer Experience & Loyalty: Drives initiatives to improve customer experience, customer loyalty, brand awareness, and customer-centric growth, ensuring customer insights are leveraged to refine messaging and engagement strategies.\n\n• Brand & Event Marketing: Supports regional trade shows, digital events, media planning, PR, CSR activities, and industrial lobbying efforts to strengthen MSA’s market presence\n\n• Market Intelligence & Competitive Analysis: Conducts competitive research, industry trend monitoring, and Voice of Customer (VOC) studies to refine MSA’s market positioning and identify opportunities and threats.\n\n• Upskilling Sales Team: Educates sales teams on Value Proposition while supporting Channel Partner (RSP/MSP) enablement and upskilling to enhance go-to-market execution.\n\nThis position plays a strategic role in driving the profitable growth of Fire Service and industrial PPE to enhance recurring revenue, improve customer satisfaction, and drive long-term business performance.\n\nGo-to-market Strategy & Demand Creation\n\n• Closely collaborate with the regional sales team to define and address business development targets within the region to meet growth, revenue plans, and profitability.\n\n• Collaboration with regional sales teams, executing demand creation programs, managing product launches, and optimizing lead generation strategies.\n\n• Developing comprehensive demand creation programs to drive short- and long-term profitable revenue growth within industry segments.\n\n• Executing leads generation and customer retention initiatives to drive customer engagement, customer loyalty, and recurring revenue.\n\n• Measure the success of strategy implementation through KPIs, adjust implementation tactics as needed, and optimize campaign performance to improve ROI.\n\nSales & Channel Enablement\n\n• Serves as the regional contact point for key products and applications.\n\n• Work closely with the global Product Marketing team to understand upcoming product launches or changes and address segment needs and changing requirements.\n\n• Support sales team, channel partners with the necessary tools, training, and resources to sell effectively. Improve communication of marketing-related information to distributors.\n\n• Upskilling the sales team by educating and conducting regular training sessions and workshops.\n\n• Define local price positioning, support SPRs, tenders, specification for projects, provide inputs for yearly price increases.\n\n• Develop and manage promotions in alignment with sales, Marcom and Price Manager.\n\n• Support distribution channel development through targeted activities and programs.\n\n• Support product compliance/local certification process.\n\nCustomer Centric & Account Engagement\n\n• Conducting analysis and profiling of targeted existing MSA customers and potential prospects in alignment with the sales team, focusing on high-value accounts.\n\n• Drive leads generation process and develop deep insights into identified prospects’/ large accounts’ customer mapping, customer journey, and nurturing process.\n\n• Craft impactful and differentiated selling propositions, tailored messaging, and success cases to improve the customer experience, customer loyalty, and brand awareness for customer-centric growth.\n\nMarket Insights & Competitive Intelligence\n\n• Keep a “real-time pulse” on market conditions, competitive activities, industry and technology trends, market size and share, as well as market growth rates, through market research and data analysis.\n\n• Provide feedback to the product development team and support regional VOC efforts related to new product, service, and solution development.\n\nBrand & Event Marketing\n\n• Support customer-facing activities, including major webinars, seminars, and trade shows.\n\n• Creation of marketing collateral in cooperation with the marcom team.\n\n• Drive content creation for communication tools in social media and digital presence.\n\nQualifications\n\nEducation Required:\n\n• Bachelor’s Degree in Marketing, Engineering, Business Administration or related discipline\n\n• In absence of a bachelor’s degree: demonstrated exposure to relevant subject matter through real life or previous work roles. Candidate has working knowledge of relevant subject matter.\n\nEducation Preferred:\n\n• Demonstrated exposure to high level business management fundamentals through real life or previous work roles. Candidate has working knowledge of marketing, product development, and business management.\n\nExperience Preferred:\n\n• Experience in developing go to market strategies within industries subject to regulatory requirements or business to business selling.",
+      "seniority": "Mid-Senior level",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Public Safety",
+      "applicants": "53 applicants",
+      "detailTried": true
+    },
+    {
       "sources": [
         "indeed"
       ],
@@ -788,7 +1053,7 @@
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -810,7 +1075,7 @@
     {
       "sourceId": "gh:mongodb:8395596",
       "title": "Revenue Marketing Manager",
-      "location": "Hong Kong SAR",
+      "location": "Hong Kong",
       "postedDate": "2026-11-23",
       "description": "MongoDB is looking for a talented and results-driven Revenue Marketing Manager/HKTW Marketing Lead based in Hong Kong to drive marketing and account based marketing programs for Hong Kong, Macau and Taiwan markets. This role works in close alignment with cross-functional stakeholders in sales, marketing, and partner teams. Key responsibilities include developing and executing integrated marketing plans that map to priority business objectives, including: online and offline demand generation programs that generate new prospects and advance existing opportunities. This role will report into the Director of North PacRim Marketing.\n\nThe working model for this position is hybrid with the expectation of being in the Hong Kong office 2-3 days per week, overseeing the HKTW region.\n\nWhat You Will Do:\n\n• Develop strong, collaborative relationships with sales leaders, account representatives and go-to-market (GTM) partners in the region to drive territory growth and support GTM plans and co-marketing initiatives for different personas from key accounts\n\n• Understand specific challenges within strategic accounts and ability to develop integrated marketing plans and focused programs to engage with new target audiences, generate demand/opportunities and help accelerate consumption\n\n• Orchestrate the \"One Team\" Approach: Lead the cross-functional coordination between Partner Marketing (CSP and Non-CSPs), Developer Advocacy, and Customer Success to ensure a unified MongoDB voice across every touchpoint\n\n• Work with global marketing on digital, PR, comms, lead gen, and partner activities to support regional goals, and collaborate with the strategic events team to execute the global event program in your region\n\n• Use marketing dashboards and data points to derive insights and inform stakeholders\n\n• Ensure consistency of company priorities through brand strategy and messaging in materials and communication\n\n• Ensure performance and ROI are tracked, and supporting processes set up to effectively measure outcomes\n\nWe’re looking for someone with:\n\n• 5+ years of experience in Integrated Marketing, preferably in Field Marketing and ABM, specifically within the Enterprise Tech/SaaS space\n\n• Partner Ecosystem Experience: Familiarity with co-marketing alongside Cloud hyperscalers (AWS, Azure, GCP) and the AI/ISV ecosystem\n\n• Analytical Mindset: Proficiency in using intent data and attribution tools (Salesforce, Tableau) to measure ROI and pivot strategies based on account engagement.\n\n• Strong time management, prioritization, and organizational skills are key\n\n• Confident in coordinating activity across several stakeholders, partners and agencies both internal and external\n\n• Language: Native or professional fluency in Cantonese, Mandarin (Traditional Chinese) and English is mandatory\n\nSuccess Measures:\n\n• In 1 month, you’ll meet all key stakeholders, understand MongoDB processes and tools, and help execute confirmed campaigns\n\n• In 3 months, you’ll have fostered a relationship with your Regional Directors and Account Executives, understand their top target accounts, and begin executing awareness + revenue -focused marketing opportunities and plan for following quarters. You’ll have also established positive relationships with your extended team members\n\n• In 6 months, you’ll have a clear understanding of your key objectives, have executed pipeline acceleration events and demonstrated their impact and have added value to the current marketing plan\n\n• In 12 months, you’ll have fostered relationships across internal MongoDB teams and have executed both strategic and scalable programs, co-produced partner events leveraging the MongoDB partnership ecosystem, co-produced regional events that build affinity for MongoDB across developer communities, maintained flawless documentation and reporting of all programs to ensure success, and have a stake in future programming\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID 4273623589",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
@@ -823,7 +1088,7 @@
       ],
       "firstSeen": "2026-12-12T14:36:51.959Z",
       "companyKey": "mongodb",
-      "lastSeen": "2026-12-12T14:51:07.279Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "MongoDB",
       "excluded": false,
       "excludeReason": "",
@@ -847,36 +1112,6 @@
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
       "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
       "keyword": "marketing manager"
-    },
-    {
-      "id": "li:4492382975",
-      "linkedinId": "4492382975",
-      "title": "Segment Marketing Manager",
-      "company": "MSA Safety",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-11-23",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/segment-marketing-manager-at-msa-the-safety-company-4492382975",
-      "url": "https://hk.linkedin.com/jobs/view/segment-marketing-manager-at-msa-the-safety-company-4492382975",
-      "companyLinkedIn": "https://www.linkedin.com/company/msa-the-safety-company",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "marketing manager",
-      "firstSeen": "2026-12-12T14:51:07.279Z",
-      "companyKey": "msa-the-safety-company",
-      "lastSeen": "2026-12-12T14:51:07.279Z",
-      "companyRaw": "MSA - The Safety Company",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 1,
-      "category": "Tier 1 · Western B2B MNC",
-      "industry": "Industrial safety equipment (B2B)",
-      "hq": "USA",
-      "glassdoor": 3.6,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [],
-      "yearsExp": null
     },
     {
       "id": "li:4491287350",
@@ -1089,7 +1324,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -1127,7 +1362,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -1156,7 +1391,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
@@ -1192,7 +1427,7 @@
       "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "checkout-com",
-      "lastSeen": "2026-12-12T14:57:50.999Z",
+      "lastSeen": "2026-12-12T16:08:57.995Z",
       "companyRaw": "Checkout.com",
       "excluded": false,
       "excludeReason": "",
