@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:03:20.167Z",
+  "updatedAt": "2026-12-21T17:24:05.722Z",
   "techSkills": {
     "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
     "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
@@ -28,104 +28,6 @@
       "status": "ok",
       "found": 11,
       "url": "https://www.linkedin.com/search/results/content/"
-    },
-    {
-      "name": "Equinix",
-      "type": "workday",
-      "status": "ok",
-      "found": 0,
-      "url": "https://equinix.wd1.myworkdayjobs.com/External"
-    },
-    {
-      "name": "Mastercard",
-      "type": "workday",
-      "status": "ok",
-      "found": 0,
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
-    },
-    {
-      "name": "PwC",
-      "type": "workday",
-      "status": "rate-limited",
-      "found": 0,
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
-    },
-    {
-      "name": "Manulife",
-      "type": "workday",
-      "status": "rate-limited",
-      "found": 0,
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
-    },
-    {
-      "name": "Sun Life",
-      "type": "workday",
-      "status": "rate-limited",
-      "found": 0,
-      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
-    },
-    {
-      "name": "SGS",
-      "type": "smartrecruiters",
-      "status": "ok",
-      "found": 0,
-      "url": "https://jobs.smartrecruiters.com/SGS"
-    },
-    {
-      "name": "Salesforce",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
-    },
-    {
-      "name": "Workday",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
-    },
-    {
-      "name": "Adobe",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
-    },
-    {
-      "name": "NVIDIA",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
-    },
-    {
-      "name": "Autodesk",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
-    },
-    {
-      "name": "MongoDB",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 1,
-      "url": "https://boards.greenhouse.io/mongodb"
-    },
-    {
-      "name": "Stripe",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/stripe"
-    },
-    {
-      "name": "Cloudflare",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/cloudflare"
     },
     {
       "name": "Datadog",
@@ -165,44 +67,142 @@
     {
       "name": "Thomson Reuters",
       "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
+      "status": "ok",
       "found": 0,
       "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
     },
     {
       "name": "LSEG",
       "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
+      "status": "ok",
       "found": 0,
       "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
     },
     {
       "name": "S&P Global",
       "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
+      "status": "ok",
       "found": 0,
       "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
     },
     {
       "name": "Wolters Kluwer",
       "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
+      "status": "ok",
       "found": 0,
       "url": "https://wk.wd3.myworkdayjobs.com/External"
     },
     {
       "name": "RELX",
       "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
+      "status": "ok",
       "found": 0,
       "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
     },
     {
+      "name": "Equinix",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Mastercard",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
+    },
+    {
+      "name": "Manulife",
+      "type": "workday",
+      "status": "ok",
+      "found": 2,
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
+    },
+    {
+      "name": "Sun Life",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
+    },
+    {
+      "name": "SGS",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "found": 0,
+      "url": "https://jobs.smartrecruiters.com/SGS"
+    },
+    {
+      "name": "Salesforce",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "Workday",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
+    },
+    {
+      "name": "Adobe",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+    },
+    {
+      "name": "NVIDIA",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+    },
+    {
+      "name": "Autodesk",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
+    },
+    {
+      "name": "MongoDB",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 1,
+      "url": "https://boards.greenhouse.io/mongodb"
+    },
+    {
+      "name": "Stripe",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/stripe"
+    },
+    {
+      "name": "Cloudflare",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/cloudflare"
+    },
+    {
       "name": "LinkedIn search",
       "type": "linkedin",
-      "status": "ok",
-      "found": 79,
-      "excluded": 14,
+      "status": "partial (rate-limited)",
+      "found": 15,
+      "excluded": 3,
       "url": "https://www.linkedin.com/jobs/"
     }
   ],
@@ -210,8 +210,8 @@
     "total": 129,
     "excluded": 6,
     "byCategory": {
-      "Tier 2 · HK B2B": 4,
       "Unclassified": 55,
+      "Tier 2 · HK B2B": 4,
       "Recruiter listing": 14,
       "Tier 1 · B2B & critical-infra MNC": 17,
       "Tier 3 · Large MNC": 39
@@ -258,6 +258,47 @@
       "linkedinIndustry": "Retail",
       "applicants": "Be among the first 25 applicants",
       "detailTried": true
+    },
+    {
+      "id": "li:4496320136",
+      "linkedinId": "4496320136",
+      "title": "[MedTech] DS APAC Manager , Product Marketing ,Spine",
+      "company": "Johnson & Johnson",
+      "location": "Kowloon, Hong Kong SAR",
+      "postedDate": "2026-12-21",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/medtech-ds-apac-manager-product-marketing-spine-at-johnson-johnson-medtech-4496320136",
+      "url": "https://hk.linkedin.com/jobs/view/medtech-ds-apac-manager-product-marketing-spine-at-johnson-johnson-medtech-4496320136",
+      "companyLinkedIn": "https://www.linkedin.com/company/johnson-&-johnson-medtech",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "regional marketing manager Asia Pacific",
+      "firstSeen": "2026-12-12T16:16:40.889Z",
+      "companyKey": "johnson-johnson",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
+      "companyRaw": "Johnson & Johnson MedTech",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 3,
+      "category": "Tier 3 · Large MNC",
+      "industry": "Healthcare",
+      "hq": "USA",
+      "glassdoor": 4.2,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "Data / SQL",
+        "Languages: English",
+        "Degree required"
+      ],
+      "yearsExp": null,
+      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com.\n\nAs guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit.\n\nPlease note that this role is available across multiple countries and may be posted under different requisition numbers to comply with local requirements. While you are welcome to apply to any or all of the postings, we recommend focusing on the specific country(s) that align with your preferred location(s):\n\nHong Kong R-113687, Japan R-110823, Singapore R-113688\n\nRemember, whether you apply to one or all of these requisition numbers, your applications will be considered as a single submission.\n\nJob Function\n\nMarketing\n\nJob Sub Function\n\nProduct Management\n\nJob Category\n\nPeople Leader\n\nAll Job Posting Locations:\n\nChiyoda, Tokyo, Japan, Mongkok, Kowloon, Hong Kong, Singapore, Singapore\n\nJob Description\n\nAPAC Manager, Product Marketing, Spine, DS\n\nFunction: International Marketing, Spine\n\nLocation: Asia Pacific (Tokyo preferred; Hong Kong and Singapore also considered)\n\nPeople Management: No direct reports\n\nPosition Summary\n\nJohnson & Johnson MedTech is seeking an experienced and strategic Product Marketing Manager to support the Spine business across the Asia Pacific (APAC) region.\n\nThis role will be responsible for developing and executing regional marketing strategies, strengthening brand positioning, supporting business planning, and driving successful product launches across the Spine portfolio.\n\nThe successful candidate will collaborate closely with regional and local commercial teams, global marketing, clinical stakeholders, and cross-functional partners to identify market opportunities and deliver sustainable business growth.\n\nThis position requires strong strategic thinking, commercial acumen, and the ability to translate regional business priorities into actionable marketing initiatives.\n\nKey Responsibilities\n\n• Regional Marketing Strategy & Brand Development\n\n• Develop and execute regional marketing strategies aligned with global business objectives and APAC market priorities.\n\n• Drive brand positioning and differentiation across the Spine product portfolio.\n\n• Identify market opportunities, customer needs, and competitive trends to support strategic decision-making.\n\n• Partner with local markets to ensure effective implementation of regional marketing initiatives.\n\n• Business Planning & Commercial Execution\n\n• Support the development of regional business plans and marketing priorities.\n\n• Translate strategic objectives into actionable marketing programs.\n\n• Collaborate with commercial stakeholders to identify growth opportunities and improve business performance.\n\n• Monitor marketing effectiveness and adjust strategies based on market insights and business results.\n\n• New Product Launch & Portfolio Management\n\n• Lead cross-functional coordination for new product launches across APAC markets.\n\n• Develop and execute launch strategies in collaboration with global and local teams.\n\n• Support product positioning, messaging, and commercialization activities.\n\n• Partner with relevant stakeholders to ensure successful product introduction and adoption.\n\n• Support marketing activities across the broader Spine product portfolio.\n\n• Cross-Functional Collaboration & Stakeholder Management\n\n• Collaborate closely with Sales, Clinical Education, Medical Affairs, Regulatory Affairs, and Global Marketing.\n\n• Build strong relationships with regional and local stakeholders to drive alignment and execution.\n\n• Facilitate communication between global and APAC teams to ensure regional market needs are represented.\n\n• Influence stakeholders across different functions and markets without direct reporting authority.\n\n• Marketing Execution & Resource Optimization\n\n• Prioritize marketing initiatives based on business objectives and market opportunities.\n\n• Ensure effective allocation and utilization of marketing resources.\n\n• Monitor execution progress and evaluate the effectiveness of marketing activities.\n\n• Identify opportunities to improve marketing efficiency and commercial impact.\n\n• Clinical & Customer Engagement\n\n• Develop a strong understanding of Spine procedures, products, and clinical applications.\n\n• Engage with healthcare professionals and clinical stakeholders to understand customer needs.\n\n• Support educational programs, product demonstrations, and clinical marketing activities.\n\n• Participate in operating room environments and hands-on training activities, including cadaver-based training, as required.\n\nQualifications\n\nRequired Qualifications\n\n• Bachelor's degree or equivalent professional experience.\n\n• Proven marketing or product management experience within the medical device industry.\n\n• Experience in the Spine medical device business is required.\n\n• Strong understanding of Spine products, procedures, and the competitive landscape.\n\n• Experience developing and executing marketing strategies and business plans.\n\n• Demonstrated ability to manage cross-functional projects and collaborate with multiple stakeholders.\n\n• Strong analytical, strategic thinking, and commercial skills.\n\n• Excellent communication and stakeholder management capabilities.\n\n• Ability to work effectively in a multicultural and international business environment.\n\n• Ability and willingness to participate in operating room activities and hands-on training, including cadaver-based training.\n\n• Professional proficiency in English.\n\nPreferred Qualifications\n\n• Regional or international marketing experience, preferably within APAC.\n\n• Experience managing new product launches across multiple markets.\n\n• Experience working with global and regional marketing teams.\n\n• Strong understanding of the APAC healthcare and medical device markets.\n\n• Japanese language proficiency is preferred.\n\nKey Success Factors\n\n• Ability to translate business strategies into effective marketing execution.\n\n• Strong collaboration and influencing skills across regional and global teams.\n\n• Strategic thinking combined with a hands-on execution mindset.\n\n• Ability to prioritize initiatives and optimize available resources.\n\n• Strong customer orientation and understanding of clinical needs.\n\n• Adaptability and effectiveness in a dynamic, multicultural environment.\n\nWork Environment\n\n• Ability to work in operating room environments and participate in clinical activities is required.\n\n• Willingness and ability to participate in cadaver-based training and hands-on product demonstrations are required.\n\n• Regional travel within APAC may be required depending on business needs.\n\n• Johnson & Johnson announced plans to separate our Orthopaedics business to establish a standalone orthopaedics company, operating as DePuy Synthes. The process of the planned separation is anticipated to be completed within 18 to 24 months, subject to legal requirements, including consultation with works councils and other employee representative bodies, as may be required, regulatory approvals and other customary conditions and approvals. Should you accept this position, it is anticipated that, following conclusion of the transaction, you would be an employee of DePuy Synthes and your employment would be governed by DePuy Synthes employment processes, programs, policies, and benefit plans. In that case, details of any planned changes would be provided to you by DePuy Synthes at an appropriate time and subject to any necessary consultation process.\n\n【以下、日本語訳】\n\nポジション概要\n\nJohnson & Johnson MedTechでは、アジア太平洋地域（APAC）のSpine（脊椎）事業におけるマーケティング戦略の立案・実行を担うプロダクトマーケティングマネージャーを募集しています。\n\n本ポジションでは、APAC地域におけるSpine製品ポートフォリオ全般を対象に、ブランド戦略の構築、事業計画の策定、新製品上市の推進、マーケティング施策の実行を担当します。\n\n各国の営業・マーケティング組織、Global Marketing、Clinical Educationなどの関連部門と連携し、地域ごとの市場ニーズを踏まえたマーケティング戦略を推進することで、事業の持続的な成長に貢献します。\n\n戦略的な思考力に加え、部門横断的なプロジェクトをリードし、具体的な施策へ落とし込む実行力が求められるポジションです。\n\n主な業務内容\n\n• APACマーケティング戦略・ブランド戦略の策定\n\n• GlobalおよびAPACの事業戦略に基づいたマーケティング戦略の立案・実行\n\n• Spine製品ポートフォリオ全体のブランドポジショニングおよび差別化戦略の推進\n\n• 市場動向、顧客ニーズ、競合環境の分析を通じた事業機会の特定\n\n• 各国のマーケティングチームと連携した地域戦略の展開・実行\n\n• 事業計画策定・マーケティング施策の推進\n\n• APAC地域の事業計画およびマーケティング戦略の策定支援\n\n• 事業戦略に基づく具体的なマーケティングプログラムの企画・実行\n\n• 各国のCommercial Teamと連携した事業成長機会の特定\n\n• マーケティング活動の効果測定および改善施策の実施\n\n• 新製品上市・製品ポートフォリオマネジメント\n\n• APAC各国における新製品上市プロジェクトの部門横断的な推進\n\n• Globalおよび各国チームと連携した上市戦略の立案・実行\n\n• 製品ポジショニング、マーケティングメッセージ、販売促進施策の策定\n\n• 関連部門と連携した新製品の市場導入および普及促進\n\n• Spine製品ポートフォリオ全般に関するマーケティング活動の推進\n\n• 部門横断的な連携・ステークホルダーマネジメント\n\n• Sales、Clinical Education、Medical Affairs、Regulatory Affairs、Global Marketingなどの関連部門との協働\n\n• APAC各国のマーケティング・営業組織との関係構築\n\n• GlobalとAPAC間のコミュニケーションを促進し、地域市場のニーズを戦略に反映\n\n• 直属のレポートラインを持たない環境において、関係者を巻き込みながらプロジェクトを推進\n\n• マーケティング施策の実行・リソース最適化\n\n• 事業目標や市場機会に基づくマーケティング施策の優先順位付け\n\n• マーケティング予算・リソースの効果的な配分および活用\n\n• 各施策の進捗管理と効果検証\n\n• マーケティング活動の効率性および事業貢献度の向上\n\n• 臨床理解・顧客エンゲージメント\n\n• Spine領域における製品、手術手技、臨床的な使用方法の理解\n\n• 医療従事者とのコミュニケーションを通じた顧客ニーズの把握\n\n• 医療従事者向け教育プログラム、製品デモンストレーション、臨床マーケティング活動の支援\n\n• 必要に応じた手術室での活動や、Cadaver（献体）を使用したハンズオントレーニングへの参加\n\n応募資格\n\n必須要件（Required Qualifications）\n\n• 大学卒業以上、または同等の専門的経験\n\n• 医療機器業界におけるマーケティングまたはプロダクトマネジメント経験\n\n• Spine（脊椎）領域の医療機器ビジネス経験\n\n• Spine製品、手術手技、競合環境に関する知識\n\n• マーケティング戦略および事業計画の立案・実行経験\n\n• 複数部門の関係者と連携したプロジェクト推進経験\n\n• 戦略的思考力、分析力、ビジネス感覚\n\n• 高いコミュニケーション能力およびステークホルダーマネジメント能力\n\n• 多国籍・多文化環境での業務遂行能力\n\n• 手術室での活動およびCadaverを使用したハンズオントレーニングに対応できる方\n\n• ビジネスレベルの英語力\n\n歓迎要件（Preferred Qualifications）\n\n• APACを中心としたRegional MarketingまたはInternational Marketingの経験\n\n• 複数国にまたがる新製品上市プロジェクトの経験\n\n• Global MarketingまたはRegional Marketingチームとの協業経験\n\n• APAC地域の医療機器市場および医療環境に関する知識\n\n• 日本語でのコミュニケーション能力を有する方\n\n求められる人物像\n\n• 事業戦略を具体的なマーケティング施策に落とし込み、実行できる方\n\n• 国や部門を超えて関係者と協働し、プロジェクトを推進できる方\n\n• 戦略的な視点と実行力を兼ね備えた方\n\n• 限られたリソースの中で優先順位を設定し、成果につなげられる方\n\n• 顧客志向が強く、臨床現場や医療従事者のニーズを理解できる方\n\n• 変化の多い国際的なビジネス環境に柔軟に対応できる方\n\n勤務環境\n\n• 業務上、手術室での活動や臨床現場への訪問が発生します。\n\n• Cadaver（献体）を使用したハンズオントレーニングや製品デモンストレーションに参加いただく場合があります。\n\n• 業務上の必要に応じてAPAC地域内での出張が発生する可能性があります。\n\nジョンソン・エンド・ジョンソンは、当社の整形外科事業を分離・独立（セパレーション）し、DePuy Synthesとして独立した企業を設立する計画を発表しました。セパレーションは、必要な諸条件が満たされることを前提に、18〜24ヶ月以内に完了する見込みです。これに伴い、本ポジションはセパレーション完了後にDePuy Synthesの従業員として雇用されることになり、DePuy Synthesの雇用体系、プログラム、ポリシー、福利厚生が適用されます。詳細につきましては、適切なタイミングでDePuy Synthesより通知される予定です。\n\n・応募の際はAskGS内の社内公募ガイドラインをご一読いただき、応募ください。１８か月未満の方は応募前に上長及び担当BUHRの許可を取ってから応募ください。複数同時応募不可になります。\n\n・在籍期間に関わらず、書類選考を通して１次面接に進んだ場合は、社内公募に応募し選考に進むことを上司に報告してください。\n\n・社内紹介を行う場合は、Career Hub上の“社内紹介制度の概要”の詳細を理解した上で、コンプライアンスを守って紹介したものとみなします\n\nRequired Skills\n\nPreferred Skills:\n\nAI solution evaluation, Brand Marketing, Brand Positioning Strategy, Business Storytelling, Customer Centricity, Customer Intelligence, Data Analysis, Data-Driven Decision Making, Developing Others, Digital Strategy, Execution Focus, Financial Analysis, Inclusive Leadership, Industry Analysis, Leadership, Product Development Lifecycle, Product Management, Product Portfolio Management, Product Strategies, Resource Allocation, Stakeholder Management, Strategic Thinking",
+      "seniority": "Not Applicable",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Hospitals and Health Care",
+      "applicants": "31 applicants",
+      "detailTried": true,
+      "newHkOffice": ""
     },
     {
       "id": "li:4498743127",
@@ -440,7 +481,7 @@
       "keyword": "recruitment marketing manager",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "bitget",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Bitget",
       "excluded": false,
       "excludeReason": "",
@@ -482,7 +523,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "visa",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Visa",
       "excluded": false,
       "excludeReason": "",
@@ -1117,7 +1158,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-15T17:34:31.067Z",
       "companyKey": "dsj-global",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "DSJ Global",
       "excluded": false,
       "excludeReason": "",
@@ -1278,7 +1319,7 @@
       "keyword": "recruitment marketing manager",
       "firstSeen": "2026-12-15T17:34:31.067Z",
       "companyKey": "imc-trading",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "IMC Trading",
       "excluded": false,
       "excludeReason": "",
@@ -1505,7 +1546,7 @@
       ],
       "firstSeen": "2026-12-12T14:36:51.959Z",
       "companyKey": "mongodb",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "MongoDB",
       "excluded": false,
       "excludeReason": "",
@@ -1661,7 +1702,7 @@
       "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "checkout-com",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Checkout.com",
       "excluded": false,
       "excludeReason": "",
@@ -1786,7 +1827,7 @@
       ],
       "firstSeen": "2026-12-14T11:30:36.048Z",
       "companyKey": "manulife",
-      "lastSeen": "2026-12-20T13:56:36.782Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Manulife",
       "excluded": false,
       "excludeReason": "",
@@ -2077,7 +2118,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "mandarin-oriental",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Mandarin Oriental",
       "excluded": false,
       "excludeReason": "",
@@ -2325,7 +2366,7 @@
       "keyword": "regional marketing manager Asia Pacific",
       "firstSeen": "2026-12-12T16:48:49.989Z",
       "companyKey": "richemont",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Richemont",
       "excluded": false,
       "excludeReason": "",
@@ -2665,7 +2706,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -2697,10 +2738,10 @@
       "linkedinId": "4499828280",
       "title": "Marketing Manager, Premier Elite",
       "company": "HSBC",
-      "location": "Central & Western District, Hong Kong SAR",
+      "location": "Central, Hong Kong",
       "postedDate": "2026-12-08",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
+      "url": "https://to.indeed.com/aafd6pglmcbr",
       "companyLinkedIn": "https://uk.linkedin.com/company/hsbc",
       "sources": [
         "linkedin",
@@ -2709,7 +2750,7 @@
       "keyword": "digital marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -2835,7 +2876,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-14T11:30:36.048Z",
       "companyKey": "sennheiser",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Sennheiser",
       "excluded": false,
       "excludeReason": "",
@@ -2921,7 +2962,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "za",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "ZA",
       "excluded": false,
       "excludeReason": "",
@@ -3518,7 +3559,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "pierre-fabre",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Laboratoires Pierre Fabre",
       "excluded": false,
       "excludeReason": "",
@@ -4062,7 +4103,7 @@
       "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "galderma",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Galderma",
       "excluded": false,
       "excludeReason": "",
@@ -4194,7 +4235,7 @@
       "keyword": "recruitment marketing manager",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "sun-life",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Sunlife",
       "excluded": false,
       "excludeReason": "",
@@ -4223,47 +4264,6 @@
       "detailTried": true,
       "sourceId": "wd:sunlife:JR00128353",
       "applyUrl": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Hunghom-Kowloon-Hong-Kong/Manager-II--CMI-Recruitment---Business-Event-and-Promotion_JR00128353/apply"
-    },
-    {
-      "id": "li:4496320136",
-      "linkedinId": "4496320136",
-      "title": "[MedTech] DS APAC Manager , Product Marketing ,Spine",
-      "company": "Johnson & Johnson",
-      "location": "Kowloon, Hong Kong SAR",
-      "postedDate": "2026-11-30",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/medtech-ds-apac-manager-product-marketing-spine-at-johnson-johnson-medtech-4496320136",
-      "url": "https://hk.linkedin.com/jobs/view/medtech-ds-apac-manager-product-marketing-spine-at-johnson-johnson-medtech-4496320136",
-      "companyLinkedIn": "https://www.linkedin.com/company/johnson-&-johnson-medtech",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "regional marketing manager Asia Pacific",
-      "firstSeen": "2026-12-12T16:16:40.889Z",
-      "companyKey": "johnson-johnson",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
-      "companyRaw": "Johnson & Johnson MedTech",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 3,
-      "category": "Tier 3 · Large MNC",
-      "industry": "Healthcare",
-      "hq": "USA",
-      "glassdoor": 4.2,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "Data / SQL",
-        "Languages: English",
-        "Degree required"
-      ],
-      "yearsExp": null,
-      "description": "At Johnson & Johnson, we believe health is everything. Our strength in healthcare innovation empowers us to build a world where complex diseases are prevented, treated, and cured, where treatments are smarter and less invasive, and solutions are personal. Through our expertise in Innovative Medicine and MedTech, we are uniquely positioned to innovate across the full spectrum of healthcare solutions today to deliver the breakthroughs of tomorrow, and profoundly impact health for humanity. Learn more at jnj.com.\n\nAs guided by Our Credo, Johnson & Johnson is responsible to our employees who work with us throughout the world. We provide an inclusive work environment where each person is considered as an individual. At Johnson & Johnson, we respect the diversity and dignity of our employees and recognize their merit.\n\nPlease note that this role is available across multiple countries and may be posted under different requisition numbers to comply with local requirements. While you are welcome to apply to any or all of the postings, we recommend focusing on the specific country(s) that align with your preferred location(s):\n\nHong Kong R-113687, Japan R-110823, Singapore R-113688\n\nRemember, whether you apply to one or all of these requisition numbers, your applications will be considered as a single submission.\n\nJob Function\n\nMarketing\n\nJob Sub Function\n\nProduct Management\n\nJob Category\n\nPeople Leader\n\nAll Job Posting Locations:\n\nChiyoda, Tokyo, Japan, Mongkok, Kowloon, Hong Kong, Singapore, Singapore\n\nJob Description\n\nAPAC Manager, Product Marketing, Spine, DS\n\nFunction: International Marketing, Spine\n\nLocation: Asia Pacific (Tokyo preferred; Hong Kong and Singapore also considered)\n\nPeople Management: No direct reports\n\nPosition Summary\n\nJohnson & Johnson MedTech is seeking an experienced and strategic Product Marketing Manager to support the Spine business across the Asia Pacific (APAC) region.\n\nThis role will be responsible for developing and executing regional marketing strategies, strengthening brand positioning, supporting business planning, and driving successful product launches across the Spine portfolio.\n\nThe successful candidate will collaborate closely with regional and local commercial teams, global marketing, clinical stakeholders, and cross-functional partners to identify market opportunities and deliver sustainable business growth.\n\nThis position requires strong strategic thinking, commercial acumen, and the ability to translate regional business priorities into actionable marketing initiatives.\n\nKey Responsibilities\n\n• Regional Marketing Strategy & Brand Development\n\n• Develop and execute regional marketing strategies aligned with global business objectives and APAC market priorities.\n\n• Drive brand positioning and differentiation across the Spine product portfolio.\n\n• Identify market opportunities, customer needs, and competitive trends to support strategic decision-making.\n\n• Partner with local markets to ensure effective implementation of regional marketing initiatives.\n\n• Business Planning & Commercial Execution\n\n• Support the development of regional business plans and marketing priorities.\n\n• Translate strategic objectives into actionable marketing programs.\n\n• Collaborate with commercial stakeholders to identify growth opportunities and improve business performance.\n\n• Monitor marketing effectiveness and adjust strategies based on market insights and business results.\n\n• New Product Launch & Portfolio Management\n\n• Lead cross-functional coordination for new product launches across APAC markets.\n\n• Develop and execute launch strategies in collaboration with global and local teams.\n\n• Support product positioning, messaging, and commercialization activities.\n\n• Partner with relevant stakeholders to ensure successful product introduction and adoption.\n\n• Support marketing activities across the broader Spine product portfolio.\n\n• Cross-Functional Collaboration & Stakeholder Management\n\n• Collaborate closely with Sales, Clinical Education, Medical Affairs, Regulatory Affairs, and Global Marketing.\n\n• Build strong relationships with regional and local stakeholders to drive alignment and execution.\n\n• Facilitate communication between global and APAC teams to ensure regional market needs are represented.\n\n• Influence stakeholders across different functions and markets without direct reporting authority.\n\n• Marketing Execution & Resource Optimization\n\n• Prioritize marketing initiatives based on business objectives and market opportunities.\n\n• Ensure effective allocation and utilization of marketing resources.\n\n• Monitor execution progress and evaluate the effectiveness of marketing activities.\n\n• Identify opportunities to improve marketing efficiency and commercial impact.\n\n• Clinical & Customer Engagement\n\n• Develop a strong understanding of Spine procedures, products, and clinical applications.\n\n• Engage with healthcare professionals and clinical stakeholders to understand customer needs.\n\n• Support educational programs, product demonstrations, and clinical marketing activities.\n\n• Participate in operating room environments and hands-on training activities, including cadaver-based training, as required.\n\nQualifications\n\nRequired Qualifications\n\n• Bachelor's degree or equivalent professional experience.\n\n• Proven marketing or product management experience within the medical device industry.\n\n• Experience in the Spine medical device business is required.\n\n• Strong understanding of Spine products, procedures, and the competitive landscape.\n\n• Experience developing and executing marketing strategies and business plans.\n\n• Demonstrated ability to manage cross-functional projects and collaborate with multiple stakeholders.\n\n• Strong analytical, strategic thinking, and commercial skills.\n\n• Excellent communication and stakeholder management capabilities.\n\n• Ability to work effectively in a multicultural and international business environment.\n\n• Ability and willingness to participate in operating room activities and hands-on training, including cadaver-based training.\n\n• Professional proficiency in English.\n\nPreferred Qualifications\n\n• Regional or international marketing experience, preferably within APAC.\n\n• Experience managing new product launches across multiple markets.\n\n• Experience working with global and regional marketing teams.\n\n• Strong understanding of the APAC healthcare and medical device markets.\n\n• Japanese language proficiency is preferred.\n\nKey Success Factors\n\n• Ability to translate business strategies into effective marketing execution.\n\n• Strong collaboration and influencing skills across regional and global teams.\n\n• Strategic thinking combined with a hands-on execution mindset.\n\n• Ability to prioritize initiatives and optimize available resources.\n\n• Strong customer orientation and understanding of clinical needs.\n\n• Adaptability and effectiveness in a dynamic, multicultural environment.\n\nWork Environment\n\n• Ability to work in operating room environments and participate in clinical activities is required.\n\n• Willingness and ability to participate in cadaver-based training and hands-on product demonstrations are required.\n\n• Regional travel within APAC may be required depending on business needs.\n\n• Johnson & Johnson announced plans to separate our Orthopaedics business to establish a standalone orthopaedics company, operating as DePuy Synthes. The process of the planned separation is anticipated to be completed within 18 to 24 months, subject to legal requirements, including consultation with works councils and other employee representative bodies, as may be required, regulatory approvals and other customary conditions and approvals. Should you accept this position, it is anticipated that, following conclusion of the transaction, you would be an employee of DePuy Synthes and your employment would be governed by DePuy Synthes employment processes, programs, policies, and benefit plans. In that case, details of any planned changes would be provided to you by DePuy Synthes at an appropriate time and subject to any necessary consultation process.\n\n【以下、日本語訳】\n\nポジション概要\n\nJohnson & Johnson MedTechでは、アジア太平洋地域（APAC）のSpine（脊椎）事業におけるマーケティング戦略の立案・実行を担うプロダクトマーケティングマネージャーを募集しています。\n\n本ポジションでは、APAC地域におけるSpine製品ポートフォリオ全般を対象に、ブランド戦略の構築、事業計画の策定、新製品上市の推進、マーケティング施策の実行を担当します。\n\n各国の営業・マーケティング組織、Global Marketing、Clinical Educationなどの関連部門と連携し、地域ごとの市場ニーズを踏まえたマーケティング戦略を推進することで、事業の持続的な成長に貢献します。\n\n戦略的な思考力に加え、部門横断的なプロジェクトをリードし、具体的な施策へ落とし込む実行力が求められるポジションです。\n\n主な業務内容\n\n• APACマーケティング戦略・ブランド戦略の策定\n\n• GlobalおよびAPACの事業戦略に基づいたマーケティング戦略の立案・実行\n\n• Spine製品ポートフォリオ全体のブランドポジショニングおよび差別化戦略の推進\n\n• 市場動向、顧客ニーズ、競合環境の分析を通じた事業機会の特定\n\n• 各国のマーケティングチームと連携した地域戦略の展開・実行\n\n• 事業計画策定・マーケティング施策の推進\n\n• APAC地域の事業計画およびマーケティング戦略の策定支援\n\n• 事業戦略に基づく具体的なマーケティングプログラムの企画・実行\n\n• 各国のCommercial Teamと連携した事業成長機会の特定\n\n• マーケティング活動の効果測定および改善施策の実施\n\n• 新製品上市・製品ポートフォリオマネジメント\n\n• APAC各国における新製品上市プロジェクトの部門横断的な推進\n\n• Globalおよび各国チームと連携した上市戦略の立案・実行\n\n• 製品ポジショニング、マーケティングメッセージ、販売促進施策の策定\n\n• 関連部門と連携した新製品の市場導入および普及促進\n\n• Spine製品ポートフォリオ全般に関するマーケティング活動の推進\n\n• 部門横断的な連携・ステークホルダーマネジメント\n\n• Sales、Clinical Education、Medical Affairs、Regulatory Affairs、Global Marketingなどの関連部門との協働\n\n• APAC各国のマーケティング・営業組織との関係構築\n\n• GlobalとAPAC間のコミュニケーションを促進し、地域市場のニーズを戦略に反映\n\n• 直属のレポートラインを持たない環境において、関係者を巻き込みながらプロジェクトを推進\n\n• マーケティング施策の実行・リソース最適化\n\n• 事業目標や市場機会に基づくマーケティング施策の優先順位付け\n\n• マーケティング予算・リソースの効果的な配分および活用\n\n• 各施策の進捗管理と効果検証\n\n• マーケティング活動の効率性および事業貢献度の向上\n\n• 臨床理解・顧客エンゲージメント\n\n• Spine領域における製品、手術手技、臨床的な使用方法の理解\n\n• 医療従事者とのコミュニケーションを通じた顧客ニーズの把握\n\n• 医療従事者向け教育プログラム、製品デモンストレーション、臨床マーケティング活動の支援\n\n• 必要に応じた手術室での活動や、Cadaver（献体）を使用したハンズオントレーニングへの参加\n\n応募資格\n\n必須要件（Required Qualifications）\n\n• 大学卒業以上、または同等の専門的経験\n\n• 医療機器業界におけるマーケティングまたはプロダクトマネジメント経験\n\n• Spine（脊椎）領域の医療機器ビジネス経験\n\n• Spine製品、手術手技、競合環境に関する知識\n\n• マーケティング戦略および事業計画の立案・実行経験\n\n• 複数部門の関係者と連携したプロジェクト推進経験\n\n• 戦略的思考力、分析力、ビジネス感覚\n\n• 高いコミュニケーション能力およびステークホルダーマネジメント能力\n\n• 多国籍・多文化環境での業務遂行能力\n\n• 手術室での活動およびCadaverを使用したハンズオントレーニングに対応できる方\n\n• ビジネスレベルの英語力\n\n歓迎要件（Preferred Qualifications）\n\n• APACを中心としたRegional MarketingまたはInternational Marketingの経験\n\n• 複数国にまたがる新製品上市プロジェクトの経験\n\n• Global MarketingまたはRegional Marketingチームとの協業経験\n\n• APAC地域の医療機器市場および医療環境に関する知識\n\n• 日本語でのコミュニケーション能力を有する方\n\n求められる人物像\n\n• 事業戦略を具体的なマーケティング施策に落とし込み、実行できる方\n\n• 国や部門を超えて関係者と協働し、プロジェクトを推進できる方\n\n• 戦略的な視点と実行力を兼ね備えた方\n\n• 限られたリソースの中で優先順位を設定し、成果につなげられる方\n\n• 顧客志向が強く、臨床現場や医療従事者のニーズを理解できる方\n\n• 変化の多い国際的なビジネス環境に柔軟に対応できる方\n\n勤務環境\n\n• 業務上、手術室での活動や臨床現場への訪問が発生します。\n\n• Cadaver（献体）を使用したハンズオントレーニングや製品デモンストレーションに参加いただく場合があります。\n\n• 業務上の必要に応じてAPAC地域内での出張が発生する可能性があります。\n\nジョンソン・エンド・ジョンソンは、当社の整形外科事業を分離・独立（セパレーション）し、DePuy Synthesとして独立した企業を設立する計画を発表しました。セパレーションは、必要な諸条件が満たされることを前提に、18〜24ヶ月以内に完了する見込みです。これに伴い、本ポジションはセパレーション完了後にDePuy Synthesの従業員として雇用されることになり、DePuy Synthesの雇用体系、プログラム、ポリシー、福利厚生が適用されます。詳細につきましては、適切なタイミングでDePuy Synthesより通知される予定です。\n\n・応募の際はAskGS内の社内公募ガイドラインをご一読いただき、応募ください。１８か月未満の方は応募前に上長及び担当BUHRの許可を取ってから応募ください。複数同時応募不可になります。\n\n・在籍期間に関わらず、書類選考を通して１次面接に進んだ場合は、社内公募に応募し選考に進むことを上司に報告してください。\n\n・社内紹介を行う場合は、Career Hub上の“社内紹介制度の概要”の詳細を理解した上で、コンプライアンスを守って紹介したものとみなします\n\nRequired Skills\n\nPreferred Skills:\n\nAI solution evaluation, Brand Marketing, Brand Positioning Strategy, Business Storytelling, Customer Centricity, Customer Intelligence, Data Analysis, Data-Driven Decision Making, Developing Others, Digital Strategy, Execution Focus, Financial Analysis, Inclusive Leadership, Industry Analysis, Leadership, Product Development Lifecycle, Product Management, Product Portfolio Management, Product Strategies, Resource Allocation, Stakeholder Management, Strategic Thinking",
-      "seniority": "Not Applicable",
-      "employmentType": "Full-time",
-      "linkedinIndustry": "Hospitals and Health Care",
-      "applicants": "31 applicants",
-      "detailTried": true,
-      "newHkOffice": ""
     },
     {
       "id": "li:4495606865",
@@ -4443,7 +4443,7 @@
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -4615,7 +4615,7 @@
       "keyword": "recruitment marketing manager",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "the-hong-kong-university-of-science-and-technology",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "The Hong Kong University of Science and Technology",
       "excluded": false,
       "excludeReason": "",
@@ -5618,7 +5618,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -5730,7 +5730,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -5765,7 +5765,7 @@
       ],
       "firstSeen": "2026-12-14T11:30:36.048Z",
       "companyKey": "manulife",
-      "lastSeen": "2026-12-20T13:56:36.782Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Manulife",
       "excluded": false,
       "excludeReason": "",
@@ -5840,7 +5840,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-21T03:03:20.167Z",
+      "lastSeen": "2026-12-21T17:24:05.722Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
