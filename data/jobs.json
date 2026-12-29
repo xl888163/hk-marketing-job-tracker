@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:15:09.438Z",
+  "updatedAt": "2026-12-29T16:05:20.759Z",
   "techSkills": {
     "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
     "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
@@ -30,6 +30,90 @@
       "url": "https://www.linkedin.com/search/results/content/"
     },
     {
+      "name": "Datadog",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/datadog"
+    },
+    {
+      "name": "Okta",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/okta"
+    },
+    {
+      "name": "Twilio",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/twilio"
+    },
+    {
+      "name": "Elastic",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/elastic"
+    },
+    {
+      "name": "Databricks",
+      "type": "greenhouse",
+      "status": "ok",
+      "found": 0,
+      "url": "https://boards.greenhouse.io/databricks"
+    },
+    {
+      "name": "Thomson Reuters",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "LSEG",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
+    },
+    {
+      "name": "S&P Global",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
+    },
+    {
+      "name": "Wolters Kluwer",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://wk.wd3.myworkdayjobs.com/External"
+    },
+    {
+      "name": "RELX",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
+    },
+    {
+      "name": "Equinix",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Mastercard",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
       "name": "PwC",
       "type": "workday",
       "status": "rate-limited",
@@ -46,7 +130,7 @@
     {
       "name": "Sun Life",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
     },
@@ -114,95 +198,11 @@
       "url": "https://boards.greenhouse.io/cloudflare"
     },
     {
-      "name": "Datadog",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/datadog"
-    },
-    {
-      "name": "Okta",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/okta"
-    },
-    {
-      "name": "Twilio",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/twilio"
-    },
-    {
-      "name": "Elastic",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/elastic"
-    },
-    {
-      "name": "Databricks",
-      "type": "greenhouse",
-      "status": "ok",
-      "found": 0,
-      "url": "https://boards.greenhouse.io/databricks"
-    },
-    {
-      "name": "Thomson Reuters",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
-    },
-    {
-      "name": "LSEG",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
-    },
-    {
-      "name": "S&P Global",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
-    },
-    {
-      "name": "Wolters Kluwer",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://wk.wd3.myworkdayjobs.com/External"
-    },
-    {
-      "name": "RELX",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
-    },
-    {
-      "name": "Equinix",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://equinix.wd1.myworkdayjobs.com/External"
-    },
-    {
-      "name": "Mastercard",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
-    },
-    {
       "name": "LinkedIn search",
       "type": "linkedin",
-      "status": "ok",
-      "found": 83,
-      "excluded": 14,
+      "status": "partial (rate-limited)",
+      "found": 0,
+      "excluded": 0,
       "url": "https://www.linkedin.com/jobs/"
     }
   ],
@@ -3204,48 +3204,6 @@
       "detailTried": true
     },
     {
-      "sourceId": "gh:mongodb:8395596",
-      "title": "Revenue Marketing Manager",
-      "location": "Hong Kong SAR",
-      "postedDate": "2026-12-14",
-      "description": "MongoDB is looking for a talented and results-driven Revenue Marketing Manager/HKTW Marketing Lead based in Hong Kong to drive marketing and account based marketing programs for Hong Kong, Macau and Taiwan markets. This role works in close alignment with cross-functional stakeholders in sales, marketing, and partner teams. Key responsibilities include developing and executing integrated marketing plans that map to priority business objectives, including: online and offline demand generation programs that generate new prospects and advance existing opportunities. This role will report into the Director of North PacRim Marketing.\n\nThe working model for this position is hybrid with the expectation of being in the Hong Kong office 2-3 days per week, overseeing the HKTW region.\n\nWhat You Will Do:\n\n• Develop strong, collaborative relationships with sales leaders, account representatives and go-to-market (GTM) partners in the region to drive territory growth and support GTM plans and co-marketing initiatives for different personas from key accounts\n\n• Understand specific challenges within strategic accounts and ability to develop integrated marketing plans and focused programs to engage with new target audiences, generate demand/opportunities and help accelerate consumption\n\n• Orchestrate the \"One Team\" Approach: Lead the cross-functional coordination between Partner Marketing (CSP and Non-CSPs), Developer Advocacy, and Customer Success to ensure a unified MongoDB voice across every touchpoint\n\n• Work with global marketing on digital, PR, comms, lead gen, and partner activities to support regional goals, and collaborate with the strategic events team to execute the global event program in your region\n\n• Use marketing dashboards and data points to derive insights and inform stakeholders\n\n• Ensure consistency of company priorities through brand strategy and messaging in materials and communication\n\n• Ensure performance and ROI are tracked, and supporting processes set up to effectively measure outcomes\n\nWe’re looking for someone with:\n\n• 5+ years of experience in Integrated Marketing, preferably in Field Marketing and ABM, specifically within the Enterprise Tech/SaaS space\n\n• Partner Ecosystem Experience: Familiarity with co-marketing alongside Cloud hyperscalers (AWS, Azure, GCP) and the AI/ISV ecosystem\n\n• Analytical Mindset: Proficiency in using intent data and attribution tools (Salesforce, Tableau) to measure ROI and pivot strategies based on account engagement.\n\n• Strong time management, prioritization, and organizational skills are key\n\n• Confident in coordinating activity across several stakeholders, partners and agencies both internal and external\n\n• Language: Native or professional fluency in Cantonese, Mandarin (Traditional Chinese) and English is mandatory\n\nSuccess Measures:\n\n• In 1 month, you’ll meet all key stakeholders, understand MongoDB processes and tools, and help execute confirmed campaigns\n\n• In 3 months, you’ll have fostered a relationship with your Regional Directors and Account Executives, understand their top target accounts, and begin executing awareness + revenue -focused marketing opportunities and plan for following quarters. You’ll have also established positive relationships with your extended team members\n\n• In 6 months, you’ll have a clear understanding of your key objectives, have executed pipeline acceleration events and demonstrated their impact and have added value to the current marketing plan\n\n• In 12 months, you’ll have fostered relationships across internal MongoDB teams and have executed both strategic and scalable programs, co-produced partner events leveraging the MongoDB partnership ecosystem, co-produced regional events that build affinity for MongoDB across developer communities, maintained flawless documentation and reporting of all programs to ensure success, and have a stake in future programming\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID 4273623589",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
-      "id": "gh:mongodb:8395596",
-      "company": "MongoDB",
-      "sources": [
-        "official",
-        "linkedin"
-      ],
-      "firstSeen": "2026-12-12T14:36:51.959Z",
-      "companyKey": "mongodb",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
-      "companyRaw": "MongoDB",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 1,
-      "category": "Tier 1 · B2B & critical-infra MNC",
-      "industry": "Database software",
-      "hq": "USA",
-      "glassdoor": 4.1,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "CRM",
-        "Analytics",
-        "ABM / demand gen",
-        "Languages: Cantonese",
-        "Languages: Mandarin",
-        "Languages: English"
-      ],
-      "yearsExp": "5+ yrs",
-      "linkedinId": "4493654114",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
-      "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
-      "keyword": "B2B marketing manager",
-      "newHkOffice": ""
-    },
-    {
       "id": "li:4491997710",
       "linkedinId": "4491997710",
       "title": "Digital Marketing, Consultant (Manager)",
@@ -3357,45 +3315,6 @@
       "level": "Manager",
       "skills": [],
       "yearsExp": null,
-      "newHkOffice": ""
-    },
-    {
-      "sources": [
-        "indeed",
-        "linkedin"
-      ],
-      "id": "indeed:checkout-pmm-apac-2026-08",
-      "title": "Product Marketing Manager, APAC",
-      "company": "Checkout.com",
-      "location": "Wan Chai District, Hong Kong SAR",
-      "postedDate": "2026-12-12",
-      "employmentType": "Full-time",
-      "url": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
-      "applyUrl": "https://to.indeed.com/aa7j2rnlrxg8",
-      "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
-      "firstSeen": "2026-12-12T14:57:34.921Z",
-      "companyKey": "checkout-com",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
-      "companyRaw": "Checkout.com",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 1,
-      "category": "Tier 1 · B2B & critical-infra MNC",
-      "industry": "B2B payments platform",
-      "hq": "UK",
-      "glassdoor": 3.5,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "Analytics",
-        "AI tools",
-        "Languages: English"
-      ],
-      "yearsExp": "6–10 yrs",
-      "linkedinId": "4448074890",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
-      "companyLinkedIn": "https://uk.linkedin.com/company/checkout",
-      "keyword": "B2B marketing manager",
       "newHkOffice": ""
     },
     {
@@ -4293,7 +4212,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -4325,10 +4244,10 @@
       "linkedinId": "4499828280",
       "title": "Marketing Manager, Premier Elite",
       "company": "HSBC",
-      "location": "Central & Western District, Hong Kong SAR",
+      "location": "Central, Hong Kong",
       "postedDate": "2026-12-08",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-manager-premier-elite-at-hsbc-4499828280",
+      "url": "https://to.indeed.com/aafd6pglmcbr",
       "companyLinkedIn": "https://uk.linkedin.com/company/hsbc",
       "sources": [
         "linkedin",
@@ -4337,7 +4256,7 @@
       "keyword": "digital marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -5551,7 +5470,7 @@
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -5958,6 +5877,48 @@
       "linkedinIndustry": "Insurance, Insurance Agencies and Brokerages, and Financial Services",
       "applicants": "83 applicants",
       "detailTried": true
+    },
+    {
+      "sourceId": "gh:mongodb:8395596",
+      "title": "Revenue Marketing Manager",
+      "location": "Hong Kong",
+      "postedDate": "2026-11-23",
+      "description": "MongoDB is looking for a talented and results-driven Revenue Marketing Manager/HKTW Marketing Lead based in Hong Kong to drive marketing and account based marketing programs for Hong Kong, Macau and Taiwan markets. This role works in close alignment with cross-functional stakeholders in sales, marketing, and partner teams. Key responsibilities include developing and executing integrated marketing plans that map to priority business objectives, including: online and offline demand generation programs that generate new prospects and advance existing opportunities. This role will report into the Director of North PacRim Marketing.\n\nThe working model for this position is hybrid with the expectation of being in the Hong Kong office 2-3 days per week, overseeing the HKTW region.\n\nWhat You Will Do:\n\n• Develop strong, collaborative relationships with sales leaders, account representatives and go-to-market (GTM) partners in the region to drive territory growth and support GTM plans and co-marketing initiatives for different personas from key accounts\n\n• Understand specific challenges within strategic accounts and ability to develop integrated marketing plans and focused programs to engage with new target audiences, generate demand/opportunities and help accelerate consumption\n\n• Orchestrate the \"One Team\" Approach: Lead the cross-functional coordination between Partner Marketing (CSP and Non-CSPs), Developer Advocacy, and Customer Success to ensure a unified MongoDB voice across every touchpoint\n\n• Work with global marketing on digital, PR, comms, lead gen, and partner activities to support regional goals, and collaborate with the strategic events team to execute the global event program in your region\n\n• Use marketing dashboards and data points to derive insights and inform stakeholders\n\n• Ensure consistency of company priorities through brand strategy and messaging in materials and communication\n\n• Ensure performance and ROI are tracked, and supporting processes set up to effectively measure outcomes\n\nWe’re looking for someone with:\n\n• 5+ years of experience in Integrated Marketing, preferably in Field Marketing and ABM, specifically within the Enterprise Tech/SaaS space\n\n• Partner Ecosystem Experience: Familiarity with co-marketing alongside Cloud hyperscalers (AWS, Azure, GCP) and the AI/ISV ecosystem\n\n• Analytical Mindset: Proficiency in using intent data and attribution tools (Salesforce, Tableau) to measure ROI and pivot strategies based on account engagement.\n\n• Strong time management, prioritization, and organizational skills are key\n\n• Confident in coordinating activity across several stakeholders, partners and agencies both internal and external\n\n• Language: Native or professional fluency in Cantonese, Mandarin (Traditional Chinese) and English is mandatory\n\nSuccess Measures:\n\n• In 1 month, you’ll meet all key stakeholders, understand MongoDB processes and tools, and help execute confirmed campaigns\n\n• In 3 months, you’ll have fostered a relationship with your Regional Directors and Account Executives, understand their top target accounts, and begin executing awareness + revenue -focused marketing opportunities and plan for following quarters. You’ll have also established positive relationships with your extended team members\n\n• In 6 months, you’ll have a clear understanding of your key objectives, have executed pipeline acceleration events and demonstrated their impact and have added value to the current marketing plan\n\n• In 12 months, you’ll have fostered relationships across internal MongoDB teams and have executed both strategic and scalable programs, co-produced partner events leveraging the MongoDB partnership ecosystem, co-produced regional events that build affinity for MongoDB across developer communities, maintained flawless documentation and reporting of all programs to ensure success, and have a stake in future programming\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID 4273623589",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
+      "id": "gh:mongodb:8395596",
+      "company": "MongoDB",
+      "sources": [
+        "official",
+        "linkedin"
+      ],
+      "firstSeen": "2026-12-12T14:36:51.959Z",
+      "companyKey": "mongodb",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
+      "companyRaw": "MongoDB",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · B2B & critical-infra MNC",
+      "industry": "Database software",
+      "hq": "USA",
+      "glassdoor": 4.1,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "CRM",
+        "Analytics",
+        "ABM / demand gen",
+        "Languages: Cantonese",
+        "Languages: Mandarin",
+        "Languages: English"
+      ],
+      "yearsExp": "5+ yrs",
+      "linkedinId": "4493654114",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
+      "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
+      "keyword": "B2B marketing manager",
+      "newHkOffice": ""
     },
     {
       "id": "li:4493725617",
@@ -6682,7 +6643,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -6794,7 +6755,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -6867,7 +6828,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
@@ -6887,6 +6848,45 @@
         "Degree required"
       ],
       "yearsExp": "10+ yrs",
+      "newHkOffice": ""
+    },
+    {
+      "sources": [
+        "indeed",
+        "linkedin"
+      ],
+      "id": "indeed:checkout-pmm-apac-2026-08",
+      "title": "Product Marketing Manager, APAC",
+      "company": "Checkout.com",
+      "location": "Wan Chai, Hong Kong",
+      "postedDate": "2026-08-05",
+      "employmentType": "Full-time",
+      "url": "https://to.indeed.com/aa7j2rnlrxg8",
+      "applyUrl": "https://to.indeed.com/aa7j2rnlrxg8",
+      "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
+      "firstSeen": "2026-12-12T14:57:34.921Z",
+      "companyKey": "checkout-com",
+      "lastSeen": "2026-12-29T16:05:20.759Z",
+      "companyRaw": "Checkout.com",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · B2B & critical-infra MNC",
+      "industry": "B2B payments platform",
+      "hq": "UK",
+      "glassdoor": 3.5,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "Analytics",
+        "AI tools",
+        "Languages: English"
+      ],
+      "yearsExp": "6–10 yrs",
+      "linkedinId": "4448074890",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
+      "companyLinkedIn": "https://uk.linkedin.com/company/checkout",
+      "keyword": "B2B marketing manager",
       "newHkOffice": ""
     }
   ]
