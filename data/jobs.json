@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:05:21.739Z",
+  "updatedAt": "2026-12-30T15:39:47.236Z",
   "techSkills": {
     "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
     "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
@@ -30,23 +30,86 @@
       "url": "https://www.linkedin.com/search/results/content/"
     },
     {
-      "name": "Adobe",
+      "name": "RELX",
       "type": "workday",
       "status": "rate-limited",
+      "found": 0,
+      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
+    },
+    {
+      "name": "Equinix",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Mastercard",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
+    },
+    {
+      "name": "Manulife",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
+    },
+    {
+      "name": "Sun Life",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
+    },
+    {
+      "name": "SGS",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "found": 0,
+      "url": "https://jobs.smartrecruiters.com/SGS"
+    },
+    {
+      "name": "Salesforce",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "Workday",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
+    },
+    {
+      "name": "Adobe",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
     },
     {
       "name": "NVIDIA",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
     },
     {
       "name": "Autodesk",
       "type": "workday",
-      "status": "ok",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
     },
@@ -109,21 +172,21 @@
     {
       "name": "Thomson Reuters",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
     },
     {
       "name": "LSEG",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
     },
     {
       "name": "S&P Global",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
     },
@@ -135,74 +198,11 @@
       "url": "https://wk.wd3.myworkdayjobs.com/External"
     },
     {
-      "name": "RELX",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
-    },
-    {
-      "name": "Equinix",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://equinix.wd1.myworkdayjobs.com/External"
-    },
-    {
-      "name": "Mastercard",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
-    },
-    {
-      "name": "PwC",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
-    },
-    {
-      "name": "Manulife",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
-    },
-    {
-      "name": "Sun Life",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
-    },
-    {
-      "name": "SGS",
-      "type": "smartrecruiters",
-      "status": "ok",
-      "found": 0,
-      "url": "https://jobs.smartrecruiters.com/SGS"
-    },
-    {
-      "name": "Salesforce",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
-    },
-    {
-      "name": "Workday",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
-    },
-    {
       "name": "LinkedIn search",
       "type": "linkedin",
       "status": "partial (rate-limited)",
-      "found": 54,
-      "excluded": 12,
+      "found": 11,
+      "excluded": 3,
       "url": "https://www.linkedin.com/jobs/"
     }
   ],
@@ -211,9 +211,9 @@
     "excluded": 10,
     "byCategory": {
       "Unclassified": 70,
+      "Tier 2 · HK B2B": 5,
       "Tier 3 · Large MNC": 42,
       "Recruiter listing": 18,
-      "Tier 2 · HK B2B": 5,
       "Tier 1 · B2B & critical-infra MNC": 17
     }
   },
@@ -1392,10 +1392,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "product marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "galderma",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Galderma",
       "excluded": false,
       "excludeReason": "",
@@ -2027,10 +2027,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "product marketing manager",
+      "keyword": "regional marketing manager Asia Pacific",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "johnson-johnson",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Johnson & Johnson MedTech",
       "excluded": false,
       "excludeReason": "",
@@ -2276,10 +2276,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "marketing lead",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "visa",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Visa",
       "excluded": false,
       "excludeReason": "",
@@ -2868,10 +2868,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "B2B marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-15T17:34:31.067Z",
       "companyKey": "dsj-global",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "DSJ Global",
       "excluded": false,
       "excludeReason": "",
@@ -3352,7 +3352,7 @@
       ],
       "firstSeen": "2026-12-12T14:36:51.959Z",
       "companyKey": "mongodb",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "MongoDB",
       "excluded": false,
       "excludeReason": "",
@@ -3375,7 +3375,7 @@
       "linkedinId": "4493654114",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
       "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
-      "keyword": "demand generation manager",
+      "keyword": "regional marketing manager Asia Pacific",
       "newHkOffice": ""
     },
     {
@@ -3508,7 +3508,7 @@
       "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "checkout-com",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Checkout.com",
       "excluded": false,
       "excludeReason": "",
@@ -3528,7 +3528,7 @@
       "linkedinId": "4448074890",
       "linkedinUrl": "https://hk.linkedin.com/jobs/view/product-marketing-manager-apac-at-checkout-com-4448074890",
       "companyLinkedIn": "https://uk.linkedin.com/company/checkout",
-      "keyword": "product marketing manager",
+      "keyword": "regional marketing manager Asia Pacific",
       "newHkOffice": ""
     },
     {
@@ -3921,10 +3921,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "we are hiring marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "mandarin-oriental",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Mandarin Oriental",
       "excluded": false,
       "excludeReason": "",
@@ -4128,10 +4128,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "field marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T16:48:49.989Z",
       "companyKey": "richemont",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Richemont",
       "excluded": false,
       "excludeReason": "",
@@ -4426,7 +4426,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -4470,7 +4470,7 @@
       "keyword": "digital marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -4593,10 +4593,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "field marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-14T11:30:36.048Z",
       "companyKey": "sennheiser",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Sennheiser",
       "excluded": false,
       "excludeReason": "",
@@ -4679,10 +4679,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "we are hiring marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "za",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "ZA",
       "excluded": false,
       "excludeReason": "",
@@ -5118,10 +5118,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "brand and marketing manager",
+      "keyword": "marketing manager new Hong Kong office",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "pierre-fabre",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Laboratoires Pierre Fabre",
       "excluded": false,
       "excludeReason": "",
@@ -5684,7 +5684,7 @@
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -6815,7 +6815,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -6927,7 +6927,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -7000,7 +7000,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-30T15:39:47.236Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
