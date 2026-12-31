@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:16:15.321Z",
+  "updatedAt": "2026-12-31T15:53:07.187Z",
   "techSkills": {
     "Marketing automation": "marketo|hubspot|pardot|eloqua|salesforce marketing cloud|\\bsfmc\\b|braze|mailchimp|marketing automation|klaviyo|dotdigital|iterable",
     "CRM": "salesforce|\\bcrm\\b|dynamics 365|zoho|sap c4c",
@@ -28,6 +28,90 @@
       "status": "ok",
       "found": 11,
       "url": "https://www.linkedin.com/search/results/content/"
+    },
+    {
+      "name": "RELX",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
+    },
+    {
+      "name": "Equinix",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://equinix.wd1.myworkdayjobs.com/External"
+    },
+    {
+      "name": "Mastercard",
+      "type": "workday",
+      "status": "ok",
+      "found": 0,
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+    },
+    {
+      "name": "PwC",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
+    },
+    {
+      "name": "Manulife",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
+    },
+    {
+      "name": "Sun Life",
+      "type": "workday",
+      "status": "rate-limited",
+      "found": 0,
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
+    },
+    {
+      "name": "SGS",
+      "type": "smartrecruiters",
+      "status": "ok",
+      "found": 0,
+      "url": "https://jobs.smartrecruiters.com/SGS"
+    },
+    {
+      "name": "Salesforce",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
+    },
+    {
+      "name": "Workday",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
+    },
+    {
+      "name": "Adobe",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
+    },
+    {
+      "name": "NVIDIA",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+    },
+    {
+      "name": "Autodesk",
+      "type": "workday",
+      "status": "skipped (Workday rate-limiting)",
+      "found": 0,
+      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
     },
     {
       "name": "MongoDB",
@@ -88,21 +172,21 @@
     {
       "name": "Thomson Reuters",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
     },
     {
       "name": "LSEG",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://lseg.wd3.myworkdayjobs.com/Careers"
     },
     {
       "name": "S&P Global",
       "type": "workday",
-      "status": "rate-limited",
+      "status": "skipped (Workday rate-limiting)",
       "found": 0,
       "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers"
     },
@@ -114,103 +198,19 @@
       "url": "https://wk.wd3.myworkdayjobs.com/External"
     },
     {
-      "name": "RELX",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs"
-    },
-    {
-      "name": "Equinix",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://equinix.wd1.myworkdayjobs.com/External"
-    },
-    {
-      "name": "Mastercard",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
-    },
-    {
-      "name": "PwC",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers"
-    },
-    {
-      "name": "Manulife",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs"
-    },
-    {
-      "name": "Sun Life",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs"
-    },
-    {
-      "name": "SGS",
-      "type": "smartrecruiters",
-      "status": "ok",
-      "found": 0,
-      "url": "https://jobs.smartrecruiters.com/SGS"
-    },
-    {
-      "name": "Salesforce",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site"
-    },
-    {
-      "name": "Workday",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday"
-    },
-    {
-      "name": "Adobe",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced"
-    },
-    {
-      "name": "NVIDIA",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
-    },
-    {
-      "name": "Autodesk",
-      "type": "workday",
-      "status": "skipped (Workday rate-limiting)",
-      "found": 0,
-      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext"
-    },
-    {
       "name": "LinkedIn search",
       "type": "linkedin",
       "status": "partial (rate-limited)",
-      "found": 0,
-      "excluded": 0,
+      "found": 11,
+      "excluded": 2,
       "url": "https://www.linkedin.com/jobs/"
     }
   ],
   "stats": {
-    "total": 152,
+    "total": 153,
     "excluded": 10,
     "byCategory": {
-      "Unclassified": 70,
+      "Unclassified": 71,
       "Tier 2 · HK B2B": 5,
       "Tier 3 · Large MNC": 42,
       "Recruiter listing": 18,
@@ -218,6 +218,47 @@
     }
   },
   "jobs": [
+    {
+      "id": "li:4499370592",
+      "linkedinId": "4506586833",
+      "title": "Sales and Marketing Manager (Construction Industry)",
+      "company": "ConnectedGroup",
+      "location": "Hong Kong, Hong Kong SAR",
+      "postedDate": "2026-12-31",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/sales-and-marketing-manager-construction-industry-at-connectedgroup-4506586833",
+      "url": "https://hk.linkedin.com/jobs/view/sales-and-marketing-manager-construction-industry-at-connectedgroup-4506586833",
+      "companyLinkedIn": "https://hk.linkedin.com/company/connectedgroup",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "infrastructure marketing manager",
+      "firstSeen": "2026-12-15T17:34:31.067Z",
+      "companyKey": "connectedgroup",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
+      "companyRaw": "ConnectedGroup",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 4,
+      "category": "Unclassified",
+      "industry": "Civil Engineering",
+      "hq": "",
+      "glassdoor": null,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "ABM / demand gen",
+        "Languages: English",
+        "Degree required"
+      ],
+      "yearsExp": "5–10 yrs",
+      "newHkOffice": "",
+      "description": "An established technical services organization is looking for a commercially driven Sales and Marketing Manager to accelerate growth in this construction services portfolio. You will drive new business acquisition, nurture key accounts across contractors, consultants, and developers, and lead tenders and proposals in partnership with technical teams.\n\nKey Responsibilities\n\n• Commercial & Business Development Strategy: Develop and execute sales, marketing, and business development plans to grow the technical services and laboratory business.\n\n• Client Acquisition & Key Account Management: Identify new business opportunities and build/strengthen long-term relationships with contractors, consultants, developers, and key accounts.\n\n• Market & Pipeline Intelligence: Track market shifts, competitor moves, and upcoming construction/infrastructure projects while maintaining a strong sales pipeline through to conversion.\n\n• Tenders, Proposals & Technical Alignment: Work closely with technical and operations teams to translate client requirements into tailored service proposals, quotations, tenders, and commercial presentations.\n\n• Industry Representation: Represent the company at client meetings, industry events, and business development forums.\n\nCandidate Profile\n\n• Education & Experience: Bachelor's degree in Marketing, Business Administration, Business Development, Engineering, or a related field, with approximately 5-10 years of relevant experience in sales, marketing, business development, or key account management.\n\n• Sector & Network Advantage: Relevant experience in civil engineering and construction value-added services is highly preferred; an established network in the Hong Kong construction or engineering market is a strong plus.\n\n• Commercial & Communication Skills: Proven track record generating new business and managing relationships, backed by strong commercial awareness, presentation, and negotiation skills.\n\n• Working Style & Languages: Self-motivated and results-oriented leader comfortable bridging commercial and technical teams, with strong written and spoken command of English and Chinese.",
+      "seniority": "Not Applicable",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Civil Engineering",
+      "applicants": "Be among the first 25 applicants",
+      "detailTried": true
+    },
     {
       "id": "li:4506289291",
       "linkedinId": "4506289291",
@@ -265,51 +306,6 @@
       "detailTried": true
     },
     {
-      "id": "li:4505856844",
-      "linkedinId": "4505856844",
-      "title": "Manager, Marketing & Event",
-      "company": "HSITP Hong Kong-Shenzhen Innovation and Technology Park",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-12-30",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/manager-marketing-event-at-hsitp-hong-kong-shenzhen-innovation-and-technology-park-4505856844",
-      "url": "https://hk.linkedin.com/jobs/view/manager-marketing-event-at-hsitp-hong-kong-shenzhen-innovation-and-technology-park-4505856844",
-      "companyLinkedIn": "https://www.linkedin.com/company/hsitp",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "field marketing manager",
-      "firstSeen": "2026-12-30T04:05:21.739Z",
-      "companyKey": "hsitp-hong-kong-shenzhen-innovation-and-technology-park",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
-      "companyRaw": "HSITP Hong Kong-Shenzhen Innovation and Technology Park",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 4,
-      "category": "Unclassified",
-      "industry": "Technology, Information and Internet",
-      "hq": "",
-      "glassdoor": null,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "Data / SQL",
-        "Events / trade shows",
-        "Social media",
-        "Languages: Cantonese",
-        "Languages: Mandarin",
-        "Languages: English",
-        "Degree required"
-      ],
-      "yearsExp": "8+ yrs",
-      "newHkOffice": "",
-      "description": "The incumbent is the core member responsible for planning and implementing high-quality sales and marketing initiatives to attract and engage prospective tenants and I&T enterprises. Major job duties are listed as below.\n\nResponsibilities:\n\n• Support the formulation and execution of sales and marketing strategies to achieve company’s goals\n\n• Lead the end-to-end planning and execution of both B2B and B2C campaigns, including business events, tenant events, tenant engagement activities and in-park promotions\n\n• Assist in developing project launch preparation, marketing support materials and related business proposals\n\n• Create and produce impactful sales kits and multimedia materials for driving sales leads\n\n• Conduct market research, benchmarking and business analysis on property and leasing market trends to support sales prospecting\n\n• Liaise and co-ordinate with different parties including external & internal stakeholders, tenants, vendors and business partners to achieve the KPIs and ensure the success of marketing initiatives\n\n• Support leasing related business meetings, client presentations, site visits and stakeholder engagements\n\n• Familiar with Direct Marketing tools and prepare the content of digital platforms (e.g. websites & social media) for leasing and marketing purpose\n\n• Perform any other duties assigned by supervisor\n\nRequirements:\n\n• Bachelor’s degree in Marketing, Communications, Real Estate or related discipline\n\n• Minimum 8 years' of proven working experience in marketing, event management, property sales or related field, in which at least 2 years at managerial level\n\n• Solid experience in launching a new project launch is an advantage\n\n• Excellent written and verbal communication skills with native in Cantonese, fluent in English and Putonghua\n\n• A good team player with strong interpersonal skills, and able to work under pressure\n\n• Excellent skills on PC applications\n\n• Work in the Lok Ma Chau Office is required (shuttle bus service and MTR concession scheme are available)\n\nCompany Benefits:\n\n• MTR concession scheme & shuttle bus service (via Lok Ma Chau, Yuen Long, Tsuen Wan, Prince Edward, Yau Tong, and Tin Hau)\n\n• Competitive annual leave entitlement\n\n• MPF Top-up benefit\n\n• Medical benefits from Day-1 with extended coverage to dependent(s)\n\n• Dental & Life insurance\n\n• Training sponsorship\n\n• Professional membership fee reimbursement\n\nPersonal data provided will be treated in strict confidence and used for recruitment purpose only. All personal data collected will be used strictly in accordance with employer’s personal data policies, you can access the Personal Information Collection Statement at https://www.hsitp.org/en/career/page/1\nApplicants not invited for interview within four weeks after application deadline may consider their applications unsuccessful. Personal data of unsuccessful applicants will be retained for a maximum of two years.",
-      "seniority": "Mid-Senior level",
-      "employmentType": "Full-time",
-      "linkedinIndustry": "Technology, Information and Internet",
-      "applicants": "Be among the first 25 applicants",
-      "detailTried": true
-    },
-    {
       "id": "li:4505868670",
       "linkedinId": "4505868670",
       "title": "Senior Marketing Manager / Marketing Manager  (Senior Housing)",
@@ -349,6 +345,82 @@
       "employmentType": "Full-time",
       "linkedinIndustry": "Health and Human Services and Nursing Homes and Residential Care Facilities",
       "applicants": "31 applicants",
+      "detailTried": true
+    },
+    {
+      "id": "li:4506517146",
+      "linkedinId": "4506517146",
+      "title": "Marketing Specification Executive / Manager (Hong Kong)",
+      "company": "Dyntek Pte Ltd",
+      "location": "Hong Kong SAR",
+      "postedDate": "2026-12-30",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-specification-executive-manager-hong-kong-at-dyntek-pte-ltd-4506517146",
+      "url": "https://hk.linkedin.com/jobs/view/marketing-specification-executive-manager-hong-kong-at-dyntek-pte-ltd-4506517146",
+      "companyLinkedIn": "https://sg.linkedin.com/company/dyntek-pte-ltd",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "engineering consultancy marketing manager",
+      "firstSeen": "2026-12-31T15:53:07.187Z",
+      "companyKey": "dyntek-pte-ltd",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
+      "companyRaw": "Dyntek Pte Ltd",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 4,
+      "category": "Unclassified",
+      "industry": "",
+      "hq": "",
+      "glassdoor": null,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [],
+      "yearsExp": null,
+      "newHkOffice": ""
+    },
+    {
+      "id": "li:4505856844",
+      "linkedinId": "4505856844",
+      "title": "Manager, Marketing & Event",
+      "company": "HSITP Hong Kong-Shenzhen Innovation and Technology Park",
+      "location": "Hong Kong, Hong Kong SAR",
+      "postedDate": "2026-12-29",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/manager-marketing-event-at-hsitp-hong-kong-shenzhen-innovation-and-technology-park-4505856844",
+      "url": "https://hk.linkedin.com/jobs/view/manager-marketing-event-at-hsitp-hong-kong-shenzhen-innovation-and-technology-park-4505856844",
+      "companyLinkedIn": "https://www.linkedin.com/company/hsitp",
+      "sources": [
+        "linkedin"
+      ],
+      "keyword": "infrastructure marketing manager",
+      "firstSeen": "2026-12-30T04:05:21.739Z",
+      "companyKey": "hsitp-hong-kong-shenzhen-innovation-and-technology-park",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
+      "companyRaw": "HSITP Hong Kong-Shenzhen Innovation and Technology Park",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 4,
+      "category": "Unclassified",
+      "industry": "Technology, Information and Internet",
+      "hq": "",
+      "glassdoor": null,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "Data / SQL",
+        "Events / trade shows",
+        "Social media",
+        "Languages: Cantonese",
+        "Languages: Mandarin",
+        "Languages: English",
+        "Degree required"
+      ],
+      "yearsExp": "8+ yrs",
+      "newHkOffice": "",
+      "description": "The incumbent is the core member responsible for planning and implementing high-quality sales and marketing initiatives to attract and engage prospective tenants and I&T enterprises. Major job duties are listed as below.\n\nResponsibilities:\n\n• Support the formulation and execution of sales and marketing strategies to achieve company’s goals\n\n• Lead the end-to-end planning and execution of both B2B and B2C campaigns, including business events, tenant events, tenant engagement activities and in-park promotions\n\n• Assist in developing project launch preparation, marketing support materials and related business proposals\n\n• Create and produce impactful sales kits and multimedia materials for driving sales leads\n\n• Conduct market research, benchmarking and business analysis on property and leasing market trends to support sales prospecting\n\n• Liaise and co-ordinate with different parties including external & internal stakeholders, tenants, vendors and business partners to achieve the KPIs and ensure the success of marketing initiatives\n\n• Support leasing related business meetings, client presentations, site visits and stakeholder engagements\n\n• Familiar with Direct Marketing tools and prepare the content of digital platforms (e.g. websites & social media) for leasing and marketing purpose\n\n• Perform any other duties assigned by supervisor\n\nRequirements:\n\n• Bachelor’s degree in Marketing, Communications, Real Estate or related discipline\n\n• Minimum 8 years' of proven working experience in marketing, event management, property sales or related field, in which at least 2 years at managerial level\n\n• Solid experience in launching a new project launch is an advantage\n\n• Excellent written and verbal communication skills with native in Cantonese, fluent in English and Putonghua\n\n• A good team player with strong interpersonal skills, and able to work under pressure\n\n• Excellent skills on PC applications\n\n• Work in the Lok Ma Chau Office is required (shuttle bus service and MTR concession scheme are available)\n\nCompany Benefits:\n\n• MTR concession scheme & shuttle bus service (via Lok Ma Chau, Yuen Long, Tsuen Wan, Prince Edward, Yau Tong, and Tin Hau)\n\n• Competitive annual leave entitlement\n\n• MPF Top-up benefit\n\n• Medical benefits from Day-1 with extended coverage to dependent(s)\n\n• Dental & Life insurance\n\n• Training sponsorship\n\n• Professional membership fee reimbursement\n\nPersonal data provided will be treated in strict confidence and used for recruitment purpose only. All personal data collected will be used strictly in accordance with employer’s personal data policies, you can access the Personal Information Collection Statement at https://www.hsitp.org/en/career/page/1\nApplicants not invited for interview within four weeks after application deadline may consider their applications unsuccessful. Personal data of unsuccessful applicants will be retained for a maximum of two years.",
+      "seniority": "Mid-Senior level",
+      "employmentType": "Full-time",
+      "linkedinIndustry": "Technology, Information and Internet",
+      "applicants": "Be among the first 25 applicants",
       "detailTried": true
     },
     {
@@ -589,7 +661,7 @@
       "keyword": "infrastructure marketing manager",
       "firstSeen": "2026-12-19T03:02:00.333Z",
       "companyKey": "china-state-construction-engineering-hong-kong-limited",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "China State Construction Engineering (Hong Kong) Limited",
       "excluded": false,
       "excludeReason": "",
@@ -700,12 +772,12 @@
     {
       "id": "li:4505566771",
       "linkedinId": "4505566771",
-      "title": "Marketing Senior Manager /Leader (Basic Polymers)",
+      "title": "Marketing Senior Manager /Leader (Plastic and Polymer)",
       "company": "Hays",
       "location": "Hong Kong, Hong Kong SAR",
       "postedDate": "2026-12-28",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-senior-manager-leader-basic-polymers-at-hays-4505566771",
-      "url": "https://hk.linkedin.com/jobs/view/marketing-senior-manager-leader-basic-polymers-at-hays-4505566771",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/marketing-senior-manager-leader-plastic-and-polymer-at-hays-4505566771",
+      "url": "https://hk.linkedin.com/jobs/view/marketing-senior-manager-leader-plastic-and-polymer-at-hays-4505566771",
       "companyLinkedIn": "https://uk.linkedin.com/company/hays",
       "sources": [
         "linkedin"
@@ -713,7 +785,7 @@
       "keyword": "engineering consultancy marketing manager",
       "firstSeen": "2026-12-28T18:19:23.132Z",
       "companyKey": "hays",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Hays",
       "excluded": false,
       "excludeReason": "Hays",
@@ -2402,10 +2474,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "demand generation manager",
+      "keyword": "infrastructure marketing manager",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "topo-solutions-next-level-supply-chain-platform",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Topo Solutions - Next Level Supply Chain Platform",
       "excluded": false,
       "excludeReason": "",
@@ -2738,7 +2810,7 @@
       "keyword": "infrastructure marketing manager",
       "firstSeen": "2026-12-18T14:30:04.444Z",
       "companyKey": "schneider-electric",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Schneider Electric",
       "excluded": false,
       "excludeReason": "",
@@ -2868,10 +2940,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "marketing manager new Hong Kong office",
+      "keyword": "business development marketing manager",
       "firstSeen": "2026-12-15T17:34:31.067Z",
       "companyKey": "dsj-global",
-      "lastSeen": "2026-12-30T15:39:47.236Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "DSJ Global",
       "excluded": false,
       "excludeReason": "",
@@ -3337,6 +3409,48 @@
       "detailTried": true
     },
     {
+      "sourceId": "gh:mongodb:8395596",
+      "title": "Revenue Marketing Manager",
+      "location": "Hong Kong SAR",
+      "postedDate": "2026-12-14",
+      "description": "MongoDB is looking for a talented and results-driven Revenue Marketing Manager/HKTW Marketing Lead based in Hong Kong to drive marketing and account based marketing programs for Hong Kong, Macau and Taiwan markets. This role works in close alignment with cross-functional stakeholders in sales, marketing, and partner teams. Key responsibilities include developing and executing integrated marketing plans that map to priority business objectives, including: online and offline demand generation programs that generate new prospects and advance existing opportunities. This role will report into the Director of North PacRim Marketing.\n\nThe working model for this position is hybrid with the expectation of being in the Hong Kong office 2-3 days per week, overseeing the HKTW region.\n\nWhat You Will Do:\n\n• Develop strong, collaborative relationships with sales leaders, account representatives and go-to-market (GTM) partners in the region to drive territory growth and support GTM plans and co-marketing initiatives for different personas from key accounts\n\n• Understand specific challenges within strategic accounts and ability to develop integrated marketing plans and focused programs to engage with new target audiences, generate demand/opportunities and help accelerate consumption\n\n• Orchestrate the \"One Team\" Approach: Lead the cross-functional coordination between Partner Marketing (CSP and Non-CSPs), Developer Advocacy, and Customer Success to ensure a unified MongoDB voice across every touchpoint\n\n• Work with global marketing on digital, PR, comms, lead gen, and partner activities to support regional goals, and collaborate with the strategic events team to execute the global event program in your region\n\n• Use marketing dashboards and data points to derive insights and inform stakeholders\n\n• Ensure consistency of company priorities through brand strategy and messaging in materials and communication\n\n• Ensure performance and ROI are tracked, and supporting processes set up to effectively measure outcomes\n\nWe’re looking for someone with:\n\n• 5+ years of experience in Integrated Marketing, preferably in Field Marketing and ABM, specifically within the Enterprise Tech/SaaS space\n\n• Partner Ecosystem Experience: Familiarity with co-marketing alongside Cloud hyperscalers (AWS, Azure, GCP) and the AI/ISV ecosystem\n\n• Analytical Mindset: Proficiency in using intent data and attribution tools (Salesforce, Tableau) to measure ROI and pivot strategies based on account engagement.\n\n• Strong time management, prioritization, and organizational skills are key\n\n• Confident in coordinating activity across several stakeholders, partners and agencies both internal and external\n\n• Language: Native or professional fluency in Cantonese, Mandarin (Traditional Chinese) and English is mandatory\n\nSuccess Measures:\n\n• In 1 month, you’ll meet all key stakeholders, understand MongoDB processes and tools, and help execute confirmed campaigns\n\n• In 3 months, you’ll have fostered a relationship with your Regional Directors and Account Executives, understand their top target accounts, and begin executing awareness + revenue -focused marketing opportunities and plan for following quarters. You’ll have also established positive relationships with your extended team members\n\n• In 6 months, you’ll have a clear understanding of your key objectives, have executed pipeline acceleration events and demonstrated their impact and have added value to the current marketing plan\n\n• In 12 months, you’ll have fostered relationships across internal MongoDB teams and have executed both strategic and scalable programs, co-produced partner events leveraging the MongoDB partnership ecosystem, co-produced regional events that build affinity for MongoDB across developer communities, maintained flawless documentation and reporting of all programs to ensure success, and have a stake in future programming\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID 4273623589",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
+      "id": "gh:mongodb:8395596",
+      "company": "MongoDB",
+      "sources": [
+        "official",
+        "linkedin"
+      ],
+      "firstSeen": "2026-12-12T14:36:51.959Z",
+      "companyKey": "mongodb",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
+      "companyRaw": "MongoDB",
+      "excluded": false,
+      "excludeReason": "",
+      "tier": 1,
+      "category": "Tier 1 · B2B & critical-infra MNC",
+      "industry": "Database software",
+      "hq": "USA",
+      "glassdoor": 4.1,
+      "careersUrl": "",
+      "level": "Manager",
+      "skills": [
+        "CRM",
+        "Analytics",
+        "ABM / demand gen",
+        "Languages: Cantonese",
+        "Languages: Mandarin",
+        "Languages: English"
+      ],
+      "yearsExp": "5+ yrs",
+      "linkedinId": "4493654114",
+      "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
+      "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
+      "keyword": "infrastructure marketing manager",
+      "newHkOffice": ""
+    },
+    {
       "id": "li:4491997710",
       "linkedinId": "4491997710",
       "title": "Digital Marketing, Consultant (Manager)",
@@ -3586,10 +3700,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "data center marketing manager",
+      "keyword": "infrastructure marketing manager",
       "firstSeen": "2026-12-15T17:34:31.067Z",
       "companyKey": "siemens",
-      "lastSeen": "2026-12-29T05:15:09.438Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Siemens",
       "excluded": false,
       "excludeReason": "",
@@ -4288,47 +4402,6 @@
       "detailTried": true
     },
     {
-      "id": "li:4499370592",
-      "linkedinId": "4499370592",
-      "title": "Sales and Marketing Manager (Construction Industry)",
-      "company": "ConnectedGroup",
-      "location": "Hong Kong, Hong Kong SAR",
-      "postedDate": "2026-12-09",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/sales-and-marketing-manager-construction-industry-at-connectedgroup-4499370592",
-      "url": "https://hk.linkedin.com/jobs/view/sales-and-marketing-manager-construction-industry-at-connectedgroup-4499370592",
-      "companyLinkedIn": "https://hk.linkedin.com/company/connectedgroup",
-      "sources": [
-        "linkedin"
-      ],
-      "keyword": "infrastructure marketing manager",
-      "firstSeen": "2026-12-15T17:34:31.067Z",
-      "companyKey": "connectedgroup",
-      "lastSeen": "2026-12-15T17:34:31.067Z",
-      "companyRaw": "ConnectedGroup",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 4,
-      "category": "Unclassified",
-      "industry": "Civil Engineering",
-      "hq": "",
-      "glassdoor": null,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "ABM / demand gen",
-        "Languages: English",
-        "Degree required"
-      ],
-      "yearsExp": "5–10 yrs",
-      "newHkOffice": "",
-      "description": "An established technical services organization is looking for a commercially driven Sales and Marketing Manager to accelerate growth in this construction services portfolio. You will drive new business acquisition, nurture key accounts across contractors, consultants, and developers, and lead tenders and proposals in partnership with technical teams.\n\nKey Responsibilities\n\n• Commercial & Business Development Strategy: Develop and execute sales, marketing, and business development plans to grow the technical services and laboratory business.\n\n• Client Acquisition & Key Account Management: Identify new business opportunities and build/strengthen long-term relationships with contractors, consultants, developers, and key accounts.\n\n• Market & Pipeline Intelligence: Track market shifts, competitor moves, and upcoming construction/infrastructure projects while maintaining a strong sales pipeline through to conversion.\n\n• Tenders, Proposals & Technical Alignment: Work closely with technical and operations teams to translate client requirements into tailored service proposals, quotations, tenders, and commercial presentations.\n\n• Industry Representation: Represent the company at client meetings, industry events, and business development forums.\n\nCandidate Profile\n\n• Education & Experience: Bachelor's degree in Marketing, Business Administration, Business Development, Engineering, or a related field, with approximately 5-10 years of relevant experience in sales, marketing, business development, or key account management.\n\n• Sector & Network Advantage: Relevant experience in civil engineering and construction value-added services is highly preferred; an established network in the Hong Kong construction or engineering market is a strong plus.\n\n• Commercial & Communication Skills: Proven track record generating new business and managing relationships, backed by strong commercial awareness, presentation, and negotiation skills.\n\n• Working Style & Languages: Self-motivated and results-oriented leader comfortable bridging commercial and technical teams, with strong written and spoken command of English and Chinese.",
-      "seniority": "Not Applicable",
-      "employmentType": "Full-time",
-      "linkedinIndustry": "Civil Engineering",
-      "applicants": "Be among the first 25 applicants",
-      "detailTried": true
-    },
-    {
       "id": "li:4499833076",
       "linkedinId": "4499833076",
       "title": "Marketing Manager, Customer Propositions",
@@ -4345,7 +4418,7 @@
       "keyword": "marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -4389,7 +4462,7 @@
       "keyword": "digital marketing manager",
       "firstSeen": "2026-12-12T14:51:07.279Z",
       "companyKey": "hsbc",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "HSBC",
       "excluded": false,
       "excludeReason": "",
@@ -4951,10 +5024,10 @@
       "sources": [
         "linkedin"
       ],
-      "keyword": "recruitment marketing manager",
+      "keyword": "business development marketing manager",
       "firstSeen": "2026-12-12T16:16:40.889Z",
       "companyKey": "djrecruit-asia",
-      "lastSeen": "2026-12-30T04:05:21.739Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "DJRecruit Asia",
       "excluded": false,
       "excludeReason": "DJRecruit",
@@ -5603,7 +5676,7 @@
       "description": "Design and lead Clearwater's APAC marketing strategy and execution for the insurance investment-management vertical: brand building including PR, digital channels, content and insurance-led events, aligned to business KPIs and revenue targets.\n\nResponsibilities\n• Build and deploy a comprehensive GTM marketing strategy with the Global Head of Insurance; grow the brand through demand & lead generation, content, events and communications.\n• Analyse brand positioning and insights; translate into plans and go-to-market strategies.\n• Create sales and marketing tools: collateral, presentations, client success stories.\n• Support channel growth with partner/channel marketing programs.\n• Collaborate with global Sales, Marketing, agencies and Product Marketing on product launches.\n\nRequirements\n• 7+ years marketing and leadership experience in a high-growth environment.\n• Expertise in investment / insurance management concepts and/or financial markets, B2B, FinTech.\n• Experience marketing SaaS solutions.\n• Multi-channel approach to capture and nurture MQLs through the funnel to booking.\n• Strong understanding of digital marketing KPIs, analytics and reporting.\n• Experience with marketing automation tools supporting demand generation.\n• Proven track record of PR campaigns.\n• Bachelor's degree in business, marketing, communication or related field.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "clearwater-analytics",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Clearwater Analytics",
       "excluded": false,
       "excludeReason": "",
@@ -6010,48 +6083,6 @@
       "linkedinIndustry": "Insurance, Insurance Agencies and Brokerages, and Financial Services",
       "applicants": "83 applicants",
       "detailTried": true
-    },
-    {
-      "sourceId": "gh:mongodb:8395596",
-      "title": "Revenue Marketing Manager",
-      "location": "Hong Kong",
-      "postedDate": "2026-11-23",
-      "description": "MongoDB is looking for a talented and results-driven Revenue Marketing Manager/HKTW Marketing Lead based in Hong Kong to drive marketing and account based marketing programs for Hong Kong, Macau and Taiwan markets. This role works in close alignment with cross-functional stakeholders in sales, marketing, and partner teams. Key responsibilities include developing and executing integrated marketing plans that map to priority business objectives, including: online and offline demand generation programs that generate new prospects and advance existing opportunities. This role will report into the Director of North PacRim Marketing.\n\nThe working model for this position is hybrid with the expectation of being in the Hong Kong office 2-3 days per week, overseeing the HKTW region.\n\nWhat You Will Do:\n\n• Develop strong, collaborative relationships with sales leaders, account representatives and go-to-market (GTM) partners in the region to drive territory growth and support GTM plans and co-marketing initiatives for different personas from key accounts\n\n• Understand specific challenges within strategic accounts and ability to develop integrated marketing plans and focused programs to engage with new target audiences, generate demand/opportunities and help accelerate consumption\n\n• Orchestrate the \"One Team\" Approach: Lead the cross-functional coordination between Partner Marketing (CSP and Non-CSPs), Developer Advocacy, and Customer Success to ensure a unified MongoDB voice across every touchpoint\n\n• Work with global marketing on digital, PR, comms, lead gen, and partner activities to support regional goals, and collaborate with the strategic events team to execute the global event program in your region\n\n• Use marketing dashboards and data points to derive insights and inform stakeholders\n\n• Ensure consistency of company priorities through brand strategy and messaging in materials and communication\n\n• Ensure performance and ROI are tracked, and supporting processes set up to effectively measure outcomes\n\nWe’re looking for someone with:\n\n• 5+ years of experience in Integrated Marketing, preferably in Field Marketing and ABM, specifically within the Enterprise Tech/SaaS space\n\n• Partner Ecosystem Experience: Familiarity with co-marketing alongside Cloud hyperscalers (AWS, Azure, GCP) and the AI/ISV ecosystem\n\n• Analytical Mindset: Proficiency in using intent data and attribution tools (Salesforce, Tableau) to measure ROI and pivot strategies based on account engagement.\n\n• Strong time management, prioritization, and organizational skills are key\n\n• Confident in coordinating activity across several stakeholders, partners and agencies both internal and external\n\n• Language: Native or professional fluency in Cantonese, Mandarin (Traditional Chinese) and English is mandatory\n\nSuccess Measures:\n\n• In 1 month, you’ll meet all key stakeholders, understand MongoDB processes and tools, and help execute confirmed campaigns\n\n• In 3 months, you’ll have fostered a relationship with your Regional Directors and Account Executives, understand their top target accounts, and begin executing awareness + revenue -focused marketing opportunities and plan for following quarters. You’ll have also established positive relationships with your extended team members\n\n• In 6 months, you’ll have a clear understanding of your key objectives, have executed pipeline acceleration events and demonstrated their impact and have added value to the current marketing plan\n\n• In 12 months, you’ll have fostered relationships across internal MongoDB teams and have executed both strategic and scalable programs, co-produced partner events leveraging the MongoDB partnership ecosystem, co-produced regional events that build affinity for MongoDB across developer communities, maintained flawless documentation and reporting of all programs to ensure success, and have a stake in future programming\n\nAbout MongoDB\n\nMongoDB is built for change, empowering our customers and our people to innovate at the speed of the market. We have redefined the data platform for the AI era, enabling builders to create, transform, and disrupt industries with software. MongoDB’s unified data platform, the most widely available, globally distributed data platform on the market, helps organizations modernize legacy workloads, embrace innovation, and unleash AI. Our cloud-native platform, MongoDB Atlas, is the only globally distributed, multi-cloud data platform and is available across AWS, Google Cloud, and Microsoft Azure.\n\nWith offices worldwide and over 67,000 customers, including AI-native startups and approximately 75% of the Fortune 100, relying on MongoDB for their most important applications, we’re powering the next era of software.\n\nOur compass at MongoDB is our Leadership Commitment, guiding how and why we make decisions, show up for each other, and win. It’s what makes us MongoDB.\n\nTo drive the personal growth and business impact of our employees, we’re committed to developing a supportive and enriching culture for everyone. From employee affinity groups, to fertility assistance and a generous parental leave policy, we value our employees’ wellbeing and want to support them along every step of their professional and personal journeys. Learn more about what it’s like to work at MongoDB, and help us make an impact on the world!\n\nMongoDB is committed to providing any necessary accommodations for individuals with disabilities within our application and interview process. To request an accommodation due to a disability, please inform your recruiter.\n\nMongoDB is an equal opportunities employer.\n\nRequisition ID 4273623589",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=8395596",
-      "id": "gh:mongodb:8395596",
-      "company": "MongoDB",
-      "sources": [
-        "official",
-        "linkedin"
-      ],
-      "firstSeen": "2026-12-12T14:36:51.959Z",
-      "companyKey": "mongodb",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
-      "companyRaw": "MongoDB",
-      "excluded": false,
-      "excludeReason": "",
-      "tier": 1,
-      "category": "Tier 1 · B2B & critical-infra MNC",
-      "industry": "Database software",
-      "hq": "USA",
-      "glassdoor": 4.1,
-      "careersUrl": "",
-      "level": "Manager",
-      "skills": [
-        "CRM",
-        "Analytics",
-        "ABM / demand gen",
-        "Languages: Cantonese",
-        "Languages: Mandarin",
-        "Languages: English"
-      ],
-      "yearsExp": "5+ yrs",
-      "linkedinId": "4493654114",
-      "linkedinUrl": "https://hk.linkedin.com/jobs/view/revenue-marketing-manager-at-mongodb-4493654114",
-      "companyLinkedIn": "https://www.linkedin.com/company/mongodbinc",
-      "keyword": "regional marketing manager Asia Pacific",
-      "newHkOffice": ""
     },
     {
       "id": "li:4493725617",
@@ -6776,7 +6807,7 @@
       "description": "AECOM is seeking a highly motivated and strategic Marketing & Communications Manager to lead the development and execution of integrated marketing, communications and public relations initiatives that support business growth, strengthen brand positioning, and enhance stakeholder engagement across Hong Kong.\n\nThe successful candidate will serve as a trusted advisor to business leaders, partnering closely with technical and business development teams to develop compelling campaigns, elevate AECOM's market profile, and support client engagement and work-winning activities. Hands-on role with strength in targeted content development, media relations, and integrated marketing campaigns. Experience in Hong Kong's business landscape is essential; Greater Bay Area / China market knowledge advantageous.\n\nKey Responsibilities\n\nMarketing Strategy & Campaign Management\n• Design and execute multi-channel marketing campaigns that enhance brand awareness, thought leadership, client engagement and talent attraction.\n• Identify market trends and competitive developments; provide strategic recommendations to business leaders.\n• Partner with business line and project leaders on client development and positioning.\n• Set measurable objectives/KPIs, track effectiveness and ROI.\n• Identify target accounts with project teams and develop tailored content.\n\nCorporate Communications & Content Development\n• Lead external and internal communications: website content, social media, newsletters, executive communications, speeches, employee engagement, thought leadership.\n• Produce, edit and review content in English and Chinese.\n• Translate complex technical information into clear, audience-focused communications.\n• Ensure brand voice and visual identity consistency.\n\nPublic Relations & Media Relations\n• Develop proactive PR strategies; build relationships with journalists and industry publications in Hong Kong and Greater China.\n• Pitch stories, secure interviews, press releases, media briefings, award submissions, crisis comms support.\n• Monitor coverage and competitor activity.\n\nEvents, Stakeholder Engagement & Employer Branding\n• Plan and execute industry events, conferences, workshops, client and employee events.\n• Support employer branding initiatives.\n\nQualifications\n• Bachelor's degree in Marketing, Communications, Business, Journalism or related discipline.\n• Minimum 8-10 years of experience in marketing, communications, PR or corporate affairs, preferably within a B2B environment.\n• Experience in professional services, engineering, construction, infrastructure, real estate or consulting highly desirable.\n• Proven track record in account-based marketing and integrated marketing & communications campaigns.\n• Excellent project management, writing, editing and storytelling skills.\n• Experience in media relations.\n\nLanguage Requirements\n• Excellent written and spoken English.\n• Excellent written and spoken Chinese, including Mandarin (Putonghua).\n\nPreferred\n• Familiarity with digital marketing, social media management and content analytics.\n• Knowledge of the Greater Bay Area; executive communications and issues management experience.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "aecom",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "AECOM",
       "excluded": false,
       "excludeReason": "",
@@ -6888,7 +6919,7 @@
       "description": "Lead Hong Kong's marketing strategy across multiple franchises for a global medical-technology company: portfolio strategy, market access, commercialisation and execution; represent HK marketing at regional level.\n\nWhat You Will Do\n• Full product lifecycle strategy: launches, portfolio development, phase-out.\n• Portfolio strategy: positioning, pricing, procedure definitions, tender combinations, go-to-market planning.\n• Annual marketing plan and resource allocation; market access and commercialisation strategies.\n• Market research, competitor analysis, financial analysis (market, inventory, margin data).\n• Marketing and medical education programs; KOL engagement.\n• Lead and develop the marketing team.\n\nRequired Qualifications\n• 8+ years marketing and/or business development in medical device and/or pharmaceutical industry.\n• Strategic marketing, portfolio management and commercialisation; product launches.\n• Business and financial acumen: forecasting, budget management.\n• Experience engaging HCPs, surgeons and KOLs; people management.\n\nPreferred\n• Surgical specialties, orthopaedics, capital equipment or robotic-assisted surgery.\n• Understanding of HK public/private hospital landscape; tender and pricing strategy.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "stryker",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Stryker",
       "excluded": false,
       "excludeReason": "",
@@ -6961,7 +6992,7 @@
       "description": "Lead the team planning and executing digital and social media content for medical insurance and health services: deliver brand message, uplift lead-generation conversion in digital sales pathways, run a test-and-learn digital acquisition model with data-driven funnel marketing.\n\nResponsibilities\n• Full-funnel growth and content marketing strategy with data-driven practices.\n• Social media and online channel strategies for launches and campaigns.\n• Digital growth & performance marketing plan: search engines, social media, roadshows, events, partnerships.\n• Optimise digital ad strategy and spend efficiency; monitor budget and platform performance.\n• Work with BD, Product, CS, Transformation and external agencies.\n• Coach and engage staff.\n\nQualifications\n• University degree in Communication, Marketing, Advertising or related.\n• Minimum 10 years in digital and performance marketing, preferably insurance or healthcare.\n• Digital marketing for sales lead generation and e-commerce.\n• Strong data analytics: customer surveys, web analytics, segmentation.\n• Solid MS Excel, PowerPoint, Word and statistics knowledge.\n• 5-day work week.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "bupa",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Bupa",
       "excluded": false,
       "excludeReason": "",
@@ -6999,7 +7030,7 @@
       "description": "Drive market-led and product-focused marketing across APAC (China, Southeast Asia, Singapore, Australia, Japan): regional product positioning, messaging and go-to-market execution for a B2B payments platform (London HQ).\n\nKey Responsibilities\n• Own product marketing for an assigned product area; translate technical features into outcome-led value for merchants, localised for APAC.\n• Own execution of launches, feature rollouts and adoption programs.\n• Develop industry positioning and messaging; adapt global campaigns for APAC markets.\n• Execute integrated campaigns for priority industries/segments with digital, brand and regional teams.\n• Create sales-enablement collateral; track performance with data.\n• Market, industry and competitive analysis across APAC; share insights with Sales, BD, Partnerships, Product.\n\nQualifications\n• 6–10+ years in product marketing, regional marketing or B2B marketing, preferably fintech, payments, SaaS or technology.\n• Strong understanding of APAC markets.\n• Data-driven; proven positioning, GTM and content development.\n• Sales enablement and revenue-focused marketing experience.\n• Fluent English; Chinese or Japanese a strong plus.\n• AI fluency expected (AI tools used across teams). Hybrid: 3 days/week in office.",
       "firstSeen": "2026-12-12T14:57:34.921Z",
       "companyKey": "checkout-com",
-      "lastSeen": "2026-12-31T04:16:15.321Z",
+      "lastSeen": "2026-12-31T15:53:07.187Z",
       "companyRaw": "Checkout.com",
       "excluded": false,
       "excludeReason": "",
